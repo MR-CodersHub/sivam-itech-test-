@@ -1,30 +1,73 @@
-<head>
-    <meta charset="UTF-8">
-    <meta http-equiv="Cache-Control" content="public, max-age=31536000">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Continuous Improvement Systems | SIVAM ITECH</title>
-    <meta name="description"
-        content="Sivam iTech's Continuous Improvement programs leverage PDCA, Six Sigma, and DMAIC frameworks to systematically force upward quality trends and cost reduction for OEMs.">
-
-    <!-- Preconnect for performance -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="preconnect" href="https://unpkg.com">
-
-    <!-- Defer non-critical scripts -->
-    <script src="https://cdn.tailwindcss.com"></script>
-
-    <!-- Custom CSS -->
-    <link rel="stylesheet" href="assets/css/style.min.css">
-
-
-    <!-- Favicon -->
-    <link rel="icon" type="image/png" href="uploads/favicon.png">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-</head>
-
+<head><link as="image" fetchpriority="high" href="uploads/tech-tool.webp" rel="preload"/>
+<meta charset="utf-8"/>
+<meta content="public, max-age=31536000" http-equiv="Cache-Control"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Continuous Improvement Systems | SIVAM ITECH</title>
+<meta content="Sivam iTech's Continuous Improvement programs leverage PDCA, Six Sigma, and DMAIC frameworks to systematically force upward quality trends and cost reduction for OEMs." name="description"/>
+<!-- Preconnect for performance -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&amp;family=Playfair+Display:wght@400;700&amp;family=Roboto+Condensed:wght@700&amp;display=swap" rel="stylesheet"/>
+<link href="https://unpkg.com" rel="preconnect"/>
+<!-- Defer non-critical scripts -->
+<script src="https://cdn.tailwindcss.com"></script>
+<!-- Custom CSS -->
+<style>
+:root {
+    --brand-orange: #EB690A;
+    --brand-dark: #1A1A1A;
+    --whatsapp-green: #25D366;
+}
+html { background-color: #ffffff; }
+body {
+    font-family: 'Inter', sans-serif;
+    scroll-behavior: smooth;
+    background: transparent;
+}
+h1, h2, h3, .brand-font {
+    font-family: 'Roboto Condensed', sans-serif;
+    text-transform: uppercase;
+    letter-spacing: -0.02em;
+}
+* { box-sizing: border-box; }
+html, body {
+    overflow-x: hidden !important;
+    position: relative;
+    max-width: 100vw;
+    margin: 0; padding: 0; width: 100%;
+}
+.glass-nav {
+    background: transparent;
+    transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+    height: 140px; display: flex; align-items: center; border-bottom: 1px solid transparent;
+}
+.glass-nav.scrolled {
+    height: 100px; background: rgba(255, 255, 255, 0.98);
+    backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px);
+    border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+}
+.nav-container {
+    max-width: 1400px; margin: 0 auto; padding: 0 2rem; width: 100%;
+    display: flex; justify-content: space-between; align-items: center; position: relative;
+}
+.nav-pill-wrapper { display: flex; align-items: center; gap: 0.5rem; transition: all 0.5s ease; }
+.glass-nav.scrolled .nav-pill-wrapper { background: transparent; box-shadow: none; }
+.glass-nav img {
+    display: block; flex-shrink: 0; height: 112px; width: auto; object-fit: contain;
+    margin: 5px 0; transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.glass-nav.scrolled img { height: 80px; }
+::selection { background-color: var(--brand-orange); color: #1A1A1A; -webkit-text-fill-color: #1A1A1A; }
+::-moz-selection { background-color: var(--brand-orange); color: #1A1A1A; }
+.text-brand-orange { color: var(--brand-orange); }
+.bg-brand-orange { background-color: var(--brand-orange); }
+</style>
+<!-- Favicon -->
+<link href="uploads/favicon.png" rel="icon" type="image/png"/>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet"/>
+<link href="assets/css/style.min.css" media="print" onload="this.media='all'" rel="stylesheet"/><noscript><link href="assets/css/style.min.css" rel="stylesheet"/></noscript></head>
 <body class="bg-white text-gray-600 font-sans antialiased overflow-x-hidden selection:bg-brand-orange pb-10 md:pb-0">
-    <script type="application/ld+json">
+<script type="application/ld+json">
     {
       "@context": "https://schema.org/",
       "@type": "Service",
@@ -38,7 +81,7 @@
       "areaServed": "Global"
     }
     </script>
-    <style>
+<style>
         .scroll-indicator {
             animation: bounce 2s infinite;
         }
@@ -75,770 +118,650 @@
             scrollbar-width: none;
         }
     </style>
-
-
-
-    <!-- Navbar -->
-                                                    <nav class="sticky top-0 w-full z-50 glass-nav">
-        <div class="nav-container">
-            <!-- Logo Section -->
-            <a href="index.html" class="flex items-center group">
-                <img decoding="async" width="343" height="96" loading="eager" src="uploads/logo_opt.webp"
-                    alt="Sivam Itech Metal Forming Industries Official Logo"
-                    class="h-20 md:h-24 lg:h-28 w-auto object-contain transition-transform duration-500 group-hover:scale-105">
-            </a>
-
-            <!-- Navigation Links - Centered Menu -->
-            <div class="hidden lg:flex items-center justify-center flex-grow">
-                <div class="nav-pill-wrapper">
-                    <a href="index.html" class="nav-link ">Home</a>
-                    <a href="about.html" class="nav-link ">About Us</a>
-                    <a href="infrastructure.html" class="nav-link ">Infrastructure</a>
-                    <a href="products.html" class="nav-link ">Products</a>
-                    <a href="careers.html" class="nav-link ">Careers</a>
-                    <a href="contact.html" class="nav-link ">Contact Us</a>
-                </div>
-            </div>
-
-            <!-- CTA Section -->
-            <div class="flex items-center gap-6">
-                <a href="inquire.html" class="hidden md:flex btn-orange-premium">
+<!-- Navbar -->
+<nav class="sticky top-0 w-full z-50 glass-nav">
+<div class="nav-container">
+<!-- Logo Section -->
+<a class="flex items-center group" href="index.html">
+<img alt="Sivam Itech Metal Forming Industries Official Logo" class="h-20 md:h-24 lg:h-28 w-auto object-contain transition-transform duration-500 group-hover:scale-105" decoding="async" height="96" loading="eager" src="uploads/logo.webp" width="343"/>
+</a>
+<!-- Navigation Links - Centered Menu -->
+<div class="hidden lg:flex items-center justify-center flex-grow">
+<div class="nav-pill-wrapper">
+<a class="nav-link" href="index.html">Home</a>
+<a class="nav-link" href="about.html">About Us</a>
+<a class="nav-link" href="infrastructure.html">Infrastructure</a>
+<a class="nav-link" href="products.html">Products</a>
+<a class="nav-link" href="careers.html">Careers</a>
+<a class="nav-link" href="contact.html">Contact Us</a>
+</div>
+</div>
+<!-- CTA Section -->
+<div class="flex items-center gap-6">
+<a class="hidden md:flex btn-orange-premium" href="inquire.html">
                     Inquire Now
                 </a>
-
-                <!-- Mobile Menu Button -->
-                <button type="button" id="mobile-menu-btn"
-                    class="lg:hidden p-2 text-gray-700 hover:text-brand-orange transition-all duration-300"
-                    title="Toggle mobile menu">
-                    <i data-lucide="menu" class="w-7 h-7"></i>
-                </button>
-            </div>
-        </div>
-
-        <!-- Mobile Menu -->
-        <div id="mobile-menu">
-            <div class="px-8 py-6 flex flex-col h-full bg-white/95">
-                <a href="index.html" class="nav-link-mobile ">Home</a>
-                <a href="about.html" class="nav-link-mobile ">About Us</a>
-                <a href="infrastructure.html" class="nav-link-mobile ">Infrastructure</a>
-                <a href="products.html" class="nav-link-mobile ">Products</a>
-                <a href="careers.html" class="nav-link-mobile ">Careers</a>
-                <a href="contact.html" class="nav-link-mobile ">Contact Us</a>
-                <a href="inquire.html" class="btn-orange-premium px-8 py-4 text-center mt-8 rounded-xl shadow-xl">Inquire Now</a>
-            </div>
-        </div>
-    </nav>
-
-    <!-- Floating Inquiry Button -->
-    <a href="contact.html"
-        class="fixed bottom-6 right-6 z-50 bg-brand-orange text-white p-4 rounded-full shadow-2xl hover:bg-orange-600 hover:scale-105 transition-all flex items-center justify-center group">
-        <i data-lucide="message-square" class="w-6 h-6"></i>
-        <span
-            class="max-w-0 overflow-hidden whitespace-nowrap group-hover:max-w-xs group-hover:ml-3 transition-all duration-300 ease-in-out font-bold text-sm uppercase tracking-wider">Quick
+<!-- Mobile Menu Button -->
+<button class="lg:hidden p-2 text-gray-700 hover:text-brand-orange transition-all duration-300" id="mobile-menu-btn" title="Toggle mobile menu" type="button">
+<i class="w-7 h-7" data-lucide="menu"></i>
+</button>
+</div>
+</div>
+<!-- Mobile Menu -->
+<div id="mobile-menu">
+<div class="px-8 py-6 flex flex-col h-full bg-white/95">
+<a class="nav-link-mobile" href="index.html">Home</a>
+<a class="nav-link-mobile" href="about.html">About Us</a>
+<a class="nav-link-mobile" href="infrastructure.html">Infrastructure</a>
+<a class="nav-link-mobile" href="products.html">Products</a>
+<a class="nav-link-mobile" href="careers.html">Careers</a>
+<a class="nav-link-mobile" href="contact.html">Contact Us</a>
+<a class="btn-orange-premium px-8 py-4 text-center mt-8 rounded-xl shadow-xl" href="inquire.html">Inquire Now</a>
+</div>
+</div>
+</nav>
+<!-- Floating Inquiry Button -->
+<a class="fixed bottom-6 right-6 z-50 bg-brand-orange text-white p-4 rounded-full shadow-2xl hover:bg-orange-600 hover:scale-105 transition-all flex items-center justify-center group" href="contact.html">
+<i class="w-6 h-6" data-lucide="message-square"></i>
+<span class="max-w-0 overflow-hidden whitespace-nowrap group-hover:max-w-xs group-hover:ml-3 transition-all duration-300 ease-in-out font-bold text-sm uppercase tracking-wider">Quick
             Inquiry</span>
-    </a>
-
-    <!-- 1. HERO SECTION -->
-    <section
-        class="py-[60px] md:py-[80px] lg:py-[100px] relative min-h-[85vh] flex flex-col justify-center bg-white pb-16 pt-24 border-b-8 border-brand-orange">
-        <div class="absolute inset-0 z-0">
-            <!-- Dark industrial texture -->
-            <div class="w-full h-full bg-[url('uploads/tech-tool_converted.avif')] bg-cover bg-center opacity-25">
-            </div>
-            <!-- Subtle Grid Overlay Texture -->
-            <div class="absolute inset-0 z-0 opacity-20"
-                style="background-image: linear-gradient(#ffffff20 1px, transparent 1px), linear-gradient(90deg, #ffffff20 1px, transparent 1px); background-size: 40px 40px;">
-            </div>
-            <div class="absolute inset-0 bg-white/80 backdrop-blur-[2px]"></div>
-        </div>
-
-        <div class="relative z-10 max-w-7xl mx-auto px-6 w-full mt-10">
-            <h1
-                class="text-[28px] sm:text-[32px] md:text-[40px] lg:text-[52px] font-black text-gray-900 uppercase tracking-tight leading-[1.05] mb-6 max-w-5xl">
-                Relentless Continuous <br> Improvement (CI) Strategy
+</a>
+<!-- 1. HERO SECTION -->
+<section class="py-[60px] md:py-[80px] lg:py-[100px] relative min-h-[85vh] flex flex-col justify-center bg-white pb-16 pt-24 border-b-8 border-brand-orange">
+<div class="absolute inset-0 z-0">
+<!-- Dark industrial texture -->
+<div class="w-full h-full bg-cover bg-center opacity-25 relative"><img alt="Optimized Background Banners" class="absolute inset-0 w-full h-full object-cover select-none pointer-events-none z-0" decoding="async" loading="lazy" src="uploads/tech-tool.webp"/>
+</div>
+<!-- Subtle Grid Overlay Texture -->
+<div class="absolute inset-0 z-0 opacity-20" style="background-image: linear-gradient(#ffffff20 1px, transparent 1px), linear-gradient(90deg, #ffffff20 1px, transparent 1px); background-size: 40px 40px;">
+</div>
+<div class="absolute inset-0 bg-white/80 backdrop-blur-[2px]"></div>
+</div>
+<div class="relative z-10 max-w-7xl mx-auto px-6 w-full mt-10">
+<h1 class="text-[28px] sm:text-[32px] md:text-[40px] lg:text-[52px] font-black text-gray-900 uppercase tracking-tight leading-[1.05] mb-6 max-w-5xl">
+                Relentless Continuous <br/> Improvement (CI) Strategy
             </h1>
-            <p
-                class="text-[15px] md:text-[17px] leading-[1.8] text-gray-600 font-medium max-w-3xl leading-relaxed mb-10 border-l-4 border-brand-orange pl-4">
+<p class="text-[15px] md:text-[17px] leading-[1.8] text-gray-600 font-medium max-w-3xl leading-relaxed mb-10 border-l-4 border-brand-orange pl-4">
                 Embedding Six Sigma logic, PDCA execution, and statistical variance control into daily production
                 systems.
             </p>
-
-            <!-- CI Metrics Strip -->
-            <div class="grid grid-cols-2 md:grid-cols-4 gap-6 mb-12 max-w-5xl border-t border-b border-gray-200 py-6">
-                <div class="flex items-center gap-3">
-                    <i data-lucide="trending-up" class="text-brand-orange w-5 h-5 shrink-0"></i>
-                    <span class="text-sm font-bold text-gray-900 uppercase tracking-widest">12% YoY Throughput
+<!-- CI Metrics Strip -->
+<div class="grid grid-cols-2 md:grid-cols-4 gap-6 mb-12 max-w-5xl border-t border-b border-gray-200 py-6">
+<div class="flex items-center gap-3">
+<i class="text-brand-orange w-5 h-5 shrink-0" data-lucide="trending-up"></i>
+<span class="text-sm font-bold text-gray-900 uppercase tracking-widest">12% YoY Throughput
                         Gain</span>
-                </div>
-                <div class="flex items-center gap-3">
-                    <i data-lucide="zap-off" class="text-brand-orange w-5 h-5 shrink-0"></i>
-                    <span class="text-sm font-bold text-gray-900 uppercase tracking-widest">-15% Energy Waste
+</div>
+<div class="flex items-center gap-3">
+<i class="text-brand-orange w-5 h-5 shrink-0" data-lucide="zap-off"></i>
+<span class="text-sm font-bold text-gray-900 uppercase tracking-widest">-15% Energy Waste
                         Red.</span>
-                </div>
-                <div class="flex items-center gap-3">
-                    <i data-lucide="shield-check" class="text-brand-orange w-5 h-5 shrink-0"></i>
-                    <span class="text-sm font-bold text-gray-900 uppercase tracking-widest">0 Recurring Failures</span>
-                </div>
-                <div class="flex items-center gap-3">
-                    <i data-lucide="timer" class="text-brand-orange w-5 h-5 shrink-0"></i>
-                    <span class="text-sm font-bold text-gray-900 uppercase tracking-widest">-20% Machine Setup</span>
-                </div>
-            </div>
-
-            <!-- CTAs -->
-            <div class="flex flex-wrap items-center gap-4">
-                <a href="contact.html"
-                    class="inline-flex items-center gap-2 bg-brand-orange hover:bg-orange-600 text-white font-black tracking-widest uppercase text-sm px-8 py-4 rounded-sm transition-colors shadow-none">
-                    Request CI Consultation <i data-lucide="arrow-right" class="w-5 h-5"></i>
-                </a>
-                <a href="#overview"
-                    class="inline-flex items-center gap-2 bg-transparent border-2 border-slate-700 hover:border-slate-500 text-gray-900 font-bold tracking-widest uppercase text-sm px-8 py-4 rounded-sm transition-colors shadow-none">
-                    Download Optimization Framework <i data-lucide="download" class="w-5 h-5"></i>
-                </a>
-            </div>
-        </div>
-    </section>
-
-    <!-- 2. DATA-DRIVEN EVOLUTION SECTION -->
-    <section id="overview" class="py-[60px] md:py-[80px] lg:py-[100px] px-6 bg-white relative overflow-hidden">
-        <!-- Subtle engineering Grid Background -->
-        <div class="absolute inset-0 opacity-5"
-            style="background-image: linear-gradient(#e5e7eb 1px, transparent 1px), linear-gradient(to right, #e5e7eb 1px, transparent 1px); background-size: 40px 40px;">
-        </div>
-
-        <div class="max-w-7xl mx-auto relative z-10 px-6">
-            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-start">
-
-                <!-- Left: PDCA Model -->
-                <div class="bg-slate-50 border border-slate-200 p-10 rounded-sm">
-                    <h3
-                        class="text-[20px] md:text-[24px] font-bold text-gray-900 font-black text-slate-900 uppercase tracking-widest mb-8 border-b border-slate-200 pb-4">
+</div>
+<div class="flex items-center gap-3">
+<i class="text-brand-orange w-5 h-5 shrink-0" data-lucide="shield-check"></i>
+<span class="text-sm font-bold text-gray-900 uppercase tracking-widest">0 Recurring Failures</span>
+</div>
+<div class="flex items-center gap-3">
+<i class="text-brand-orange w-5 h-5 shrink-0" data-lucide="timer"></i>
+<span class="text-sm font-bold text-gray-900 uppercase tracking-widest">-20% Machine Setup</span>
+</div>
+</div>
+<!-- CTAs -->
+<div class="flex flex-wrap items-center gap-4">
+<a class="inline-flex items-center gap-2 bg-brand-orange hover:bg-orange-600 text-white font-black tracking-widest uppercase text-sm px-8 py-4 rounded-sm transition-colors shadow-none" href="contact.html">
+                    Request CI Consultation <i class="w-5 h-5" data-lucide="arrow-right"></i>
+</a>
+<a class="inline-flex items-center gap-2 bg-transparent border-2 border-slate-700 hover:border-slate-500 text-gray-900 font-bold tracking-widest uppercase text-sm px-8 py-4 rounded-sm transition-colors shadow-none" href="#overview">
+                    Download Optimization Framework <i class="w-5 h-5" data-lucide="download"></i>
+</a>
+</div>
+</div>
+</section>
+<!-- 2. DATA-DRIVEN EVOLUTION SECTION -->
+<section class="py-[60px] md:py-[80px] lg:py-[100px] px-6 bg-white relative overflow-hidden" id="overview">
+<!-- Subtle engineering Grid Background -->
+<div class="absolute inset-0 opacity-5" style="background-image: linear-gradient(#e5e7eb 1px, transparent 1px), linear-gradient(to right, #e5e7eb 1px, transparent 1px); background-size: 40px 40px;">
+</div>
+<div class="max-w-7xl mx-auto relative z-10 px-6">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-start">
+<!-- Left: PDCA Model -->
+<div class="bg-slate-50 border border-slate-200 p-10 rounded-sm">
+<h3 class="text-[20px] md:text-[24px] font-bold text-gray-900 font-black text-slate-900 uppercase tracking-widest mb-8 border-b border-slate-200 pb-4">
                         PDCA Execution Model</h3>
-                    <div class="flex flex-col space-y-2 mb-8 border-l-4 border-slate-900 pl-6">
-                        <div
-                            class="font-black text-lg text-slate-900 uppercase tracking-widest flex items-center gap-3">
-                            <span class="text-brand-orange">�</span> PLAN
+<div class="flex flex-col space-y-2 mb-8 border-l-4 border-slate-900 pl-6">
+<div class="font-black text-lg text-slate-900 uppercase tracking-widest flex items-center gap-3">
+<span class="text-brand-orange">�</span> PLAN
                         </div>
-                        <div class="w-1 h-4 bg-slate-200 ml-1.5"></div>
-                        <div
-                            class="font-black text-lg text-slate-900 uppercase tracking-widest flex items-center gap-3">
-                            <span class="text-brand-orange">�</span> DO
+<div class="w-1 h-4 bg-slate-200 ml-1.5"></div>
+<div class="font-black text-lg text-slate-900 uppercase tracking-widest flex items-center gap-3">
+<span class="text-brand-orange">�</span> DO
                         </div>
-                        <div class="w-1 h-4 bg-slate-200 ml-1.5"></div>
-                        <div
-                            class="font-black text-lg text-slate-900 uppercase tracking-widest flex items-center gap-3">
-                            <span class="text-brand-orange">�</span> CHECK
+<div class="w-1 h-4 bg-slate-200 ml-1.5"></div>
+<div class="font-black text-lg text-slate-900 uppercase tracking-widest flex items-center gap-3">
+<span class="text-brand-orange">�</span> CHECK
                         </div>
-                        <div class="w-1 h-4 bg-slate-200 ml-1.5"></div>
-                        <div
-                            class="font-black text-lg text-slate-900 uppercase tracking-widest flex items-center gap-3">
-                            <span class="text-brand-orange">�</span> ACT
+<div class="w-1 h-4 bg-slate-200 ml-1.5"></div>
+<div class="font-black text-lg text-slate-900 uppercase tracking-widest flex items-center gap-3">
+<span class="text-brand-orange">�</span> ACT
                         </div>
-                    </div>
-                    <p
-                        class="text-[15px] md:text-[17px] leading-[1.8] font-semibold text-gray-600 uppercase tracking-wider leading-relaxed border-t border-slate-200 pt-6">
+</div>
+<p class="text-[15px] md:text-[17px] leading-[1.8] font-semibold text-gray-600 uppercase tracking-wider leading-relaxed border-t border-slate-200 pt-6">
                         Rigorous feedback loop enforcement guaranteeing corrective actions become permanent Standard
                         Operating Procedures (SOPs).
                     </p>
-                </div>
-
-                <!-- Right: Systematic Explanation -->
-                <div class="space-y-8">
-                    <div>
-                        <span class="text-brand-orange font-black text-xs uppercase tracking-[0.2em]">Methodology</span>
-                        <h2
-                            class="text-[22px] md:text-[30px] lg:text-[36px] font-black text-gray-900 uppercase tracking-tight text-slate-950 mt-2 mb-6">
+</div>
+<!-- Right: Systematic Explanation -->
+<div class="space-y-8">
+<div>
+<span class="text-brand-orange font-black text-xs uppercase tracking-[0.2em]">Methodology</span>
+<h2 class="text-[22px] md:text-[30px] lg:text-[36px] font-black text-gray-900 uppercase tracking-tight text-slate-950 mt-2 mb-6">
                             Data-Driven
                             Evolution</h2>
-                        <div class="w-16 h-1.5 bg-brand-orange mb-8 rounded-none"></div>
-                    </div>
-
-                    <ul class="space-y-6">
-                        <li class="flex items-start gap-4">
-                            <i data-lucide="bar-chart-2" class="w-6 h-6 text-brand-orange shrink-0"></i>
-                            <div>
-                                <h4 class="font-bold text-slate-900 uppercase tracking-wider text-sm mb-1">Statistical
+<div class="w-16 h-1.5 bg-brand-orange mb-8 rounded-none"></div>
+</div>
+<ul class="space-y-6">
+<li class="flex items-start gap-4">
+<i class="w-6 h-6 text-brand-orange shrink-0" data-lucide="bar-chart-2"></i>
+<div>
+<h4 class="font-bold text-slate-900 uppercase tracking-wider text-sm mb-1">Statistical
                                     Baselines</h4>
-                                <p class="text-[15px] md:text-[17px] leading-[1.8] text-gray-600 font-medium">Empirical
+<p class="text-[15px] md:text-[17px] leading-[1.8] text-gray-600 font-medium">Empirical
                                     limits establishing exact
                                     benchmark performance thresholds.</p>
-                            </div>
-                        </li>
-                        <li class="flex items-start gap-4">
-                            <i data-lucide="activity" class="w-6 h-6 text-brand-orange shrink-0"></i>
-                            <div>
-                                <h4 class="font-bold text-slate-900 uppercase tracking-wider text-sm mb-1">Shift-Level
+</div>
+</li>
+<li class="flex items-start gap-4">
+<i class="w-6 h-6 text-brand-orange shrink-0" data-lucide="activity"></i>
+<div>
+<h4 class="font-bold text-slate-900 uppercase tracking-wider text-sm mb-1">Shift-Level
                                     SPC Tracking</h4>
-                                <p class="text-[15px] md:text-[17px] leading-[1.8] text-gray-600 font-medium">Live
+<p class="text-[15px] md:text-[17px] leading-[1.8] text-gray-600 font-medium">Live
                                     statistical process control detecting
                                     deviation instantly across run batches.</p>
-                            </div>
-                        </li>
-                        <li class="flex items-start gap-4">
-                            <i data-lucide="shield-alert" class="w-6 h-6 text-brand-orange shrink-0"></i>
-                            <div>
-                                <h4 class="font-bold text-slate-900 uppercase tracking-wider text-sm mb-1">CAPA
+</div>
+</li>
+<li class="flex items-start gap-4">
+<i class="w-6 h-6 text-brand-orange shrink-0" data-lucide="shield-alert"></i>
+<div>
+<h4 class="font-bold text-slate-900 uppercase tracking-wider text-sm mb-1">CAPA
                                     Deployment</h4>
-                                <p class="text-[15px] md:text-[17px] leading-[1.8] text-gray-600 font-medium">Corrective
+<p class="text-[15px] md:text-[17px] leading-[1.8] text-gray-600 font-medium">Corrective
                                     and Preventive Action models
                                     explicitly mapping anomaly containment.</p>
-                            </div>
-                        </li>
-                        <li class="flex items-start gap-4">
-                            <i data-lucide="hammer" class="w-6 h-6 text-brand-orange shrink-0"></i>
-                            <div>
-                                <h4 class="font-bold text-slate-900 uppercase tracking-wider text-sm mb-1">Root-Cause
+</div>
+</li>
+<li class="flex items-start gap-4">
+<i class="w-6 h-6 text-brand-orange shrink-0" data-lucide="hammer"></i>
+<div>
+<h4 class="font-bold text-slate-900 uppercase tracking-wider text-sm mb-1">Root-Cause
                                     Elimination</h4>
-                                <p class="text-[15px] md:text-[17px] leading-[1.8] text-gray-600 font-medium">Stripping
+<p class="text-[15px] md:text-[17px] leading-[1.8] text-gray-600 font-medium">Stripping
                                     out symptoms to permanently
                                     isolate and fix originating failures.</p>
-                            </div>
-                        </li>
-                        <li class="flex items-start gap-4">
-                            <i data-lucide="pie-chart" class="w-6 h-6 text-brand-orange shrink-0"></i>
-                            <div>
-                                <h4 class="font-bold text-slate-900 uppercase tracking-wider text-sm mb-1">Control Chart
+</div>
+</li>
+<li class="flex items-start gap-4">
+<i class="w-6 h-6 text-brand-orange shrink-0" data-lucide="pie-chart"></i>
+<div>
+<h4 class="font-bold text-slate-900 uppercase tracking-wider text-sm mb-1">Control Chart
                                     Monitoring</h4>
-                                <p class="text-[15px] md:text-[17px] leading-[1.8] text-gray-600 font-medium">Visual
+<p class="text-[15px] md:text-[17px] leading-[1.8] text-gray-600 font-medium">Visual
                                     metrics enforcing upper and lower
                                     specification limit boundaries.</p>
-                            </div>
-                        </li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- 3. SIX SIGMA EXECUTION PIPELINE -->
-    <section class="py-[60px] md:py-[80px] lg:py-[100px] px-6 bg-slate-50 border-t border-b border-slate-200">
-        <div class="max-w-7xl mx-auto px-6">
-            <div class="mb-16">
-                <span class="text-brand-orange font-black text-xs uppercase tracking-[0.2em]">Process Integration</span>
-                <h2
-                    class="text-[22px] md:text-[30px] lg:text-[36px] font-black text-gray-900 uppercase tracking-tight text-slate-900 mt-2">
+</div>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+<!-- 3. SIX SIGMA EXECUTION PIPELINE -->
+<section class="py-[60px] md:py-[80px] lg:py-[100px] px-6 bg-slate-50 border-t border-b border-slate-200">
+<div class="max-w-7xl mx-auto px-6">
+<div class="mb-16">
+<span class="text-brand-orange font-black text-xs uppercase tracking-[0.2em]">Process Integration</span>
+<h2 class="text-[22px] md:text-[30px] lg:text-[36px] font-black text-gray-900 uppercase tracking-tight text-slate-900 mt-2">
                     Six Sigma Execution
                     Pipeline</h2>
-            </div>
-
-            <!-- Industrial Horizontal Timeline -->
-            <div class="relative">
-                <!-- Connecting Line -->
-                <div class="hidden md:block absolute top-[2rem] left-0 w-full h-[2px] bg-slate-300 z-0"></div>
-
-                <div class="grid grid-cols-1 md:grid-cols-6 gap-y-10 md:gap-x-4 relative z-10">
-
-                    <!-- Step 1 -->
-                    <div class="flex flex-col items-start md:items-center relative group">
-                        <div
-                            class="w-16 h-16 bg-[#F8FAFC] text-brand-orange font-black text-xl flex items-center justify-center rounded-sm shrink-0 border-4 border-slate-50 mb-4 z-10 shadow-none">
+</div>
+<!-- Industrial Horizontal Timeline -->
+<div class="relative">
+<!-- Connecting Line -->
+<div class="hidden md:block absolute top-[2rem] left-0 w-full h-[2px] bg-slate-300 z-0"></div>
+<div class="grid grid-cols-1 md:grid-cols-6 gap-y-10 md:gap-x-4 relative z-10">
+<!-- Step 1 -->
+<div class="flex flex-col items-start md:items-center relative group">
+<div class="w-16 h-16 bg-[#F8FAFC] text-brand-orange font-black text-xl flex items-center justify-center rounded-sm shrink-0 border-4 border-slate-50 mb-4 z-10 shadow-none">
                             01</div>
-                        <div class="md:text-center text-left">
-                            <h4 class="font-bold text-slate-900 text-xs uppercase tracking-wider mb-2">Define Variance
+<div class="md:text-center text-left">
+<h4 class="font-bold text-slate-900 text-xs uppercase tracking-wider mb-2">Define Variance
                             </h4>
-                            <p class="text-[11px] text-gray-600 font-medium px-2 uppercase">Isolate exact problem
+<p class="text-[11px] text-gray-600 font-medium px-2 uppercase">Isolate exact problem
                                 statements.</p>
-                        </div>
-                    </div>
-
-                    <!-- Step 2 -->
-                    <div class="flex flex-col items-start md:items-center relative group">
-                        <div
-                            class="w-16 h-16 bg-[#F8FAFC] text-brand-orange font-black text-xl flex items-center justify-center rounded-sm shrink-0 border-4 border-slate-50 mb-4 z-10 shadow-none">
+</div>
+</div>
+<!-- Step 2 -->
+<div class="flex flex-col items-start md:items-center relative group">
+<div class="w-16 h-16 bg-[#F8FAFC] text-brand-orange font-black text-xl flex items-center justify-center rounded-sm shrink-0 border-4 border-slate-50 mb-4 z-10 shadow-none">
                             02</div>
-                        <div class="md:text-center text-left">
-                            <h4 class="font-bold text-slate-900 text-xs uppercase tracking-wider mb-2">Measure Data</h4>
-                            <p class="text-[11px] text-gray-600 font-medium px-2 uppercase">Collect core operational
+<div class="md:text-center text-left">
+<h4 class="font-bold text-slate-900 text-xs uppercase tracking-wider mb-2">Measure Data</h4>
+<p class="text-[11px] text-gray-600 font-medium px-2 uppercase">Collect core operational
                                 metrics.</p>
-                        </div>
-                    </div>
-
-                    <!-- Step 3 -->
-                    <div class="flex flex-col items-start md:items-center relative group">
-                        <div
-                            class="w-16 h-16 bg-[#F8FAFC] text-brand-orange font-black text-xl flex items-center justify-center rounded-sm shrink-0 border-4 border-slate-50 mb-4 z-10 shadow-none">
+</div>
+</div>
+<!-- Step 3 -->
+<div class="flex flex-col items-start md:items-center relative group">
+<div class="w-16 h-16 bg-[#F8FAFC] text-brand-orange font-black text-xl flex items-center justify-center rounded-sm shrink-0 border-4 border-slate-50 mb-4 z-10 shadow-none">
                             03</div>
-                        <div class="md:text-center text-left">
-                            <h4 class="font-bold text-slate-900 text-xs uppercase tracking-wider mb-2">Root Analysis
+<div class="md:text-center text-left">
+<h4 class="font-bold text-slate-900 text-xs uppercase tracking-wider mb-2">Root Analysis
                             </h4>
-                            <p class="text-[11px] text-gray-600 font-medium px-2 uppercase">Pinpoint origin
+<p class="text-[11px] text-gray-600 font-medium px-2 uppercase">Pinpoint origin
                                 inefficiencies.</p>
-                        </div>
-                    </div>
-
-                    <!-- Step 4 -->
-                    <div class="flex flex-col items-start md:items-center relative group">
-                        <div
-                            class="w-16 h-16 bg-[#F8FAFC] text-brand-orange font-black text-xl flex items-center justify-center rounded-sm shrink-0 border-4 border-slate-50 mb-4 z-10 shadow-none">
+</div>
+</div>
+<!-- Step 4 -->
+<div class="flex flex-col items-start md:items-center relative group">
+<div class="w-16 h-16 bg-[#F8FAFC] text-brand-orange font-black text-xl flex items-center justify-center rounded-sm shrink-0 border-4 border-slate-50 mb-4 z-10 shadow-none">
                             04</div>
-                        <div class="md:text-center text-left">
-                            <h4 class="font-bold text-slate-900 text-xs uppercase tracking-wider mb-2">Implement Fix
+<div class="md:text-center text-left">
+<h4 class="font-bold text-slate-900 text-xs uppercase tracking-wider mb-2">Implement Fix
                             </h4>
-                            <p class="text-[11px] text-gray-600 font-medium px-2 uppercase">Deploy direct
+<p class="text-[11px] text-gray-600 font-medium px-2 uppercase">Deploy direct
                                 countermeasure.</p>
-                        </div>
-                    </div>
-
-                    <!-- Step 5 -->
-                    <div class="flex flex-col items-start md:items-center relative group">
-                        <div
-                            class="w-16 h-16 bg-[#F8FAFC] text-brand-orange font-black text-xl flex items-center justify-center rounded-sm shrink-0 border-4 border-slate-50 mb-4 z-10 shadow-none">
+</div>
+</div>
+<!-- Step 5 -->
+<div class="flex flex-col items-start md:items-center relative group">
+<div class="w-16 h-16 bg-[#F8FAFC] text-brand-orange font-black text-xl flex items-center justify-center rounded-sm shrink-0 border-4 border-slate-50 mb-4 z-10 shadow-none">
                             05</div>
-                        <div class="md:text-center text-left">
-                            <h4 class="font-bold text-slate-900 text-xs uppercase tracking-wider mb-2">Verify Stability
+<div class="md:text-center text-left">
+<h4 class="font-bold text-slate-900 text-xs uppercase tracking-wider mb-2">Verify Stability
                             </h4>
-                            <p class="text-[11px] text-gray-600 font-medium px-2 uppercase">Validate correction via
+<p class="text-[11px] text-gray-600 font-medium px-2 uppercase">Validate correction via
                                 tracking.</p>
-                        </div>
-                    </div>
-
-                    <!-- Step 6 -->
-                    <div class="flex flex-col items-start md:items-center relative group">
-                        <div
-                            class="w-16 h-16 bg-brand-orange text-slate-900 font-black text-xl flex items-center justify-center rounded-sm shrink-0 border-4 border-slate-50 mb-4 z-10 shadow-none">
+</div>
+</div>
+<!-- Step 6 -->
+<div class="flex flex-col items-start md:items-center relative group">
+<div class="w-16 h-16 bg-brand-orange text-slate-900 font-black text-xl flex items-center justify-center rounded-sm shrink-0 border-4 border-slate-50 mb-4 z-10 shadow-none">
                             06</div>
-                        <div class="md:text-center text-left">
-                            <h4 class="font-bold text-slate-900 text-xs uppercase tracking-wider mb-2">Scale &amp; Sync
+<div class="md:text-center text-left">
+<h4 class="font-bold text-slate-900 text-xs uppercase tracking-wider mb-2">Scale &amp; Sync
                             </h4>
-                            <p class="text-[11px] text-gray-600 font-medium px-2 uppercase">Standardize procedural
+<p class="text-[11px] text-gray-600 font-medium px-2 uppercase">Standardize procedural
                                 roll-out.</p>
-                        </div>
-                    </div>
-
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- 4. METRICS SECTION -->
-    <section class="py-[60px] md:py-[80px] lg:py-[100px] px-6 bg-[#F8FAFC] border-b-4 border-brand-orange">
-        <div class="max-w-7xl mx-auto px-6">
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
-                <!-- Metric 1 -->
-                <div class="border-l-4 border-brand-orange pl-6">
-                    <h4 class="text-4xl lg:text-5xl font-black text-gray-900 leading-none mb-3 tracking-tighter">12%
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 4. METRICS SECTION -->
+<section class="py-[60px] md:py-[80px] lg:py-[100px] px-6 bg-[#F8FAFC] border-b-4 border-brand-orange">
+<div class="max-w-7xl mx-auto px-6">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
+<!-- Metric 1 -->
+<div class="border-l-4 border-brand-orange pl-6">
+<h4 class="text-4xl lg:text-5xl font-black text-gray-900 leading-none mb-3 tracking-tighter">12%
                     </h4>
-                    <span class="block text-sm font-bold text-gray-600 uppercase tracking-widest mb-2">Throughput
+<span class="block text-sm font-bold text-gray-600 uppercase tracking-widest mb-2">Throughput
                         Gain</span>
-                    <p
-                        class="text-[15px] md:text-[17px] leading-[1.8] text-gray-600 text-xs font-semibold uppercase tracking-wider border-t border-gray-200 pt-2">
+<p class="text-[15px] md:text-[17px] leading-[1.8] text-gray-600 text-xs font-semibold uppercase tracking-wider border-t border-gray-200 pt-2">
                         Algorithmic line balancing.</p>
-                </div>
-                <!-- Metric 2 -->
-                <div class="border-l-4 border-brand-orange pl-6">
-                    <h4 class="text-4xl lg:text-5xl font-black text-gray-900 leading-none mb-3 tracking-tighter">15%
+</div>
+<!-- Metric 2 -->
+<div class="border-l-4 border-brand-orange pl-6">
+<h4 class="text-4xl lg:text-5xl font-black text-gray-900 leading-none mb-3 tracking-tighter">15%
                     </h4>
-                    <span class="block text-sm font-bold text-gray-600 uppercase tracking-widest mb-2">Energy Waste
+<span class="block text-sm font-bold text-gray-600 uppercase tracking-widest mb-2">Energy Waste
                         Repressed</span>
-                    <p
-                        class="text-[15px] md:text-[17px] leading-[1.8] text-gray-600 text-xs font-semibold uppercase tracking-wider border-t border-gray-200 pt-2">
+<p class="text-[15px] md:text-[17px] leading-[1.8] text-gray-600 text-xs font-semibold uppercase tracking-wider border-t border-gray-200 pt-2">
                         Idle cycle elimination algorithms.</p>
-                </div>
-                <!-- Metric 3 -->
-                <div class="border-l-4 border-brand-orange pl-6">
-                    <h4 class="text-4xl lg:text-5xl font-black text-gray-900 leading-none mb-3 tracking-tighter">0</h4>
-                    <span class="block text-sm font-bold text-gray-600 uppercase tracking-widest mb-2">Recurring
+</div>
+<!-- Metric 3 -->
+<div class="border-l-4 border-brand-orange pl-6">
+<h4 class="text-4xl lg:text-5xl font-black text-gray-900 leading-none mb-3 tracking-tighter">0</h4>
+<span class="block text-sm font-bold text-gray-600 uppercase tracking-widest mb-2">Recurring
                         Failures</span>
-                    <p
-                        class="text-[15px] md:text-[17px] leading-[1.8] text-gray-600 text-xs font-semibold uppercase tracking-wider border-t border-gray-200 pt-2">
+<p class="text-[15px] md:text-[17px] leading-[1.8] text-gray-600 text-xs font-semibold uppercase tracking-wider border-t border-gray-200 pt-2">
                         Poka-yoke error isolation loops.</p>
-                </div>
-                <!-- Metric 4 -->
-                <div class="border-l-4 border-brand-orange pl-6">
-                    <h4 class="text-4xl lg:text-5xl font-black text-gray-900 leading-none mb-3 tracking-tighter">20%
+</div>
+<!-- Metric 4 -->
+<div class="border-l-4 border-brand-orange pl-6">
+<h4 class="text-4xl lg:text-5xl font-black text-gray-900 leading-none mb-3 tracking-tighter">20%
                     </h4>
-                    <span class="block text-sm font-bold text-gray-600 uppercase tracking-widest mb-2">Setup Time
+<span class="block text-sm font-bold text-gray-600 uppercase tracking-widest mb-2">Setup Time
                         Reduced</span>
-                    <p
-                        class="text-[15px] md:text-[17px] leading-[1.8] text-gray-600 text-xs font-semibold uppercase tracking-wider border-t border-gray-200 pt-2">
+<p class="text-[15px] md:text-[17px] leading-[1.8] text-gray-600 text-xs font-semibold uppercase tracking-wider border-t border-gray-200 pt-2">
                         Direct SMED parallel processing.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- 5. ADVANCED ANALYTIC FRAMEWORKS -->
-    <section class="py-[60px] md:py-[80px] lg:py-[100px] px-6 bg-white border-b border-slate-200">
-        <div class="max-w-7xl mx-auto px-6">
-            <div class="mb-12 border-b border-slate-200 pb-4">
-                <span class="text-brand-orange font-black text-xs uppercase tracking-[0.2em]">Data Analysis</span>
-                <h3
-                    class="text-[20px] md:text-[24px] font-bold text-gray-900 font-black text-slate-900 uppercase tracking-tight mt-2">
+</div>
+</div>
+</div>
+</section>
+<!-- 5. ADVANCED ANALYTIC FRAMEWORKS -->
+<section class="py-[60px] md:py-[80px] lg:py-[100px] px-6 bg-white border-b border-slate-200">
+<div class="max-w-7xl mx-auto px-6">
+<div class="mb-12 border-b border-slate-200 pb-4">
+<span class="text-brand-orange font-black text-xs uppercase tracking-[0.2em]">Data Analysis</span>
+<h3 class="text-[20px] md:text-[24px] font-bold text-gray-900 font-black text-slate-900 uppercase tracking-tight mt-2">
                     Advanced Analytic
                     Frameworks</h3>
-            </div>
-
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-                <!-- Framework 1 -->
-                <div
-                    class="p-8 bg-slate-50 border border-slate-200 rounded-[6px] shadow-none hover:border-slate-400 hover:bg-white transition-colors">
-                    <h4
-                        class="font-black text-slate-900 text-lg uppercase tracking-wider mb-5 border-l-4 border-brand-orange pl-3">
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Framework 1 -->
+<div class="p-8 bg-slate-50 border border-slate-200 rounded-[6px] shadow-none hover:border-slate-400 hover:bg-white transition-colors">
+<h4 class="font-black text-slate-900 text-lg uppercase tracking-wider mb-5 border-l-4 border-brand-orange pl-3">
                         Fishbone (Ishikawa)</h4>
-                    <div class="space-y-4">
-                        <div>
-                            <span
-                                class="text-[10px] font-bold text-gray-600 uppercase tracking-widest block mb-1">Functional
+<div class="space-y-4">
+<div>
+<span class="text-[10px] font-bold text-gray-600 uppercase tracking-widest block mb-1">Functional
                                 Application</span>
-                            <p
-                                class="text-[15px] md:text-[17px] leading-[1.8] text-xs text-slate-800 font-bold leading-relaxed">
+<p class="text-[15px] md:text-[17px] leading-[1.8] text-xs text-slate-800 font-bold leading-relaxed">
                                 Cause-and-effect visualization
                                 mapping materials, men, machine, and method anomalies.</p>
-                        </div>
-                        <div>
-                            <span
-                                class="text-[10px] font-bold text-gray-600 uppercase tracking-widest block mb-1">Outcome
+</div>
+<div>
+<span class="text-[10px] font-bold text-gray-600 uppercase tracking-widest block mb-1">Outcome
                                 Objective</span>
-                            <p
-                                class="text-[15px] md:text-[17px] leading-[1.8] text-xs text-slate-800 font-bold leading-relaxed">
+<p class="text-[15px] md:text-[17px] leading-[1.8] text-xs text-slate-800 font-bold leading-relaxed">
                                 Preventing tunnel-vision by
                                 categorizing entire process ecosystems.</p>
-                        </div>
-                        <div>
-                            <span
-                                class="text-[10px] font-bold text-gray-600 uppercase tracking-widest block mb-1">Deployment
+</div>
+<div>
+<span class="text-[10px] font-bold text-gray-600 uppercase tracking-widest block mb-1">Deployment
                                 Scenario</span>
-                            <p
-                                class="text-[15px] md:text-[17px] leading-[1.8] text-xs text-slate-800 font-bold leading-relaxed">
+<p class="text-[15px] md:text-[17px] leading-[1.8] text-xs text-slate-800 font-bold leading-relaxed">
                                 System-wide unexpected defect
                                 rate spikes requiring immediate containment.</p>
-                        </div>
-                    </div>
-                </div>
-                <!-- Framework 2 -->
-                <div
-                    class="p-8 bg-slate-50 border border-slate-200 rounded-[6px] shadow-none hover:border-slate-400 hover:bg-white transition-colors">
-                    <h4
-                        class="font-black text-slate-900 text-lg uppercase tracking-wider mb-5 border-l-4 border-brand-orange pl-3">
+</div>
+</div>
+</div>
+<!-- Framework 2 -->
+<div class="p-8 bg-slate-50 border border-slate-200 rounded-[6px] shadow-none hover:border-slate-400 hover:bg-white transition-colors">
+<h4 class="font-black text-slate-900 text-lg uppercase tracking-wider mb-5 border-l-4 border-brand-orange pl-3">
                         Pareto Analysis (80/20)</h4>
-                    <div class="space-y-4">
-                        <div>
-                            <span
-                                class="text-[10px] font-bold text-gray-600 uppercase tracking-widest block mb-1">Functional
+<div class="space-y-4">
+<div>
+<span class="text-[10px] font-bold text-gray-600 uppercase tracking-widest block mb-1">Functional
                                 Application</span>
-                            <p
-                                class="text-[15px] md:text-[17px] leading-[1.8] text-xs text-slate-800 font-bold leading-relaxed">
+<p class="text-[15px] md:text-[17px] leading-[1.8] text-xs text-slate-800 font-bold leading-relaxed">
                                 Statistical algorithm isolating
                                 the critical 20% of causes responsible for 80% of waste.</p>
-                        </div>
-                        <div>
-                            <span
-                                class="text-[10px] font-bold text-gray-600 uppercase tracking-widest block mb-1">Outcome
+</div>
+<div>
+<span class="text-[10px] font-bold text-gray-600 uppercase tracking-widest block mb-1">Outcome
                                 Objective</span>
-                            <p
-                                class="text-[15px] md:text-[17px] leading-[1.8] text-xs text-slate-800 font-bold leading-relaxed">
+<p class="text-[15px] md:text-[17px] leading-[1.8] text-xs text-slate-800 font-bold leading-relaxed">
                                 Prioritizing high-leverage
                                 engineering resources toward maximum impact targets.</p>
-                        </div>
-                        <div>
-                            <span
-                                class="text-[10px] font-bold text-gray-600 uppercase tracking-widest block mb-1">Deployment
+</div>
+<div>
+<span class="text-[10px] font-bold text-gray-600 uppercase tracking-widest block mb-1">Deployment
                                 Scenario</span>
-                            <p
-                                class="text-[15px] md:text-[17px] leading-[1.8] text-xs text-slate-800 font-bold leading-relaxed">
+<p class="text-[15px] md:text-[17px] leading-[1.8] text-xs text-slate-800 font-bold leading-relaxed">
                                 Scrap allowance optimization
                                 across multiple stamping lines simultaneously.</p>
-                        </div>
-                    </div>
-                </div>
-                <!-- Framework 3 -->
-                <div
-                    class="p-8 bg-slate-50 border border-slate-200 rounded-[6px] shadow-none hover:border-slate-400 hover:bg-white transition-colors">
-                    <h4
-                        class="font-black text-slate-900 text-lg uppercase tracking-wider mb-5 border-l-4 border-brand-orange pl-3">
+</div>
+</div>
+</div>
+<!-- Framework 3 -->
+<div class="p-8 bg-slate-50 border border-slate-200 rounded-[6px] shadow-none hover:border-slate-400 hover:bg-white transition-colors">
+<h4 class="font-black text-slate-900 text-lg uppercase tracking-wider mb-5 border-l-4 border-brand-orange pl-3">
                         5-Why Root Logic</h4>
-                    <div class="space-y-4">
-                        <div>
-                            <span
-                                class="text-[10px] font-bold text-gray-600 uppercase tracking-widest block mb-1">Functional
+<div class="space-y-4">
+<div>
+<span class="text-[10px] font-bold text-gray-600 uppercase tracking-widest block mb-1">Functional
                                 Application</span>
-                            <p
-                                class="text-[15px] md:text-[17px] leading-[1.8] text-xs text-slate-800 font-bold leading-relaxed">
+<p class="text-[15px] md:text-[17px] leading-[1.8] text-xs text-slate-800 font-bold leading-relaxed">
                                 Recursive questioning algorithm
                                 bypassing immediate mechanical symptoms.</p>
-                        </div>
-                        <div>
-                            <span
-                                class="text-[10px] font-bold text-gray-600 uppercase tracking-widest block mb-1">Outcome
+</div>
+<div>
+<span class="text-[10px] font-bold text-gray-600 uppercase tracking-widest block mb-1">Outcome
                                 Objective</span>
-                            <p
-                                class="text-[15px] md:text-[17px] leading-[1.8] text-xs text-slate-800 font-bold leading-relaxed">
+<p class="text-[15px] md:text-[17px] leading-[1.8] text-xs text-slate-800 font-bold leading-relaxed">
                                 Isolating deep-tier procedural
                                 ignorance or sub-tier system failures.</p>
-                        </div>
-                        <div>
-                            <span
-                                class="text-[10px] font-bold text-gray-600 uppercase tracking-widest block mb-1">Deployment
+</div>
+<div>
+<span class="text-[10px] font-bold text-gray-600 uppercase tracking-widest block mb-1">Deployment
                                 Scenario</span>
-                            <p
-                                class="text-[15px] md:text-[17px] leading-[1.8] text-xs text-slate-800 font-bold leading-relaxed">
+<p class="text-[15px] md:text-[17px] leading-[1.8] text-xs text-slate-800 font-bold leading-relaxed">
                                 Single, high-severity
                                 non-conformance occurrences (NCMRs).</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- 6. NEW: ONGOING MONITORING & GOVERNANCE -->
-    <section class="py-[60px] md:py-[80px] lg:py-[100px] px-6 bg-slate-50 border-b border-slate-200">
-        <div class="max-w-7xl mx-auto px-6">
-            <div class="flex flex-col lg:flex-row gap-16 items-start">
-                <div class="lg:w-1/3">
-                    <span class="text-brand-orange font-black text-xs uppercase tracking-[0.2em]">Administrative
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 6. NEW: ONGOING MONITORING & GOVERNANCE -->
+<section class="py-[60px] md:py-[80px] lg:py-[100px] px-6 bg-slate-50 border-b border-slate-200">
+<div class="max-w-7xl mx-auto px-6">
+<div class="flex flex-col lg:flex-row gap-16 items-start">
+<div class="lg:w-1/3">
+<span class="text-brand-orange font-black text-xs uppercase tracking-[0.2em]">Administrative
                         Rigor</span>
-                    <h2
-                        class="text-[22px] md:text-[30px] lg:text-[36px] font-black text-gray-900 uppercase tracking-tight text-slate-900 mt-2 mb-6">
+<h2 class="text-[22px] md:text-[30px] lg:text-[36px] font-black text-gray-900 uppercase tracking-tight text-slate-900 mt-2 mb-6">
                         Ongoing Monitoring
-                        <br>&amp; Governance
+                        <br/>&amp; Governance
                     </h2>
-                    <p
-                        class="text-[15px] md:text-[17px] leading-[1.8] text-gray-600 font-bold leading-relaxed border-l-4 border-slate-300 pl-4">
+<p class="text-[15px] md:text-[17px] leading-[1.8] text-gray-600 font-bold leading-relaxed border-l-4 border-slate-300 pl-4">
                         Optimization degrades into chaos without relentless tracking. We enforce strict administrative
                         oversight loops.
                     </p>
-                </div>
-
-                <div class="lg:w-2/3 w-full">
-                    <ul class="space-y-0 border border-slate-200 bg-white">
-                        <li class="flex items-center gap-6 p-6 border-b border-slate-200">
-                            <i data-lucide="clipboard-list" class="w-6 h-6 text-brand-orange shrink-0"></i>
-                            <span class="font-bold text-slate-900 uppercase tracking-wider text-sm">Daily KPI Review
+</div>
+<div class="lg:w-2/3 w-full">
+<ul class="space-y-0 border border-slate-200 bg-white">
+<li class="flex items-center gap-6 p-6 border-b border-slate-200">
+<i class="w-6 h-6 text-brand-orange shrink-0" data-lucide="clipboard-list"></i>
+<span class="font-bold text-slate-900 uppercase tracking-wider text-sm">Daily KPI Review
                                 Boards</span>
-                        </li>
-                        <li class="flex items-center gap-6 p-6 border-b border-slate-200">
-                            <i data-lucide="crosshair" class="w-6 h-6 text-brand-orange shrink-0"></i>
-                            <span class="font-bold text-slate-900 uppercase tracking-wider text-sm">Weekly CAPA
+</li>
+<li class="flex items-center gap-6 p-6 border-b border-slate-200">
+<i class="w-6 h-6 text-brand-orange shrink-0" data-lucide="crosshair"></i>
+<span class="font-bold text-slate-900 uppercase tracking-wider text-sm">Weekly CAPA
                                 Cross-Functional Reviews</span>
-                        </li>
-                        <li class="flex items-center gap-6 p-6 border-b border-slate-200">
-                            <i data-lucide="file-search" class="w-6 h-6 text-brand-orange shrink-0"></i>
-                            <span class="font-bold text-slate-900 uppercase tracking-wider text-sm">Monthly Operational
+</li>
+<li class="flex items-center gap-6 p-6 border-b border-slate-200">
+<i class="w-6 h-6 text-brand-orange shrink-0" data-lucide="file-search"></i>
+<span class="font-bold text-slate-900 uppercase tracking-wider text-sm">Monthly Operational
                                 Variance Audits</span>
-                        </li>
-                        <li class="flex items-center gap-6 p-6 border-b border-slate-200">
-                            <i data-lucide="folder-check" class="w-6 h-6 text-brand-orange shrink-0"></i>
-                            <span class="font-bold text-slate-900 uppercase tracking-wider text-sm">Control Plan
+</li>
+<li class="flex items-center gap-6 p-6 border-b border-slate-200">
+<i class="w-6 h-6 text-brand-orange shrink-0" data-lucide="folder-check"></i>
+<span class="font-bold text-slate-900 uppercase tracking-wider text-sm">Control Plan
                                 Live-Documentation</span>
-                        </li>
-                        <li class="flex items-center gap-6 p-6">
-                            <i data-lucide="alert-triangle" class="w-6 h-6 text-brand-orange shrink-0"></i>
-                            <span class="font-bold text-slate-900 uppercase tracking-wider text-sm">Immediate Leadership
+</li>
+<li class="flex items-center gap-6 p-6">
+<i class="w-6 h-6 text-brand-orange shrink-0" data-lucide="alert-triangle"></i>
+<span class="font-bold text-slate-900 uppercase tracking-wider text-sm">Immediate Leadership
                                 Escalation Triggers</span>
-                        </li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- 7. NEW: CI IMPACT FOR OEM CLIENTS -->
-    <section class="py-[60px] md:py-[80px] lg:py-[100px] px-6 bg-white">
-        <div class="max-w-7xl mx-auto px-6">
-            <div class="mb-16 text-center">
-                <h2
-                    class="text-[22px] md:text-[30px] lg:text-[36px] font-black text-gray-900 uppercase tracking-tight text-slate-900 mt-2">
+</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+<!-- 7. NEW: CI IMPACT FOR OEM CLIENTS -->
+<section class="py-[60px] md:py-[80px] lg:py-[100px] px-6 bg-white">
+<div class="max-w-7xl mx-auto px-6">
+<div class="mb-16 text-center">
+<h2 class="text-[22px] md:text-[30px] lg:text-[36px] font-black text-gray-900 uppercase tracking-tight text-slate-900 mt-2">
                     Continuous Improvement
                     Advantage for OEM Programs</h2>
-                <div class="w-16 h-1 bg-brand-orange mt-6 mx-auto rounded-none"></div>
-            </div>
-
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-                <div class="border border-slate-200 p-8 rounded-[4px] bg-slate-50 border-t-4 border-t-slate-900">
-                    <h3
-                        class="text-[20px] md:text-[24px] font-bold text-gray-900 font-black text-lg uppercase tracking-wider mb-3 text-slate-900">
+<div class="w-16 h-1 bg-brand-orange mt-6 mx-auto rounded-none"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<div class="border border-slate-200 p-8 rounded-[4px] bg-slate-50 border-t-4 border-t-slate-900">
+<h3 class="text-[20px] md:text-[24px] font-bold text-gray-900 font-black text-lg uppercase tracking-wider mb-3 text-slate-900">
                         Reduced Lifecycle Cost
                     </h3>
-                    <p class="text-[15px] md:text-[17px] leading-[1.8] text-gray-600 font-bold leading-relaxed">
+<p class="text-[15px] md:text-[17px] leading-[1.8] text-gray-600 font-bold leading-relaxed">
                         Efficiency gains compounded
                         year-over-year absorb inflationary impacts, stabilizing unit costs throughout the component
                         lifecycle.</p>
-                </div>
-                <div class="border border-slate-200 p-8 rounded-[4px] bg-slate-50 border-t-4 border-t-brand-orange">
-                    <h3
-                        class="text-[20px] md:text-[24px] font-bold text-gray-900 font-black text-lg uppercase tracking-wider mb-3 text-slate-900">
+</div>
+<div class="border border-slate-200 p-8 rounded-[4px] bg-slate-50 border-t-4 border-t-brand-orange">
+<h3 class="text-[20px] md:text-[24px] font-bold text-gray-900 font-black text-lg uppercase tracking-wider mb-3 text-slate-900">
                         Stable Quality Baselines
                     </h3>
-                    <p class="text-[15px] md:text-[17px] leading-[1.8] text-gray-600 font-bold leading-relaxed">Variance
+<p class="text-[15px] md:text-[17px] leading-[1.8] text-gray-600 font-bold leading-relaxed">Variance
                         extraction results in
                         exceptionally tight Cp/Cpk ratings across massive production volumes without deviation.</p>
-                </div>
-                <div class="border border-slate-200 p-8 rounded-[4px] bg-slate-50 border-t-4 border-t-slate-900">
-                    <h3
-                        class="text-[20px] md:text-[24px] font-bold text-gray-900 font-black text-lg uppercase tracking-wider mb-3 text-slate-900">
+</div>
+<div class="border border-slate-200 p-8 rounded-[4px] bg-slate-50 border-t-4 border-t-slate-900">
+<h3 class="text-[20px] md:text-[24px] font-bold text-gray-900 font-black text-lg uppercase tracking-wider mb-3 text-slate-900">
                         Faster Production
                         Ramp-Up</h3>
-                    <p class="text-[15px] md:text-[17px] leading-[1.8] text-gray-600 font-bold leading-relaxed">Rigid
+<p class="text-[15px] md:text-[17px] leading-[1.8] text-gray-600 font-bold leading-relaxed">Rigid
                         frameworks immediately correct
                         initial run friction, allowing us to hit target TAKT times aggressively early.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- 8. FINAL CTA -->
-    <section
-        class="py-[60px] md:py-[80px] lg:py-[100px] px-6 bg-white border-t-4 border-brand-orange relative overflow-hidden">
-        <div class="max-w-5xl mx-auto text-center relative z-10 px-6">
-            <h2
-                class="text-[22px] md:text-[30px] lg:text-[36px] font-black text-gray-900 uppercase tracking-tight mb-8">
+</div>
+</div>
+</div>
+</section>
+<!-- 8. FINAL CTA -->
+<section class="py-[60px] md:py-[80px] lg:py-[100px] px-6 bg-white border-t-4 border-brand-orange relative overflow-hidden">
+<div class="max-w-5xl mx-auto text-center relative z-10 px-6">
+<h2 class="text-[22px] md:text-[30px] lg:text-[36px] font-black text-gray-900 uppercase tracking-tight mb-8">
                 Engineer Optimization Into Every Production Cycle
             </h2>
-            <p
-                class="text-[15px] md:text-[17px] leading-[1.8] text-gray-600 font-bold lg:text-base uppercase tracking-wider mb-12 max-w-3xl mx-auto border-l-4 border-r-4 border-brand-orange px-6 py-2">
+<p class="text-[15px] md:text-[17px] leading-[1.8] text-gray-600 font-bold lg:text-base uppercase tracking-wider mb-12 max-w-3xl mx-auto border-l-4 border-r-4 border-brand-orange px-6 py-2">
                 Deploy disciplined CI frameworks that transform variance into measurable performance gains.
             </p>
-            <div class="flex flex-col sm:flex-row items-center justify-center gap-6 mt-8">
-                <a href="contact.html"
-                    class="inline-flex items-center justify-center gap-3 bg-brand-orange hover:bg-orange-600 text-white px-10 py-5 rounded-sm font-black uppercase tracking-widest text-sm transition-colors w-full sm:w-auto">
-                    Submit Engineering Inquiry <i data-lucide="arrow-right" class="w-5 h-5"></i>
-                </a>
-                <a href="contact.html"
-                    class="inline-flex items-center justify-center gap-3 bg-transparent border-2 border-slate-700 hover:border-slate-500 text-gray-900 px-10 py-5 rounded-sm font-black uppercase tracking-widest text-sm transition-colors w-full sm:w-auto">
+<div class="flex flex-col sm:flex-row items-center justify-center gap-6 mt-8">
+<a class="inline-flex items-center justify-center gap-3 bg-brand-orange hover:bg-orange-600 text-white px-10 py-5 rounded-sm font-black uppercase tracking-widest text-sm transition-colors w-full sm:w-auto" href="contact.html">
+                    Submit Engineering Inquiry <i class="w-5 h-5" data-lucide="arrow-right"></i>
+</a>
+<a class="inline-flex items-center justify-center gap-3 bg-transparent border-2 border-slate-700 hover:border-slate-500 text-gray-900 px-10 py-5 rounded-sm font-black uppercase tracking-widest text-sm transition-colors w-full sm:w-auto" href="contact.html">
                     Connect With Optimization Team
                 </a>
-            </div>
-        </div>
-    </section>
-    <!-- Original Footer Details -->
-
-    <!-- Bottom Footer -->
-
-                    <!-- Footer -->
-    <footer class="bg-white border-t border-gray-100">
-        <div class="max-w-7xl mx-auto px-6">
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-12 lg:gap-8">
-
-                <!-- Column 1: Logo & About -->
-                <div class="lg:col-span-4 space-y-8">
-                    <a href="index.html" class="inline-block">
-                        <img loading="eager" fetchpriority="high" decoding="async" width="300" height="84" src="uploads/logo_opt.webp" alt="Sivam Itech Logo"
-                            class="h-28 md:h-24 lg:h-32 w-auto object-contain">
-                    </a>
-                    <p class="text-zinc-600 text-[14px] leading-relaxed max-w-sm font-medium">
+</div>
+</div>
+</section>
+<!-- Original Footer Details -->
+<!-- Bottom Footer -->
+<!-- Footer -->
+<footer class="bg-white border-t border-gray-100">
+<div class="max-w-7xl mx-auto px-6">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-12 lg:gap-8">
+<!-- Column 1: Logo & About -->
+<div class="lg:col-span-4 space-y-8">
+<a class="inline-block" href="index.html">
+<img alt="Sivam Itech Logo" class="h-28 md:h-24 lg:h-32 w-auto object-contain" decoding="async" height="84" loading="lazy" src="uploads/logo.webp" width="300"/>
+</a>
+<p class="text-zinc-600 text-[14px] leading-relaxed max-w-sm font-medium">
                         Redefining precision and synergy in the industrial sector. From concept to complex component
                         manufacturing with unmatched excellence and technical leadership.
                     </p>
-                </div>
-
-                <!-- Column 2: Company -->
-                <div class="lg:col-span-2">
-                    <h5 class="footer-section-title">COMPANY</h5>
-                    <ul class="space-y-4 text-[14px] font-semibold text-gray-500">
-                        <li><a href="about.html" class="hover:text-brand-orange transition-colors">About Us</a></li>
-                        <li><a href="infrastructure.html" class="hover:text-brand-orange transition-colors">Infrastructure</a></li>
-                        <li><a href="products.html" class="hover:text-brand-orange transition-colors">Products</a></li>
-                        <li><a href="careers.html" class="hover:text-brand-orange transition-colors">Careers</a></li>
-                        <li><a href="contact.html" class="hover:text-brand-orange transition-colors">Contact Us</a></li>
-                    </ul>
-                </div>
-
-                <!-- Column 3: Connect -->
-                <div class="lg:col-span-3">
-                    <h5 class="footer-section-title">CONNECT</h5>
-                    <div class="space-y-6">
-                        <!-- Address -->
-                        <div class="flex gap-4">
-                            <div class="footer-icon-circle">
-                                <i data-lucide="map-pin" class="w-5 h-5"></i>
-                            </div>
-                            <p class="text-[13px] font-bold text-gray-600 leading-relaxed">
+</div>
+<!-- Column 2: Company -->
+<div class="lg:col-span-2">
+<h5 class="footer-section-title">COMPANY</h5>
+<ul class="space-y-4 text-[14px] font-semibold text-gray-500">
+<li><a class="hover:text-brand-orange transition-colors" href="about.html">About Us</a></li>
+<li><a class="hover:text-brand-orange transition-colors" href="infrastructure.html">Infrastructure</a></li>
+<li><a class="hover:text-brand-orange transition-colors" href="products.html">Products</a></li>
+<li><a class="hover:text-brand-orange transition-colors" href="careers.html">Careers</a></li>
+<li><a class="hover:text-brand-orange transition-colors" href="contact.html">Contact Us</a></li>
+</ul>
+</div>
+<!-- Column 3: Connect -->
+<div class="lg:col-span-3">
+<h5 class="footer-section-title">CONNECT</h5>
+<div class="space-y-6">
+<!-- Address -->
+<div class="flex gap-4">
+<div class="footer-icon-circle">
+<i class="w-5 h-5" data-lucide="map-pin"></i>
+</div>
+<p class="text-[13px] font-bold text-gray-600 leading-relaxed">
                                 No. 115 / 2A, Mahalakshmi Nagar Extension, Noombal, Chennai – 600 077, India.
                             </p>
-                        </div>
-
-                        <!-- Phone -->
-                        <div class="flex gap-4">
-                            <div class="footer-icon-circle">
-                                <i data-lucide="phone" class="w-5 h-5"></i>
-                            </div>
-                            <div class="flex flex-col text-[13px] font-bold text-gray-600 space-y-1">
-                                <a href="tel:+919884426111" class="hover:text-brand-orange transition-colors">+91 98844 26111</a>
-                                <a href="tel:+918428283013" class="hover:text-brand-orange transition-colors">+91 84282 83013</a>
-                            </div>
-                        </div>
-
-                        <!-- Email -->
-                        <div class="flex gap-4">
-                            <div class="footer-icon-circle">
-                                <i data-lucide="mail" class="w-5 h-5"></i>
-                            </div>
-                            <div class="flex flex-col text-[13px] font-bold text-gray-600 space-y-1">
-                                <a href="mailto:Vijayakumar.k@sivamitech.com" class="hover:text-brand-orange transition-colors">Vijayakumar.k@sivamitech.com</a>
-                                <a href="mailto:Nagendran.p@sivamitech.com" class="hover:text-brand-orange transition-colors">Nagendran.p@sivamitech.com</a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Column 4: Follow & Newsletter -->
-                <div class="lg:col-span-3 space-y-10">
-                    <div>
-                        <h5 class="footer-section-title">FOLLOW US</h5>
-                        <div class="space-y-3">
-                            <a href="https://www.linkedin.com/company/sivam-itech-metal-forming-industries/" target="_blank" class="footer-social-block">
-                                <div class="footer-social-icon">
-                                    <i class="fa-brands fa-linkedin-in text-[1.2rem] text-[#0A66C2]"></i>
-                                </div>
-                                <span class="text-[13px] font-bold text-gray-700">LinkedIn</span>
-                            </a>
-                            <a href="https://wa.me/919884426111" target="_blank" class="footer-social-block">
-                                <div class="footer-social-icon">
-                                    <i class="fa-brands fa-whatsapp text-[1.2rem] text-[#25D366]"></i>
-                                </div>
-                                <span class="text-[13px] font-bold text-gray-700">WhatsApp</span>
-                            </a>
-                        </div>
-                    </div>
-
-                    <div>
-                        <h5 class="footer-section-title">NEWSLETTER</h5>
-                        <div class="footer-newsletter-box">
-                            <input type="email" placeholder="Corporate email" class="footer-newsletter-input">
-                            <button class="w-10 h-10 bg-brand-orange text-white rounded-xl flex items-center justify-center hover:bg-orange-700 transition-all">
-                                <i data-lucide="send" class="w-4 h-4"></i>
-                            </button>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </footer>
-
-    <!-- Bottom Bar -->
-    <div class="footer-bottom-dark px-6">
-        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-6">
-            <div class="flex items-center gap-6">
-                <a href="about.html" class="footer-bottom-link">Our History</a>
-                <span class="opacity-10 text-gray-300">|</span>
-                <a href="infrastructure.html" class="footer-bottom-link">What We Do</a>
-                <span class="opacity-10 text-gray-300">|</span>
-                <a href="contact.html" class="footer-bottom-link">Support Centre</a>
-            </div>
-            <div class="text-right">
-                <p class="text-[11px] font-semibold text-gray-400 uppercase tracking-widest">
+</div>
+<!-- Phone -->
+<div class="flex gap-4">
+<div class="footer-icon-circle">
+<i class="w-5 h-5" data-lucide="phone"></i>
+</div>
+<div class="flex flex-col text-[13px] font-bold text-gray-600 space-y-1">
+<a class="hover:text-brand-orange transition-colors" href="tel:+919884426111">+91 98844 26111</a>
+<a class="hover:text-brand-orange transition-colors" href="tel:+918428283013">+91 84282 83013</a>
+</div>
+</div>
+<!-- Email -->
+<div class="flex gap-4">
+<div class="footer-icon-circle">
+<i class="w-5 h-5" data-lucide="mail"></i>
+</div>
+<div class="flex flex-col text-[13px] font-bold text-gray-600 space-y-1">
+<a class="hover:text-brand-orange transition-colors" href="mailto:Vijayakumar.k@sivamitech.com">Vijayakumar.k@sivamitech.com</a>
+<a class="hover:text-brand-orange transition-colors" href="mailto:Nagendran.p@sivamitech.com">Nagendran.p@sivamitech.com</a>
+</div>
+</div>
+</div>
+</div>
+<!-- Column 4: Follow & Newsletter -->
+<div class="lg:col-span-3 space-y-10">
+<div>
+<h5 class="footer-section-title">FOLLOW US</h5>
+<div class="space-y-3">
+<a class="footer-social-block" href="https://www.linkedin.com/company/sivam-itech-metal-forming-industries/" target="_blank">
+<div class="footer-social-icon">
+<i class="fa-brands fa-linkedin-in text-[1.2rem] text-[#0A66C2]"></i>
+</div>
+<span class="text-[13px] font-bold text-gray-700">LinkedIn</span>
+</a>
+<a class="footer-social-block" href="https://wa.me/919884426111" target="_blank">
+<div class="footer-social-icon">
+<i class="fa-brands fa-whatsapp text-[1.2rem] text-[#25D366]"></i>
+</div>
+<span class="text-[13px] font-bold text-gray-700">WhatsApp</span>
+</a>
+</div>
+</div>
+<div>
+<h5 class="footer-section-title">NEWSLETTER</h5>
+<div class="footer-newsletter-box">
+<input class="footer-newsletter-input" placeholder="Corporate email" type="email"/>
+<button class="w-10 h-10 bg-brand-orange text-white rounded-xl flex items-center justify-center hover:bg-orange-700 transition-all">
+<i class="w-4 h-4" data-lucide="send"></i>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</footer>
+<!-- Bottom Bar -->
+<div class="footer-bottom-dark px-6">
+<div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-6">
+<div class="flex items-center gap-6">
+<a class="footer-bottom-link" href="about.html">Our History</a>
+<span class="opacity-10 text-gray-300">|</span>
+<a class="footer-bottom-link" href="infrastructure.html">What We Do</a>
+<span class="opacity-10 text-gray-300">|</span>
+<a class="footer-bottom-link" href="contact.html">Support Centre</a>
+</div>
+<div class="text-right">
+<p class="text-[11px] font-semibold text-gray-400 uppercase tracking-widest">
                     © 2024 Sivam Itech Metal Forming Industries. Precision Simplified.
                 </p>
-                <p class="text-[13px] text-gray-400 mt-1 font-medium italic">
-                    Designed and Developed by <a href="https://mrcodershub.in/" target="_blank" class="text-brand-orange hover:underline transition-all">MR Coders Hub</a>
-                </p>
-            </div>
-        </div>
-    </div>
-    </div>
-    </div>
-    </div>
-    </div>
-    
-
-    <!-- Custom JS and Lucide Icons -->
-    <script src="https://unpkg.com/lucide@latest" defer></script>
-    <script>
+<p class="text-[13px] text-gray-400 mt-1 font-medium italic">
+                    Designed and Developed by <a class="text-brand-orange hover:underline transition-all" href="https://mrcodershub.in/" target="_blank">MR Coders Hub</a>
+</p>
+</div>
+</div>
+</div>
+<!-- Custom JS and Lucide Icons -->
+<script defer="" src="https://unpkg.com/lucide@latest"></script>
+<script>
         document.addEventListener("DOMContentLoaded", function () {
             lucide.createIcons();
         });
     </script>
-    <script src="assets/js/main.min.js" defer></script>
+<script defer="" src="assets/js/main.min.js"></script>
 </body>
-

@@ -1,27 +1,72 @@
-<head>
-    <meta charset="UTF-8">
-    <meta http-equiv="Cache-Control" content="public, max-age=31536000">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Automated Press Shop | SIVAM ITECH</title>
-
-    <!-- Preconnect for performance -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="preconnect" href="https://unpkg.com">
-
-    <!-- Defer non-critical scripts -->
-    <script src="https://cdn.tailwindcss.com"></script>
-
-    <!-- Custom CSS -->
-    <link rel="stylesheet" href="assets/css/style.min.css">
-
-    <!-- Favicon -->
-    <link rel="icon" type="image/png" href="uploads/favicon.png">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-</head>
-
+<head><link as="image" fetchpriority="high" href="uploads/automate.webp" rel="preload"/>
+<meta charset="utf-8"/>
+<meta content="public, max-age=31536000" http-equiv="Cache-Control"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Automated Press Shop | SIVAM ITECH</title>
+<!-- Preconnect for performance -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&amp;family=Playfair+Display:wght@400;700&amp;family=Roboto+Condensed:wght@700&amp;display=swap" rel="stylesheet"/>
+<link href="https://unpkg.com" rel="preconnect"/>
+<!-- Defer non-critical scripts -->
+<script src="https://cdn.tailwindcss.com"></script>
+<!-- Custom CSS -->
+<style>
+:root {
+    --brand-orange: #EB690A;
+    --brand-dark: #1A1A1A;
+    --whatsapp-green: #25D366;
+}
+html { background-color: #ffffff; }
+body {
+    font-family: 'Inter', sans-serif;
+    scroll-behavior: smooth;
+    background: transparent;
+}
+h1, h2, h3, .brand-font {
+    font-family: 'Roboto Condensed', sans-serif;
+    text-transform: uppercase;
+    letter-spacing: -0.02em;
+}
+* { box-sizing: border-box; }
+html, body {
+    overflow-x: hidden !important;
+    position: relative;
+    max-width: 100vw;
+    margin: 0; padding: 0; width: 100%;
+}
+.glass-nav {
+    background: transparent;
+    transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+    height: 140px; display: flex; align-items: center; border-bottom: 1px solid transparent;
+}
+.glass-nav.scrolled {
+    height: 100px; background: rgba(255, 255, 255, 0.98);
+    backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px);
+    border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+}
+.nav-container {
+    max-width: 1400px; margin: 0 auto; padding: 0 2rem; width: 100%;
+    display: flex; justify-content: space-between; align-items: center; position: relative;
+}
+.nav-pill-wrapper { display: flex; align-items: center; gap: 0.5rem; transition: all 0.5s ease; }
+.glass-nav.scrolled .nav-pill-wrapper { background: transparent; box-shadow: none; }
+.glass-nav img {
+    display: block; flex-shrink: 0; height: 112px; width: auto; object-fit: contain;
+    margin: 5px 0; transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.glass-nav.scrolled img { height: 80px; }
+::selection { background-color: var(--brand-orange); color: #1A1A1A; -webkit-text-fill-color: #1A1A1A; }
+::-moz-selection { background-color: var(--brand-orange); color: #1A1A1A; }
+.text-brand-orange { color: var(--brand-orange); }
+.bg-brand-orange { background-color: var(--brand-orange); }
+</style>
+<!-- Favicon -->
+<link href="uploads/favicon.png" rel="icon" type="image/png"/>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet"/>
+<link href="assets/css/style.min.css" media="print" onload="this.media='all'" rel="stylesheet"/><noscript><link href="assets/css/style.min.css" rel="stylesheet"/></noscript></head>
 <body class="bg-white text-gray-600 font-sans antialiased overflow-x-hidden selection:bg-brand-orange pb-10 md:pb-0">
-    <script>
+<script>
         tailwind.config = {
             theme: {
                 extend: {
@@ -34,7 +79,7 @@
             }
         }
     </script>
-    <style>
+<style>
         html {
             scroll-behavior: smooth;
         }
@@ -67,511 +112,446 @@
             background-size: 32px 32px;
         }
     </style>
-
-
-
-
-    
-
-    <!-- Navigation (Consistent with Homepage) -->
-                                                    <nav class="sticky top-0 w-full z-50 glass-nav">
-        <div class="nav-container">
-            <!-- Logo Section -->
-            <a href="index.html" class="flex items-center group">
-                <img decoding="async" width="343" height="96" loading="eager" src="uploads/logo_opt.webp"
-                    alt="Sivam Itech Metal Forming Industries Official Logo"
-                    class="h-20 md:h-24 lg:h-28 w-auto object-contain transition-transform duration-500 group-hover:scale-105">
-            </a>
-
-            <!-- Navigation Links - Centered Menu -->
-            <div class="hidden lg:flex items-center justify-center flex-grow">
-                <div class="nav-pill-wrapper">
-                    <a href="index.html" class="nav-link ">Home</a>
-                    <a href="about.html" class="nav-link ">About Us</a>
-                    <a href="infrastructure.html" class="nav-link ">Infrastructure</a>
-                    <a href="products.html" class="nav-link ">Products</a>
-                    <a href="careers.html" class="nav-link ">Careers</a>
-                    <a href="contact.html" class="nav-link ">Contact Us</a>
-                </div>
-            </div>
-
-            <!-- CTA Section -->
-            <div class="flex items-center gap-6">
-                <a href="inquire.html" class="hidden md:flex btn-orange-premium">
+<!-- Navigation (Consistent with Homepage) -->
+<nav class="sticky top-0 w-full z-50 glass-nav">
+<div class="nav-container">
+<!-- Logo Section -->
+<a class="flex items-center group" href="index.html">
+<img alt="Sivam Itech Metal Forming Industries Official Logo" class="h-20 md:h-24 lg:h-28 w-auto object-contain transition-transform duration-500 group-hover:scale-105" decoding="async" height="96" loading="eager" src="uploads/logo.webp" width="343"/>
+</a>
+<!-- Navigation Links - Centered Menu -->
+<div class="hidden lg:flex items-center justify-center flex-grow">
+<div class="nav-pill-wrapper">
+<a class="nav-link" href="index.html">Home</a>
+<a class="nav-link" href="about.html">About Us</a>
+<a class="nav-link" href="infrastructure.html">Infrastructure</a>
+<a class="nav-link" href="products.html">Products</a>
+<a class="nav-link" href="careers.html">Careers</a>
+<a class="nav-link" href="contact.html">Contact Us</a>
+</div>
+</div>
+<!-- CTA Section -->
+<div class="flex items-center gap-6">
+<a class="hidden md:flex btn-orange-premium" href="inquire.html">
                     Inquire Now
                 </a>
-
-                <!-- Mobile Menu Button -->
-                <button type="button" id="mobile-menu-btn"
-                    class="lg:hidden p-2 text-gray-700 hover:text-brand-orange transition-all duration-300"
-                    title="Toggle mobile menu">
-                    <i data-lucide="menu" class="w-7 h-7"></i>
-                </button>
-            </div>
-        </div>
-
-        <!-- Mobile Menu -->
-        <div id="mobile-menu">
-            <div class="px-8 py-6 flex flex-col h-full bg-white/95">
-                <a href="index.html" class="nav-link-mobile ">Home</a>
-                <a href="about.html" class="nav-link-mobile ">About Us</a>
-                <a href="infrastructure.html" class="nav-link-mobile ">Infrastructure</a>
-                <a href="products.html" class="nav-link-mobile ">Products</a>
-                <a href="careers.html" class="nav-link-mobile ">Careers</a>
-                <a href="contact.html" class="nav-link-mobile ">Contact Us</a>
-                <a href="inquire.html" class="btn-orange-premium px-8 py-4 text-center mt-8 rounded-xl shadow-xl">Inquire Now</a>
-            </div>
-        </div>
-    </nav>
-
-    <!-- HERO SECTION -->
-    <section class="relative bg-charcoal text-white py-[120px]">
-        <div class="absolute inset-0 bg-[url('uploads/automate.avif')] bg-cover bg-center opacity-20"></div>
-
-        <div class="relative max-w-7xl mx-auto px-6 grid lg:grid-cols-2 gap-20 items-center">
-
-            <div class="space-y-8">
-                <span class="text-brand-orange uppercase tracking-[0.4em] text-xs font-bold">
+<!-- Mobile Menu Button -->
+<button class="lg:hidden p-2 text-gray-700 hover:text-brand-orange transition-all duration-300" id="mobile-menu-btn" title="Toggle mobile menu" type="button">
+<i class="w-7 h-7" data-lucide="menu"></i>
+</button>
+</div>
+</div>
+<!-- Mobile Menu -->
+<div id="mobile-menu">
+<div class="px-8 py-6 flex flex-col h-full bg-white/95">
+<a class="nav-link-mobile" href="index.html">Home</a>
+<a class="nav-link-mobile" href="about.html">About Us</a>
+<a class="nav-link-mobile" href="infrastructure.html">Infrastructure</a>
+<a class="nav-link-mobile" href="products.html">Products</a>
+<a class="nav-link-mobile" href="careers.html">Careers</a>
+<a class="nav-link-mobile" href="contact.html">Contact Us</a>
+<a class="btn-orange-premium px-8 py-4 text-center mt-8 rounded-xl shadow-xl" href="inquire.html">Inquire Now</a>
+</div>
+</div>
+</nav>
+<!-- HERO SECTION -->
+<section class="relative bg-charcoal text-white py-[120px]">
+<div class="absolute inset-0 bg-cover bg-center opacity-20"><img alt="Optimized Background Banners" class="absolute inset-0 w-full h-full object-cover select-none pointer-events-none z-0" decoding="async" loading="lazy" src="uploads/automate.webp"/></div>
+<div class="relative max-w-7xl mx-auto px-6 grid lg:grid-cols-2 gap-20 items-center">
+<div class="space-y-8">
+<span class="text-brand-orange uppercase tracking-[0.4em] text-xs font-bold">
                     Automotive Manufacturing Division
                 </span>
-
-                <h1 class="text-5xl lg:text-6xl font-black uppercase leading-tight">
+<h1 class="text-5xl lg:text-6xl font-black uppercase leading-tight">
                     Automated Press Shop
                 </h1>
-
-                <p class="text-slate-300 text-lg max-w-xl leading-relaxed">
+<p class="text-slate-300 text-lg max-w-xl leading-relaxed">
                     High-tonnage synchronized press lines engineered for structural automotive
                     components with 24/7 production capability and zero-defect quality benchmarks.
                 </p>
-
-                <div class="flex gap-6 pt-6">
-                    <a href="contact.html"
-                        class="bg-brand-orange px-10 py-4 rounded-full text-xs uppercase tracking-widest font-bold">
+<div class="flex gap-6 pt-6">
+<a class="bg-brand-orange px-10 py-4 rounded-full text-xs uppercase tracking-widest font-bold" href="contact.html">
                         Request Technical Discussion
                     </a>
-
-                    <a href="assets/SIVAM_ITECH_Profile.pdf" target="_blank"
-                        class="border border-white/30 px-10 py-4 rounded-full text-xs uppercase tracking-widest">
+<a class="border border-white/30 px-10 py-4 rounded-full text-xs uppercase tracking-widest" href="assets/SIVAM_ITECH_Profile.pdf" target="_blank">
                         Download Capability Deck
                     </a>
-                </div>
-            </div>
-
-            <div class="grid grid-cols-2 gap-10 text-center">
-                <div>
-                    <p class="text-5xl font-black text-brand-orange">400T</p>
-                    <p class="text-xs uppercase tracking-widest text-slate-400 mt-2">Max Press Capacity</p>
-                </div>
-                <div>
-                    <p class="text-5xl font-black text-brand-orange">0 PPM</p>
-                    <p class="text-xs uppercase tracking-widest text-slate-400 mt-2">Quality Target</p>
-                </div>
-                <div>
-                    <p class="text-5xl font-black text-brand-orange">45s</p>
-                    <p class="text-xs uppercase tracking-widest text-slate-400 mt-2">Cycle Time</p>
-                </div>
-                <div>
-                    <p class="text-5xl font-black text-brand-orange">24/7</p>
-                    <p class="text-xs uppercase tracking-widest text-slate-400 mt-2">Operational Uptime</p>
-                </div>
-            </div>
-
-        </div>
-    </section>
-
-    <!-- Facility Core Overview -->
-    <section class="py-[80px] lg:py-[120px] bg-white relative overflow-hidden">
-        <div class="max-w-7xl mx-auto px-6 relative z-10">
-            <div class="grid lg:grid-cols-2 gap-24 items-center">
-                <div class="space-y-10">
-                    <div class="space-y-4">
-                        <div class="flex items-center gap-4 text-brand-orange">
-                            <div class="w-12 h-[2px] bg-brand-orange"></div>
-                            <span class="text-xs font-black uppercase tracking-[0.3em]">Facility Profile</span>
-                        </div>
-                        <h2 class="text-4xl lg:text-5xl font-black text-gray-900 uppercase leading-[1.1]">
-                            Automated Press Shop <br><span class="text-brand-orange">Infrastructure</span>
-                        </h2>
-                    </div>
-
-                    <div class="space-y-6 text-gray-600 text-lg leading-relaxed font-medium">
-                        <p>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-10 text-center">
+<div>
+<p class="text-5xl font-black text-brand-orange">400T</p>
+<p class="text-xs uppercase tracking-widest text-slate-400 mt-2">Max Press Capacity</p>
+</div>
+<div>
+<p class="text-5xl font-black text-brand-orange">0 PPM</p>
+<p class="text-xs uppercase tracking-widest text-slate-400 mt-2">Quality Target</p>
+</div>
+<div>
+<p class="text-5xl font-black text-brand-orange">45s</p>
+<p class="text-xs uppercase tracking-widest text-slate-400 mt-2">Cycle Time</p>
+</div>
+<div>
+<p class="text-5xl font-black text-brand-orange">24/7</p>
+<p class="text-xs uppercase tracking-widest text-slate-400 mt-2">Operational Uptime</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Facility Core Overview -->
+<section class="py-[80px] lg:py-[120px] bg-white relative overflow-hidden">
+<div class="max-w-7xl mx-auto px-6 relative z-10">
+<div class="grid lg:grid-cols-2 gap-24 items-center">
+<div class="space-y-10">
+<div class="space-y-4">
+<div class="flex items-center gap-4 text-brand-orange">
+<div class="w-12 h-[2px] bg-brand-orange"></div>
+<span class="text-xs font-black uppercase tracking-[0.3em]">Facility Profile</span>
+</div>
+<h2 class="text-4xl lg:text-5xl font-black text-gray-900 uppercase leading-[1.1]">
+                            Automated Press Shop <br/><span class="text-brand-orange">Infrastructure</span>
+</h2>
+</div>
+<div class="space-y-6 text-gray-600 text-lg leading-relaxed font-medium">
+<p>
                             The Automated Press Shop at Sivam Itech is a high-performance manufacturing unit dedicated to delivering precision-formed components at scale. Engineered for structural integrity and high-speed series production, this facility supports diverse automotive and industrial requirements.
                         </p>
-                        <p class="text-gray-500">
+<p class="text-gray-500">
                             Our facility utilizes a comprehensive range of stamping technology, spanning from 50T to 200T high-precision presses. This infrastructure is fully integrated with automated feeding and handling systems, ensuring optimized material utilization and continuous output efficiency.
                         </p>
-                    </div>
-
-                    <div class="grid grid-cols-2 gap-12 pt-6">
-                        <div>
-                            <p class="text-4xl font-black text-gray-900 mb-2">50T-200T</p>
-                            <p class="text-[10px] font-black text-gray-400 uppercase tracking-widest">Master Press Range</p>
-                        </div>
-                        <div>
-                            <p class="text-4xl font-black text-gray-900 mb-2">High</p>
-                            <p class="text-[10px] font-black text-gray-400 uppercase tracking-widest">Volume Production</p>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="relative">
-                    
-                    <div class="relative rounded-[3rem] overflow-hidden shadow-2xl border border-gray-100 bg-gray-50 aspect-[4/5] md:aspect-square">
-                        <img decoding="async" loading="lazy" src="uploads/collection-1.avif" alt="Automated Press Shop Floor" class="w-full h-full object-cover">
-                        <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"></div>
-                        <div class="absolute bottom-10 left-10 right-10">
-                            <div class="bg-white/10 backdrop-blur-md border border-white/20 p-6 rounded-2xl">
-                                <p class="text-white font-bold leading-relaxed">
+</div>
+<div class="grid grid-cols-2 gap-12 pt-6">
+<div>
+<p class="text-4xl font-black text-gray-900 mb-2">50T-200T</p>
+<p class="text-[10px] font-black text-gray-400 uppercase tracking-widest">Master Press Range</p>
+</div>
+<div>
+<p class="text-4xl font-black text-gray-900 mb-2">High</p>
+<p class="text-[10px] font-black text-gray-400 uppercase tracking-widest">Volume Production</p>
+</div>
+</div>
+</div>
+<div class="relative">
+<div class="relative rounded-[3rem] overflow-hidden shadow-2xl border border-gray-100 bg-gray-50 aspect-[4/5] md:aspect-square">
+<img alt="Automated Press Shop Floor" class="w-full h-full object-cover" decoding="async" loading="lazy" sizes="(max-width: 640px) 100vw, 400px" src="uploads/collection-1.webp" srcset="uploads/collection-1-400.webp 400w, uploads/collection-1-800.webp 800w"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"></div>
+<div class="absolute bottom-10 left-10 right-10">
+<div class="bg-white/10 backdrop-blur-md border border-white/20 p-6 rounded-2xl">
+<p class="text-white font-bold leading-relaxed">
                                     "Precision-driven automation for consistency and scale in automotive stamping."
                                 </p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Key Features & Capabilities -->
-    <section class="py-[80px] lg:py-[120px] bg-gray-50">
-        <div class="max-w-7xl mx-auto px-6 text-center mb-20">
-            <h2 class="text-xs font-black text-brand-orange uppercase tracking-[.4em] mb-4">Features</h2>
-            <h3 class="text-3xl md:text-4xl lg:text-5xl font-black text-gray-900 uppercase">Core Capabilities</h3>
-            <p class="text-gray-600 mt-6 max-w-2xl mx-auto font-medium">Engineering depth and infrastructure tailored for high-volume precision manufacturing.</p>
-        </div>
-
-        <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-            <!-- Feature Card 1 -->
-            <div class="bg-white p-10 rounded-[2.5rem] border border-gray-100 shadow-sm hover:shadow-2xl transition-all duration-500 group">
-                <div class="w-14 h-14 bg-brand-orange/10 text-brand-orange rounded-2xl flex items-center justify-center mb-8 group-hover:bg-brand-orange group-hover:text-white transition-all">
-                    <i data-lucide="layers" class="w-7 h-7"></i>
-                </div>
-                <h4 class="text-xl font-bold text-gray-900 uppercase tracking-tight mb-4">Machine Capacity</h4>
-                <p class="text-gray-500 leading-relaxed font-medium mb-8">
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Key Features & Capabilities -->
+<section class="py-[80px] lg:py-[120px] bg-gray-50">
+<div class="max-w-7xl mx-auto px-6 text-center mb-20">
+<h2 class="text-xs font-black text-brand-orange uppercase tracking-[.4em] mb-4">Features</h2>
+<h3 class="text-3xl md:text-4xl lg:text-5xl font-black text-gray-900 uppercase">Core Capabilities</h3>
+<p class="text-gray-600 mt-6 max-w-2xl mx-auto font-medium">Engineering depth and infrastructure tailored for high-volume precision manufacturing.</p>
+</div>
+<div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+<!-- Feature Card 1 -->
+<div class="bg-white p-10 rounded-[2.5rem] border border-gray-100 shadow-sm hover:shadow-2xl transition-all duration-500 group">
+<div class="w-14 h-14 bg-brand-orange/10 text-brand-orange rounded-2xl flex items-center justify-center mb-8 group-hover:bg-brand-orange group-hover:text-white transition-all">
+<i class="w-7 h-7" data-lucide="layers"></i>
+</div>
+<h4 class="text-xl font-bold text-gray-900 uppercase tracking-tight mb-4">Machine Capacity</h4>
+<p class="text-gray-500 leading-relaxed font-medium mb-8">
                     Versatile press fleet with a capacity range from 50T to 200T, optimized for diverse structural components and series production.
                 </p>
-                <div class="flex items-center gap-3 text-[10px] font-black text-brand-orange uppercase tracking-widest border-t border-gray-50 pt-6">
-                    <i data-lucide="check-circle" class="w-4 h-4"></i>
+<div class="flex items-center gap-3 text-[10px] font-black text-brand-orange uppercase tracking-widest border-t border-gray-50 pt-6">
+<i class="w-4 h-4" data-lucide="check-circle"></i>
                     High Versatility Fleet
                 </div>
-            </div>
-
-            <!-- Feature Card 2 -->
-            <div class="bg-white p-10 rounded-[2.5rem] border border-gray-100 shadow-sm hover:shadow-2xl transition-all duration-500 group">
-                <div class="w-14 h-14 bg-brand-orange/10 text-brand-orange rounded-2xl flex items-center justify-center mb-8 group-hover:bg-brand-orange group-hover:text-white transition-all">
-                    <i data-lucide="target" class="w-7 h-7"></i>
-                </div>
-                <h4 class="text-xl font-bold text-gray-900 uppercase tracking-tight mb-4">Precision Levels</h4>
-                <p class="text-gray-500 leading-relaxed font-medium mb-8">
+</div>
+<!-- Feature Card 2 -->
+<div class="bg-white p-10 rounded-[2.5rem] border border-gray-100 shadow-sm hover:shadow-2xl transition-all duration-500 group">
+<div class="w-14 h-14 bg-brand-orange/10 text-brand-orange rounded-2xl flex items-center justify-center mb-8 group-hover:bg-brand-orange group-hover:text-white transition-all">
+<i class="w-7 h-7" data-lucide="target"></i>
+</div>
+<h4 class="text-xl font-bold text-gray-900 uppercase tracking-tight mb-4">Precision Levels</h4>
+<p class="text-gray-500 leading-relaxed font-medium mb-8">
                     Micron-level accuracy achieved through synchronized ram movement and real-time tonnage monitoring across all press lines.
                 </p>
-                <div class="flex items-center gap-3 text-[10px] font-black text-brand-orange uppercase tracking-widest border-t border-gray-50 pt-6">
-                    <i data-lucide="shield-check" class="w-4 h-4"></i>
+<div class="flex items-center gap-3 text-[10px] font-black text-brand-orange uppercase tracking-widest border-t border-gray-50 pt-6">
+<i class="w-4 h-4" data-lucide="shield-check"></i>
                     Micron-Level Tolerance
                 </div>
-            </div>
-
-            <!-- Feature Card 3 -->
-            <div class="bg-white p-10 rounded-[2.5rem] border border-gray-100 shadow-sm hover:shadow-2xl transition-all duration-500 group">
-                <div class="w-14 h-14 bg-brand-orange/10 text-brand-orange rounded-2xl flex items-center justify-center mb-8 group-hover:bg-brand-orange group-hover:text-white transition-all">
-                    <i data-lucide="zap" class="w-7 h-7"></i>
-                </div>
-                <h4 class="text-xl font-bold text-gray-900 uppercase tracking-tight mb-4">Production Efficiency</h4>
-                <p class="text-gray-500 leading-relaxed font-medium mb-8">
+</div>
+<!-- Feature Card 3 -->
+<div class="bg-white p-10 rounded-[2.5rem] border border-gray-100 shadow-sm hover:shadow-2xl transition-all duration-500 group">
+<div class="w-14 h-14 bg-brand-orange/10 text-brand-orange rounded-2xl flex items-center justify-center mb-8 group-hover:bg-brand-orange group-hover:text-white transition-all">
+<i class="w-7 h-7" data-lucide="zap"></i>
+</div>
+<h4 class="text-xl font-bold text-gray-900 uppercase tracking-tight mb-4">Production Efficiency</h4>
+<p class="text-gray-500 leading-relaxed font-medium mb-8">
                     24/7 autonomous production capability with integrated SMED changeover protocols for maximum unit cost efficiency.
                 </p>
-                <div class="flex items-center gap-3 text-[10px] font-black text-brand-orange uppercase tracking-widest border-t border-gray-50 pt-6">
-                    <i data-lucide="trending-up" class="w-4 h-4"></i>
+<div class="flex items-center gap-3 text-[10px] font-black text-brand-orange uppercase tracking-widest border-t border-gray-50 pt-6">
+<i class="w-4 h-4" data-lucide="trending-up"></i>
                     Optimized Cycle Times
                 </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Production Workflow Section -->
-    <section class="py-[80px] lg:py-[120px] bg-white overflow-hidden">
-        <div class="max-w-7xl mx-auto px-6 grid lg:grid-cols-2 gap-24 items-center">
-            <div class="order-2 lg:order-1 relative">
-                <div class="grid grid-cols-2 gap-6">
-                    <div class="space-y-6 pt-12">
-                        <div class="aspect-square rounded-[2rem] overflow-hidden shadow-lg">
-                            <img decoding="async" loading="lazy" src="uploads/automate.avif" alt="Material Loading" class="w-full h-full object-cover">
-                        </div>
-                        <div class="aspect-[3/4] rounded-[2rem] overflow-hidden shadow-lg">
-                            <img decoding="async" loading="lazy" src="uploads/collection-4.avif" alt="Output Handling" class="w-full h-full object-cover">
-                        </div>
-                    </div>
-                    <div class="space-y-6">
-                        <div class="aspect-[3/4] rounded-[2rem] overflow-hidden shadow-lg">
-                            <img decoding="async" loading="lazy" src="uploads/collection-2.avif" alt="Stamping" class="w-full h-full object-cover">
-                        </div>
-                        <div class="aspect-square rounded-[2rem] overflow-hidden shadow-lg">
-                            <img decoding="async" loading="lazy" src="uploads/collection-3.avif" alt="Inspection" class="w-full h-full object-cover">
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <div class="order-1 lg:order-2 space-y-12">
-                <div class="space-y-4">
-                    <h2 class="text-xs font-black text-brand-orange uppercase tracking-[.4em]">Stamping Logic</h2>
-                    <h3 class="text-3xl md:text-5xl font-black text-gray-900 uppercase leading-tight">Production <br>Workflow</h3>
-                </div>
-
-                <div class="space-y-10">
-                    <!-- Step 1 -->
-                    <div class="flex gap-8 group">
-                        <div class="w-12 h-12 rounded-full border-2 border-brand-orange flex items-center justify-center shrink-0 text-brand-orange font-black group-hover:bg-brand-orange group-hover:text-white transition-all">01</div>
-                        <div class="space-y-2">
-                            <h4 class="text-xl font-bold text-gray-900 uppercase">Material Loading</h4>
-                            <p class="text-gray-500 font-medium">Coil loading onto NC straighten feeders for continuous material supply and precise thickness management.</p>
-                        </div>
-                    </div>
-                    <!-- Step 2 -->
-                    <div class="flex gap-8 group">
-                        <div class="w-12 h-12 rounded-full border-2 border-brand-orange flex items-center justify-center shrink-0 text-brand-orange font-black group-hover:bg-brand-orange group-hover:text-white transition-all">02</div>
-                        <div class="space-y-2">
-                            <h4 class="text-xl font-bold text-gray-900 uppercase">Stamping</h4>
-                            <p class="text-gray-500 font-medium">Synchronized hit execution using high-tonnage progressive or transfer dies to achieve final geometry.</p>
-                        </div>
-                    </div>
-                    <!-- Step 3 -->
-                    <div class="flex gap-8 group">
-                        <div class="w-12 h-12 rounded-full border-2 border-brand-orange flex items-center justify-center shrink-0 text-brand-orange font-black group-hover:bg-brand-orange group-hover:text-white transition-all">03</div>
-                        <div class="space-y-2">
-                            <h4 class="text-xl font-bold text-gray-900 uppercase">Inspection</h4>
-                            <p class="text-gray-500 font-medium">100% inline sensor-based quality checks and secondary offline validation for zero-defect assurance.</p>
-                        </div>
-                    </div>
-                    <!-- Step 4 -->
-                    <div class="flex gap-8 group">
-                        <div class="w-12 h-12 rounded-full border-2 border-brand-orange flex items-center justify-center shrink-0 text-brand-orange font-black group-hover:bg-brand-orange group-hover:text-white transition-all">04</div>
-                        <div class="space-y-2">
-                            <h4 class="text-xl font-bold text-gray-900 uppercase">Output Handling</h4>
-                            <p class="text-gray-500 font-medium">Automated component evacuation, logistical staging, and final batch preparation for dispatch.</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Quality Benchmark Strip -->
-    <section class="py-[60px] bg-charcoal text-white relative overflow-hidden">
-        <div class="absolute inset-0 bg-brand-orange/5 opacity-50"></div>
-        <div class="max-w-7xl mx-auto px-6 relative z-10">
-            <div class="grid grid-cols-2 md:grid-cols-4 gap-12 text-center items-center">
-                <div class="space-y-2">
-                    <p class="text-4xl font-black text-brand-orange">0 PPM</p>
-                    <p class="text-[10px] font-bold text-gray-400 uppercase tracking-widest">Quality Objective</p>
-                </div>
-                <div class="space-y-2">
-                    <p class="text-4xl font-black text-brand-orange">200T</p>
-                    <p class="text-[10px] font-bold text-gray-400 uppercase tracking-widest">Max Press Force</p>
-                </div>
-                <div class="space-y-2">
-                    <p class="text-4xl font-black text-brand-orange">IATF</p>
-                    <p class="text-[10px] font-bold text-gray-400 uppercase tracking-widest">Standard Compliance</p>
-                </div>
-                <div class="space-y-2">
-                    <p class="text-4xl font-black text-brand-orange">24/7</p>
-                    <p class="text-[10px] font-bold text-gray-400 uppercase tracking-widest">Facility Uptime</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Secondary Navigation -->
-    <section class="py-[80px] lg:py-[100px] bg-gray-50">
-        <div class="max-w-7xl mx-auto px-6 mb-16 text-center">
-            <h3 class="text-2xl font-black text-gray-900 uppercase">Explore Secondary Facilities</h3>
-        </div>
-        <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-10">
-            <a href="tooling-npd.html" class="flex items-center gap-8 bg-white p-8 rounded-[2rem] border border-gray-100 hover:shadow-2xl transition-all duration-500 group">
-                <div class="w-32 h-24 rounded-2xl overflow-hidden shrink-0 shadow-inner">
-                    <img decoding="async" loading="lazy" src="uploads/collection-2.avif" alt="Tool Room" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
-                </div>
-                <div>
-                    <h4 class="text-xl font-bold text-gray-900 uppercase transition-colors group-hover:text-brand-orange">Tooling & NPD</h4>
-                    <p class="text-sm text-gray-500 mt-2 font-medium">Precision die engineering and rapid prototyping.</p>
-                </div>
-            </a>
-            <a href="infrastructure.html" class="flex items-center gap-8 bg-white p-8 rounded-[2rem] border border-gray-100 hover:shadow-2xl transition-all duration-500 group">
-                <div class="w-32 h-24 rounded-2xl overflow-hidden shrink-0 shadow-inner">
-                    <img decoding="async" loading="eager" fetchpriority="high" src="uploads/hero-factory.avif" alt="Infrastructure" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
-                </div>
-                <div>
-                    <h4 class="text-xl font-bold text-gray-900 uppercase transition-colors group-hover:text-brand-orange">Total Hub</h4>
-                    <p class="text-sm text-gray-500 mt-2 font-medium">Complete manufacturing ecosystem overview.</p>
-                </div>
-            </a>
-        </div>
-    </section>
-
-    <!-- Final CTA Section -->
-    <section class="py-[100px] px-6 bg-white">
-        <div class="max-w-7xl mx-auto bg-charcoal p-12 lg:p-24 rounded-[4rem] text-center shadow-2xl relative overflow-hidden">
-            
-            <div class="relative z-10 space-y-12 text-white">
-                <div class="space-y-6">
-                    <h2 class="text-4xl md:text-6xl font-black uppercase leading-tight tracking-tighter">
-                        Synchronize Your <br><span class="text-brand-orange">Production Fleet</span>
-                    </h2>
-                    <p class="text-lg text-slate-400 max-w-2xl mx-auto font-medium">
+</div>
+</div>
+</section>
+<!-- Production Workflow Section -->
+<section class="py-[80px] lg:py-[120px] bg-white overflow-hidden">
+<div class="max-w-7xl mx-auto px-6 grid lg:grid-cols-2 gap-24 items-center">
+<div class="order-2 lg:order-1 relative">
+<div class="grid grid-cols-2 gap-6">
+<div class="space-y-6 pt-12">
+<div class="aspect-square rounded-[2rem] overflow-hidden shadow-lg">
+<img alt="Material Loading" class="w-full h-full object-cover" decoding="async" loading="lazy" src="uploads/automate.webp"/>
+</div>
+<div class="aspect-[3/4] rounded-[2rem] overflow-hidden shadow-lg">
+<img alt="Output Handling" class="w-full h-full object-cover" decoding="async" loading="lazy" sizes="(max-width: 640px) 100vw, 400px" src="uploads/collection-4.webp" srcset="uploads/collection-4-400.webp 400w, uploads/collection-4-800.webp 800w"/>
+</div>
+</div>
+<div class="space-y-6">
+<div class="aspect-[3/4] rounded-[2rem] overflow-hidden shadow-lg">
+<img alt="Stamping" class="w-full h-full object-cover" decoding="async" loading="lazy" sizes="(max-width: 640px) 100vw, 400px" src="uploads/collection-2.webp" srcset="uploads/collection-2-400.webp 400w, uploads/collection-2-800.webp 800w"/>
+</div>
+<div class="aspect-square rounded-[2rem] overflow-hidden shadow-lg">
+<img alt="Inspection" class="w-full h-full object-cover" decoding="async" loading="lazy" sizes="(max-width: 640px) 100vw, 400px" src="uploads/collection-3.webp" srcset="uploads/collection-3-400.webp 400w, uploads/collection-3-800.webp 800w"/>
+</div>
+</div>
+</div>
+</div>
+<div class="order-1 lg:order-2 space-y-12">
+<div class="space-y-4">
+<h2 class="text-xs font-black text-brand-orange uppercase tracking-[.4em]">Stamping Logic</h2>
+<h3 class="text-3xl md:text-5xl font-black text-gray-900 uppercase leading-tight">Production <br/>Workflow</h3>
+</div>
+<div class="space-y-10">
+<!-- Step 1 -->
+<div class="flex gap-8 group">
+<div class="w-12 h-12 rounded-full border-2 border-brand-orange flex items-center justify-center shrink-0 text-brand-orange font-black group-hover:bg-brand-orange group-hover:text-white transition-all">01</div>
+<div class="space-y-2">
+<h4 class="text-xl font-bold text-gray-900 uppercase">Material Loading</h4>
+<p class="text-gray-500 font-medium">Coil loading onto NC straighten feeders for continuous material supply and precise thickness management.</p>
+</div>
+</div>
+<!-- Step 2 -->
+<div class="flex gap-8 group">
+<div class="w-12 h-12 rounded-full border-2 border-brand-orange flex items-center justify-center shrink-0 text-brand-orange font-black group-hover:bg-brand-orange group-hover:text-white transition-all">02</div>
+<div class="space-y-2">
+<h4 class="text-xl font-bold text-gray-900 uppercase">Stamping</h4>
+<p class="text-gray-500 font-medium">Synchronized hit execution using high-tonnage progressive or transfer dies to achieve final geometry.</p>
+</div>
+</div>
+<!-- Step 3 -->
+<div class="flex gap-8 group">
+<div class="w-12 h-12 rounded-full border-2 border-brand-orange flex items-center justify-center shrink-0 text-brand-orange font-black group-hover:bg-brand-orange group-hover:text-white transition-all">03</div>
+<div class="space-y-2">
+<h4 class="text-xl font-bold text-gray-900 uppercase">Inspection</h4>
+<p class="text-gray-500 font-medium">100% inline sensor-based quality checks and secondary offline validation for zero-defect assurance.</p>
+</div>
+</div>
+<!-- Step 4 -->
+<div class="flex gap-8 group">
+<div class="w-12 h-12 rounded-full border-2 border-brand-orange flex items-center justify-center shrink-0 text-brand-orange font-black group-hover:bg-brand-orange group-hover:text-white transition-all">04</div>
+<div class="space-y-2">
+<h4 class="text-xl font-bold text-gray-900 uppercase">Output Handling</h4>
+<p class="text-gray-500 font-medium">Automated component evacuation, logistical staging, and final batch preparation for dispatch.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Quality Benchmark Strip -->
+<section class="py-[60px] bg-charcoal text-white relative overflow-hidden">
+<div class="absolute inset-0 bg-brand-orange/5 opacity-50"></div>
+<div class="max-w-7xl mx-auto px-6 relative z-10">
+<div class="grid grid-cols-2 md:grid-cols-4 gap-12 text-center items-center">
+<div class="space-y-2">
+<p class="text-4xl font-black text-brand-orange">0 PPM</p>
+<p class="text-[10px] font-bold text-gray-400 uppercase tracking-widest">Quality Objective</p>
+</div>
+<div class="space-y-2">
+<p class="text-4xl font-black text-brand-orange">200T</p>
+<p class="text-[10px] font-bold text-gray-400 uppercase tracking-widest">Max Press Force</p>
+</div>
+<div class="space-y-2">
+<p class="text-4xl font-black text-brand-orange">IATF</p>
+<p class="text-[10px] font-bold text-gray-400 uppercase tracking-widest">Standard Compliance</p>
+</div>
+<div class="space-y-2">
+<p class="text-4xl font-black text-brand-orange">24/7</p>
+<p class="text-[10px] font-bold text-gray-400 uppercase tracking-widest">Facility Uptime</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Secondary Navigation -->
+<section class="py-[80px] lg:py-[100px] bg-gray-50">
+<div class="max-w-7xl mx-auto px-6 mb-16 text-center">
+<h3 class="text-2xl font-black text-gray-900 uppercase">Explore Secondary Facilities</h3>
+</div>
+<div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-10">
+<a class="flex items-center gap-8 bg-white p-8 rounded-[2rem] border border-gray-100 hover:shadow-2xl transition-all duration-500 group" href="tooling-npd.html">
+<div class="w-32 h-24 rounded-2xl overflow-hidden shrink-0 shadow-inner">
+<img alt="Tool Room" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" decoding="async" loading="lazy" sizes="(max-width: 640px) 100vw, 400px" src="uploads/collection-2.webp" srcset="uploads/collection-2-400.webp 400w, uploads/collection-2-800.webp 800w"/>
+</div>
+<div>
+<h4 class="text-xl font-bold text-gray-900 uppercase transition-colors group-hover:text-brand-orange">Tooling &amp; NPD</h4>
+<p class="text-sm text-gray-500 mt-2 font-medium">Precision die engineering and rapid prototyping.</p>
+</div>
+</a>
+<a class="flex items-center gap-8 bg-white p-8 rounded-[2rem] border border-gray-100 hover:shadow-2xl transition-all duration-500 group" href="infrastructure.html">
+<div class="w-32 h-24 rounded-2xl overflow-hidden shrink-0 shadow-inner">
+<img alt="Infrastructure" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" decoding="async" fetchpriority="high" loading="lazy" src="uploads/hero-factory.webp"/>
+</div>
+<div>
+<h4 class="text-xl font-bold text-gray-900 uppercase transition-colors group-hover:text-brand-orange">Total Hub</h4>
+<p class="text-sm text-gray-500 mt-2 font-medium">Complete manufacturing ecosystem overview.</p>
+</div>
+</a>
+</div>
+</section>
+<!-- Final CTA Section -->
+<section class="py-[100px] px-6 bg-white">
+<div class="max-w-7xl mx-auto bg-charcoal p-12 lg:p-24 rounded-[4rem] text-center shadow-2xl relative overflow-hidden">
+<div class="relative z-10 space-y-12 text-white">
+<div class="space-y-6">
+<h2 class="text-4xl md:text-6xl font-black uppercase leading-tight tracking-tighter">
+                        Synchronize Your <br/><span class="text-brand-orange">Production Fleet</span>
+</h2>
+<p class="text-lg text-slate-400 max-w-2xl mx-auto font-medium">
                         Partner with our automated stamping division to deploy high-volume automotive projects with unmatched precision.
                     </p>
-                </div>
-                <div class="flex flex-col sm:flex-row justify-center gap-8 pt-4">
-                    <a href="contact.html" class="btn-orange px-14 py-6 font-black uppercase tracking-widest text-[11px] rounded-full shadow-2xl shadow-brand-orange/30 hover:scale-105 active:scale-95 transition-all">Request Consultation</a>
-                    <a href="infrastructure.html" class="border border-white/10 hover:border-brand-orange hover:text-brand-orange px-14 py-6 font-black uppercase tracking-widest text-[11px] rounded-full transition-all backdrop-blur-sm bg-white/5 active:scale-95">Browse Network</a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Bottom Footer -->
-    
-                    <!-- Footer -->
-    <footer class="bg-white border-t border-gray-100">
-        <div class="max-w-7xl mx-auto px-6">
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-12 lg:gap-8">
-
-                <!-- Column 1: Logo & About -->
-                <div class="lg:col-span-4 space-y-8">
-                    <a href="index.html" class="inline-block">
-                        <img loading="eager" fetchpriority="high" decoding="async" width="300" height="84" src="uploads/logo_opt.webp" alt="Sivam Itech Logo"
-                            class="h-28 md:h-24 lg:h-32 w-auto object-contain">
-                    </a>
-                    <p class="text-zinc-600 text-[14px] leading-relaxed max-w-sm font-medium">
+</div>
+<div class="flex flex-col sm:flex-row justify-center gap-8 pt-4">
+<a class="btn-orange px-14 py-6 font-black uppercase tracking-widest text-[11px] rounded-full shadow-2xl shadow-brand-orange/30 hover:scale-105 active:scale-95 transition-all" href="contact.html">Request Consultation</a>
+<a class="border border-white/10 hover:border-brand-orange hover:text-brand-orange px-14 py-6 font-black uppercase tracking-widest text-[11px] rounded-full transition-all backdrop-blur-sm bg-white/5 active:scale-95" href="infrastructure.html">Browse Network</a>
+</div>
+</div>
+</div>
+</section>
+<!-- Bottom Footer -->
+<!-- Footer -->
+<footer class="bg-white border-t border-gray-100">
+<div class="max-w-7xl mx-auto px-6">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-12 lg:gap-8">
+<!-- Column 1: Logo & About -->
+<div class="lg:col-span-4 space-y-8">
+<a class="inline-block" href="index.html">
+<img alt="Sivam Itech Logo" class="h-28 md:h-24 lg:h-32 w-auto object-contain" decoding="async" height="84" loading="lazy" src="uploads/logo.webp" width="300"/>
+</a>
+<p class="text-zinc-600 text-[14px] leading-relaxed max-w-sm font-medium">
                         Redefining precision and synergy in the industrial sector. From concept to complex component
                         manufacturing with unmatched excellence and technical leadership.
                     </p>
-                </div>
-
-                <!-- Column 2: Company -->
-                <div class="lg:col-span-2">
-                    <h5 class="footer-section-title">COMPANY</h5>
-                    <ul class="space-y-4 text-[14px] font-semibold text-gray-500">
-                        <li><a href="about.html" class="hover:text-brand-orange transition-colors">About Us</a></li>
-                        <li><a href="infrastructure.html" class="hover:text-brand-orange transition-colors">Infrastructure</a></li>
-                        <li><a href="products.html" class="hover:text-brand-orange transition-colors">Products</a></li>
-                        <li><a href="careers.html" class="hover:text-brand-orange transition-colors">Careers</a></li>
-                        <li><a href="contact.html" class="hover:text-brand-orange transition-colors">Contact Us</a></li>
-                    </ul>
-                </div>
-
-                <!-- Column 3: Connect -->
-                <div class="lg:col-span-3">
-                    <h5 class="footer-section-title">CONNECT</h5>
-                    <div class="space-y-6">
-                        <!-- Address -->
-                        <div class="flex gap-4">
-                            <div class="footer-icon-circle">
-                                <i data-lucide="map-pin" class="w-5 h-5"></i>
-                            </div>
-                            <p class="text-[13px] font-bold text-gray-600 leading-relaxed">
+</div>
+<!-- Column 2: Company -->
+<div class="lg:col-span-2">
+<h5 class="footer-section-title">COMPANY</h5>
+<ul class="space-y-4 text-[14px] font-semibold text-gray-500">
+<li><a class="hover:text-brand-orange transition-colors" href="about.html">About Us</a></li>
+<li><a class="hover:text-brand-orange transition-colors" href="infrastructure.html">Infrastructure</a></li>
+<li><a class="hover:text-brand-orange transition-colors" href="products.html">Products</a></li>
+<li><a class="hover:text-brand-orange transition-colors" href="careers.html">Careers</a></li>
+<li><a class="hover:text-brand-orange transition-colors" href="contact.html">Contact Us</a></li>
+</ul>
+</div>
+<!-- Column 3: Connect -->
+<div class="lg:col-span-3">
+<h5 class="footer-section-title">CONNECT</h5>
+<div class="space-y-6">
+<!-- Address -->
+<div class="flex gap-4">
+<div class="footer-icon-circle">
+<i class="w-5 h-5" data-lucide="map-pin"></i>
+</div>
+<p class="text-[13px] font-bold text-gray-600 leading-relaxed">
                                 No. 115 / 2A, Mahalakshmi Nagar Extension, Noombal, Chennai – 600 077, India.
                             </p>
-                        </div>
-
-                        <!-- Phone -->
-                        <div class="flex gap-4">
-                            <div class="footer-icon-circle">
-                                <i data-lucide="phone" class="w-5 h-5"></i>
-                            </div>
-                            <div class="flex flex-col text-[13px] font-bold text-gray-600 space-y-1">
-                                <a href="tel:+919884426111" class="hover:text-brand-orange transition-colors">+91 98844 26111</a>
-                                <a href="tel:+918428283013" class="hover:text-brand-orange transition-colors">+91 84282 83013</a>
-                            </div>
-                        </div>
-
-                        <!-- Email -->
-                        <div class="flex gap-4">
-                            <div class="footer-icon-circle">
-                                <i data-lucide="mail" class="w-5 h-5"></i>
-                            </div>
-                            <div class="flex flex-col text-[13px] font-bold text-gray-600 space-y-1">
-                                <a href="mailto:Vijayakumar.k@sivamitech.com" class="hover:text-brand-orange transition-colors">Vijayakumar.k@sivamitech.com</a>
-                                <a href="mailto:Nagendran.p@sivamitech.com" class="hover:text-brand-orange transition-colors">Nagendran.p@sivamitech.com</a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Column 4: Follow & Newsletter -->
-                <div class="lg:col-span-3 space-y-10">
-                    <div>
-                        <h5 class="footer-section-title">FOLLOW US</h5>
-                        <div class="space-y-3">
-                            <a href="https://www.linkedin.com/company/sivam-itech-metal-forming-industries/" target="_blank" class="footer-social-block">
-                                <div class="footer-social-icon">
-                                    <i class="fa-brands fa-linkedin-in text-[1.2rem] text-[#0A66C2]"></i>
-                                </div>
-                                <span class="text-[13px] font-bold text-gray-700">LinkedIn</span>
-                            </a>
-                            <a href="https://wa.me/919884426111" target="_blank" class="footer-social-block">
-                                <div class="footer-social-icon">
-                                    <i class="fa-brands fa-whatsapp text-[1.2rem] text-[#25D366]"></i>
-                                </div>
-                                <span class="text-[13px] font-bold text-gray-700">WhatsApp</span>
-                            </a>
-                        </div>
-                    </div>
-
-                    <div>
-                        <h5 class="footer-section-title">NEWSLETTER</h5>
-                        <div class="footer-newsletter-box">
-                            <input type="email" placeholder="Corporate email" class="footer-newsletter-input">
-                            <button class="w-10 h-10 bg-brand-orange text-white rounded-xl flex items-center justify-center hover:bg-orange-700 transition-all">
-                                <i data-lucide="send" class="w-4 h-4"></i>
-                            </button>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </footer>
-
-    <!-- Bottom Bar -->
-    <div class="footer-bottom-dark px-6">
-        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-6">
-            <div class="flex items-center gap-6">
-                <a href="about.html" class="footer-bottom-link">Our History</a>
-                <span class="opacity-10 text-gray-300">|</span>
-                <a href="infrastructure.html" class="footer-bottom-link">What We Do</a>
-                <span class="opacity-10 text-gray-300">|</span>
-                <a href="contact.html" class="footer-bottom-link">Support Centre</a>
-            </div>
-            <div class="text-right">
-                <p class="text-[11px] font-semibold text-gray-400 uppercase tracking-widest">
+</div>
+<!-- Phone -->
+<div class="flex gap-4">
+<div class="footer-icon-circle">
+<i class="w-5 h-5" data-lucide="phone"></i>
+</div>
+<div class="flex flex-col text-[13px] font-bold text-gray-600 space-y-1">
+<a class="hover:text-brand-orange transition-colors" href="tel:+919884426111">+91 98844 26111</a>
+<a class="hover:text-brand-orange transition-colors" href="tel:+918428283013">+91 84282 83013</a>
+</div>
+</div>
+<!-- Email -->
+<div class="flex gap-4">
+<div class="footer-icon-circle">
+<i class="w-5 h-5" data-lucide="mail"></i>
+</div>
+<div class="flex flex-col text-[13px] font-bold text-gray-600 space-y-1">
+<a class="hover:text-brand-orange transition-colors" href="mailto:Vijayakumar.k@sivamitech.com">Vijayakumar.k@sivamitech.com</a>
+<a class="hover:text-brand-orange transition-colors" href="mailto:Nagendran.p@sivamitech.com">Nagendran.p@sivamitech.com</a>
+</div>
+</div>
+</div>
+</div>
+<!-- Column 4: Follow & Newsletter -->
+<div class="lg:col-span-3 space-y-10">
+<div>
+<h5 class="footer-section-title">FOLLOW US</h5>
+<div class="space-y-3">
+<a class="footer-social-block" href="https://www.linkedin.com/company/sivam-itech-metal-forming-industries/" target="_blank">
+<div class="footer-social-icon">
+<i class="fa-brands fa-linkedin-in text-[1.2rem] text-[#0A66C2]"></i>
+</div>
+<span class="text-[13px] font-bold text-gray-700">LinkedIn</span>
+</a>
+<a class="footer-social-block" href="https://wa.me/919884426111" target="_blank">
+<div class="footer-social-icon">
+<i class="fa-brands fa-whatsapp text-[1.2rem] text-[#25D366]"></i>
+</div>
+<span class="text-[13px] font-bold text-gray-700">WhatsApp</span>
+</a>
+</div>
+</div>
+<div>
+<h5 class="footer-section-title">NEWSLETTER</h5>
+<div class="footer-newsletter-box">
+<input class="footer-newsletter-input" placeholder="Corporate email" type="email"/>
+<button class="w-10 h-10 bg-brand-orange text-white rounded-xl flex items-center justify-center hover:bg-orange-700 transition-all">
+<i class="w-4 h-4" data-lucide="send"></i>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</footer>
+<!-- Bottom Bar -->
+<div class="footer-bottom-dark px-6">
+<div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-6">
+<div class="flex items-center gap-6">
+<a class="footer-bottom-link" href="about.html">Our History</a>
+<span class="opacity-10 text-gray-300">|</span>
+<a class="footer-bottom-link" href="infrastructure.html">What We Do</a>
+<span class="opacity-10 text-gray-300">|</span>
+<a class="footer-bottom-link" href="contact.html">Support Centre</a>
+</div>
+<div class="text-right">
+<p class="text-[11px] font-semibold text-gray-400 uppercase tracking-widest">
                     © 2024 Sivam Itech Metal Forming Industries. Precision Simplified.
                 </p>
-                <p class="text-[13px] text-gray-400 mt-1 font-medium italic">
-                    Designed and Developed by <a href="https://mrcodershub.in/" target="_blank" class="text-brand-orange hover:underline transition-all">MR Coders Hub</a>
-                </p>
-            </div>
-        </div>
-    </div>
-    </div>
-    </div>
-    </div>
-    </div>
-    
-
-
-    <!-- Custom JS and Lucide Icons -->
-    <script src="https://unpkg.com/lucide@latest" defer></script>
-  <script>
+<p class="text-[13px] text-gray-400 mt-1 font-medium italic">
+                    Designed and Developed by <a class="text-brand-orange hover:underline transition-all" href="https://mrcodershub.in/" target="_blank">MR Coders Hub</a>
+</p>
+</div>
+</div>
+</div>
+<!-- Custom JS and Lucide Icons -->
+<script defer="" src="https://unpkg.com/lucide@latest"></script>
+<script>
     document.addEventListener("DOMContentLoaded", function() {
       lucide.createIcons();
     });
   </script>
-    <script src="assets/js/main.min.js" defer></script>
+<script defer="" src="assets/js/main.min.js"></script>
 </body>
-
-</html>
-
-
-
-

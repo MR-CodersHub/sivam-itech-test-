@@ -1,160 +1,261 @@
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="Cache-Control" content="public, max-age=31536000">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link as="image" fetchpriority="high" href="uploads/hero-factory.webp" rel="preload" />
+    <meta charset="utf-8" />
+    <meta content="public, max-age=31536000" http-equiv="Cache-Control" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
     <title>SIVAM ITECH | Engineering &amp; Manufacturing Excellence</title>
-
     <!-- Preconnect to critical domains -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="preconnect" href="https://unpkg.com">
-
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&amp;family=Playfair+Display:wght@400;700&amp;family=Roboto+Condensed:wght@700&amp;display=swap"
+        rel="stylesheet" />
+    <link href="https://unpkg.com" rel="preconnect" />
     <!-- Tailwind CSS - Using defer for non-blocking load -->
     <script src="https://cdn.tailwindcss.com"></script>
-
     <!-- Custom CSS -->
-    <link rel="stylesheet" href="assets/css/style.min.css">
+    <style>
+        :root {
+            --brand-orange: #EB690A;
+            --brand-dark: #1A1A1A;
+            --whatsapp-green: #25D366;
+        }
 
+        html {
+            background-color: #ffffff;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+            background: transparent;
+        }
+
+        h1,
+        h2,
+        h3,
+        .brand-font {
+            font-family: 'Roboto Condensed', sans-serif;
+            text-transform: uppercase;
+            letter-spacing: -0.02em;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        html,
+        body {
+            overflow-x: hidden !important;
+            position: relative;
+            max-width: 100vw;
+            margin: 0;
+            padding: 0;
+            width: 100%;
+        }
+
+        .glass-nav {
+            background: transparent;
+            transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+            height: 140px;
+            display: flex;
+            align-items: center;
+            border-bottom: 1px solid transparent;
+        }
+
+        .glass-nav.scrolled {
+            height: 100px;
+            background: rgba(255, 255, 255, 0.98);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+        }
+
+        .nav-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 2rem;
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: relative;
+        }
+
+        .nav-pill-wrapper {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            transition: all 0.5s ease;
+        }
+
+        .glass-nav.scrolled .nav-pill-wrapper {
+            background: transparent;
+            box-shadow: none;
+        }
+
+        .glass-nav img {
+            display: block;
+            flex-shrink: 0;
+            height: 112px;
+            width: auto;
+            object-fit: contain;
+            margin: 5px 0;
+            transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .glass-nav.scrolled img {
+            height: 80px;
+        }
+
+        ::selection {
+            background-color: var(--brand-orange);
+            color: #1A1A1A;
+            -webkit-text-fill-color: #1A1A1A;
+        }
+
+        ::-moz-selection {
+            background-color: var(--brand-orange);
+            color: #1A1A1A;
+        }
+
+        .text-brand-orange {
+            color: var(--brand-orange);
+        }
+
+        .bg-brand-orange {
+            background-color: var(--brand-orange);
+        }
+    </style>
     <!-- Favicon -->
-    <link rel="icon" type="image/png" href="uploads/favicon.png">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="uploads/favicon.png" rel="icon" type="image/png" />
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet" />
+    <link href="assets/css/style.min.css" media="print" onload="this.media='all'" rel="stylesheet" /><noscript>
+        <link href="assets/css/style.min.css" rel="stylesheet" />
+    </noscript>
 </head>
 
-<body class="bg-transparent text-gray-600 font-sans antialiased overflow-x-hidden selection:bg-brand-orange pb-10 md:pb-0">
-
-
-
-
-
-
+<body
+    class="bg-transparent text-gray-600 font-sans antialiased overflow-x-hidden selection:bg-brand-orange pb-10 md:pb-0">
     <!-- LinkedIn Floating Button -->
-    <a href="https://www.linkedin.com/company/sivam-itech-metal-forming-industries/" target="_blank"
-        rel="noopener noreferrer" title="Follow us on LinkedIn"
-        class="linkedin-float flex items-center justify-center w-12 h-12 bg-[#0077B5] rounded-full shadow-2xl">
+    <a class="linkedin-float flex items-center justify-center w-12 h-12 bg-[#0077B5] rounded-full shadow-2xl"
+        href="https://www.linkedin.com/company/sivam-itech-metal-forming-industries/" rel="noopener noreferrer"
+        target="_blank" title="Follow us on LinkedIn">
         <div class="linkedin-pulse"></div>
         <i class="fa-brands fa-linkedin-in text-white text-xl"></i>
     </a>
-
     <!-- WhatsApp Floating Button -->
-    <a href="https://wa.me/919884426111?text=Hello%2C%20I%20would%20like%20to%20enquire%20about%20your%20products%20and%20services%20at%20Sivam%20Itech%20Metal%20Forming%20Industries."
-        target="_blank" rel="noopener noreferrer" title="Contact us on WhatsApp"
-        class="whatsapp-float flex items-center justify-center w-12 h-12 bg-[#25D366] rounded-full shadow-2xl">
-
-        <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="white" stroke="none">
+    <a class="whatsapp-float flex items-center justify-center w-12 h-12 bg-[#25D366] rounded-full shadow-2xl"
+        href="https://wa.me/919884426111?text=Hello%2C%20I%20would%20like%20to%20enquire%20about%20your%20products%20and%20services%20at%20Sivam%20Itech%20Metal%20Forming%20Industries."
+        rel="noopener noreferrer" target="_blank" title="Contact us on WhatsApp">
+        <svg fill="white" height="28" stroke="none" viewbox="0 0 24 24" width="28" xmlns="http://www.w3.org/2000/svg">
             <path
                 d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.414 0 .006 5.408 0 12.045c0 2.121.554 4.189 1.605 6.006L0 24l6.115-1.605a11.83 11.83 0 005.932 1.577h.005c6.635 0 12.041-5.408 12.046-12.047a11.82 11.82 0 00-3.483-8.43">
             </path>
         </svg>
     </a>
-
     <!-- Navigation -->
     <nav class="sticky top-0 w-full z-50 glass-nav">
         <div class="nav-container">
             <!-- Logo Section -->
-            <a href="index.html" class="flex items-center group">
-                <img decoding="async" width="343" height="96" loading="eager" src="uploads/logo_opt.webp"
-                    alt="Sivam Itech Metal Forming Industries Official Logo"
-                    class="h-20 md:h-24 lg:h-28 w-auto object-contain transition-transform duration-500 group-hover:scale-105">
+            <a class="flex items-center group" href="index.html">
+                <img alt="Sivam Itech Metal Forming Industries Official Logo"
+                    class="h-20 md:h-24 lg:h-28 w-auto object-contain transition-transform duration-500 group-hover:scale-105"
+                    decoding="async" height="96" loading="eager" src="uploads/logo.webp" width="343" />
             </a>
-
             <!-- Navigation Links - Centered Menu -->
             <div class="hidden lg:flex items-center justify-center flex-grow">
                 <div class="nav-pill-wrapper">
-                    <a href="index.html" class="nav-link active">Home</a>
-                    <a href="about.html" class="nav-link ">About Us</a>
-                    <a href="infrastructure.html" class="nav-link ">Infrastructure</a>
-                    <a href="products.html" class="nav-link ">Products</a>
-                    <a href="careers.html" class="nav-link ">Careers</a>
-                    <a href="contact.html" class="nav-link ">Contact Us</a>
+                    <a class="nav-link active" href="index.html">Home</a>
+                    <a class="nav-link" href="about.html">About Us</a>
+                    <a class="nav-link" href="infrastructure.html">Infrastructure</a>
+                    <a class="nav-link" href="products.html">Products</a>
+                    <a class="nav-link" href="careers.html">Careers</a>
+                    <a class="nav-link" href="contact.html">Contact Us</a>
                 </div>
             </div>
-
             <!-- CTA Section -->
             <div class="flex items-center gap-6">
-                <a href="inquire.html" class="hidden md:flex btn-orange-premium">
+                <a class="hidden md:flex btn-orange-premium" href="inquire.html">
                     Inquire Now
                 </a>
-
                 <!-- Mobile Menu Button -->
-                <button type="button" id="mobile-menu-btn"
-                    class="lg:hidden p-2 text-gray-700 hover:text-brand-orange transition-all duration-300"
-                    title="Toggle mobile menu">
-                    <i data-lucide="menu" class="w-7 h-7"></i>
+                <button class="lg:hidden p-2 text-gray-700 hover:text-brand-orange transition-all duration-300"
+                    id="mobile-menu-btn" title="Toggle mobile menu" type="button">
+                    <i class="w-7 h-7" data-lucide="menu"></i>
                 </button>
             </div>
         </div>
-
         <!-- Mobile Menu -->
         <div id="mobile-menu">
             <div class="px-8 py-6 flex flex-col h-full bg-white/95">
-                <a href="index.html" class="nav-link-mobile active">Home</a>
-                <a href="about.html" class="nav-link-mobile ">About Us</a>
-                <a href="infrastructure.html" class="nav-link-mobile ">Infrastructure</a>
-                <a href="products.html" class="nav-link-mobile ">Products</a>
-                <a href="careers.html" class="nav-link-mobile ">Careers</a>
-                <a href="contact.html" class="nav-link-mobile ">Contact Us</a>
-                <a href="inquire.html"
-                    class="btn-orange-premium px-8 py-4 text-center mt-8 rounded-xl shadow-xl">Inquire Now</a>
+                <a class="nav-link-mobile active" href="index.html">Home</a>
+                <a class="nav-link-mobile" href="about.html">About Us</a>
+                <a class="nav-link-mobile" href="infrastructure.html">Infrastructure</a>
+                <a class="nav-link-mobile" href="products.html">Products</a>
+                <a class="nav-link-mobile" href="careers.html">Careers</a>
+                <a class="nav-link-mobile" href="contact.html">Contact Us</a>
+                <a class="btn-orange-premium px-8 py-4 text-center mt-8 rounded-xl shadow-xl"
+                    href="inquire.html">Inquire Now</a>
             </div>
         </div>
     </nav>
-
     <!-- Hero Section -->
-    <section id="home"
-        class="py-[60px] md:py-[80px] lg:py-[100px] relative h-[85vh] flex items-center overflow-hidden bg-[#F8FAFC] ">
+    <section
+        class="py-[60px] md:py-[80px] lg:py-[100px] relative h-[85vh] flex items-center overflow-hidden bg-[#F8FAFC]"
+        id="home">
         <!-- Slideshow Background -->
         <div class="absolute inset-0 z-0">
             <div class="hero-slide absolute inset-0 bg-cover bg-center transition-opacity duration-1000 ease-in-out"
-                style="background-image: url('uploads/hero-factory.avif'); opacity: 1;" fetchpriority="high"></div>
+                fetchpriority="high" style="background-image: url('uploads/hero-factory.webp'); opacity: 1;"></div>
             <div class="hero-slide absolute inset-0 bg-cover bg-center transition-opacity duration-1000 ease-in-out"
-                style="background-image: url('uploads/sivam-bg-2_converted.avif'); opacity: 0;">
+                style="background-image: url('uploads/sivam-bg-2.webp'); opacity: 0;">
             </div>
             <div class="hero-slide absolute inset-0 bg-cover bg-center transition-opacity duration-1000 ease-in-out"
-                style="background-image: url('uploads/sivam-bg-3_converted.avif'); opacity: 0;">
+                style="background-image: url('uploads/sivam-bg-3.webp'); opacity: 0;">
             </div>
             <div class="hero-slide absolute inset-0 bg-cover bg-center transition-opacity duration-1000 ease-in-out"
-                style="background-image: url('uploads/sivam-bg-4_converted.avif'); opacity: 0;">
+                style="background-image: url('uploads/sivam-bg-4.webp'); opacity: 0;">
             </div>
             <div class="hero-slide absolute inset-0 bg-cover bg-center transition-opacity duration-1000 ease-in-out"
-                style="background-image: url('uploads/sivam-bg-5_converted.avif'); opacity: 0;">
+                style="background-image: url('uploads/sivam-bg-5.webp'); opacity: 0;">
             </div>
         </div>
-
         <!-- Full-section dark overlay for text readability -->
         <div class="absolute inset-0 z-[1] bg-black/50"></div>
-
         <div class="relative z-10 max-w-7xl mx-auto px-6 w-full">
             <div class="max-w-2xl space-y-6 text-white">
                 <div class="w-16 h-1 bg-brand-orange mb-8"></div>
-                <h1 id="hero-title"
-                    class="text-[28px] sm:text-[32px] md:text-[40px] lg:text-[52px] font-black text-white uppercase tracking-tight font-bold leading-none transition-opacity duration-500 ease-in-out">
+                <h1 class="text-[28px] sm:text-[32px] md:text-[40px] lg:text-[52px] font-black text-white uppercase tracking-tight font-bold leading-none transition-opacity duration-500 ease-in-out"
+                    id="hero-title">
                     SIVAM <span class="text-brand-orange">ITECH.</span>
                 </h1>
-                <p id="hero-desc"
-                    class="text-[15px] md:text-[17px] leading-[1.8] font-bold text-white font-light leading-relaxed transition-opacity duration-500 ease-in-out">
+                <p class="text-[15px] md:text-[17px] leading-[1.8] font-bold text-white font-light leading-relaxed transition-opacity duration-500 ease-in-out"
+                    id="hero-desc">
                     Redefining engineering excellence through world-class precision and advanced manufacturing. We
                     deliver
                     high-performance components for global automotive and industrial leaders.
                 </p>
                 <div class="flex flex-wrap gap-4 pt-6">
-                    <button onclick="window.location.href='about.html'"
-                        class="btn-orange px-10 py-4 font-bold uppercase tracking-widest text-sm rounded-full shadow-md hover:shadow-lg">Experience
+                    <button
+                        class="btn-orange px-10 py-4 font-bold uppercase tracking-widest text-sm rounded-full shadow-md hover:shadow-lg"
+                        onclick="window.location.href='about.html'">Experience
                         Synergy</button>
-                    <button onclick="window.location.href='infrastructure.html'"
-                        class="bg-white/10 hover:bg-white/20 backdrop-blur-md px-10 py-4 font-bold uppercase tracking-widest text-sm border border-white/30 rounded-full">View
+                    <button
+                        class="bg-white/10 hover:bg-white/20 backdrop-blur-md px-10 py-4 font-bold uppercase tracking-widest text-sm border border-white/30 rounded-full"
+                        onclick="window.location.href='infrastructure.html'">View
                         Infrastructure</button>
                 </div>
             </div>
         </div>
     </section>
-
     <!-- Overview Stats -->
     <section class="py-[60px] md:py-[80px] lg:py-[100px] section-premium-gray border-b border-gray-200">
         <div class="max-w-7xl mx-auto px-6">
             <div class="grid grid-cols-2 md:grid-cols-4 gap-8 md:gap-12">
                 <div class="flex flex-col items-center md:items-start group cursor-default">
                     <div class="mb-4 text-brand-orange transition-transform group-hover:scale-110 duration-300">
-                        <i data-lucide="calendar-check" class="w-8 h-8"></i>
+                        <i class="w-8 h-8" data-lucide="calendar-check"></i>
                     </div>
                     <p class="text-4xl font-bold text-brand-orange">
                         2018</p>
@@ -163,7 +264,7 @@
                 </div>
                 <div class="flex flex-col items-center md:items-start group cursor-default">
                     <div class="mb-4 text-brand-orange transition-transform group-hover:scale-110 duration-300">
-                        <i data-lucide="users" class="w-8 h-8"></i>
+                        <i class="w-8 h-8" data-lucide="users"></i>
                     </div>
                     <p class="text-4xl font-bold text-brand-orange">
                         25M+</p>
@@ -172,7 +273,7 @@
                 </div>
                 <div class="flex flex-col items-center md:items-start group cursor-default">
                     <div class="mb-4 text-brand-orange transition-transform group-hover:scale-110 duration-300">
-                        <i data-lucide="factory" class="w-8 h-8"></i>
+                        <i class="w-8 h-8" data-lucide="factory"></i>
                     </div>
                     <p class="text-4xl font-bold text-brand-orange">
                         1.4M+
@@ -182,7 +283,7 @@
                 </div>
                 <div class="flex flex-col items-center md:items-start group cursor-default">
                     <div class="mb-4 text-brand-orange transition-transform group-hover:scale-110 duration-300">
-                        <i data-lucide="crosshair" class="w-8 h-8"></i>
+                        <i class="w-8 h-8" data-lucide="crosshair"></i>
                     </div>
                     <p class="text-4xl font-bold text-brand-orange">
                         Zero PPM
@@ -193,121 +294,96 @@
             </div>
         </div>
     </section>
-
     <!-- Process-Driven Manufacturing - Redesigned -->
-    <section id="engineering" class="section-premium-gray py-[80px] lg:py-[120px] px-6">
+    <section class="section-premium-gray py-[80px] lg:py-[120px] px-6" id="engineering">
         <div class="max-w-7xl mx-auto">
-
             <!-- Header Area -->
             <div class="max-w-3xl mb-16">
                 <p class="text-sm font-bold tracking-[0.3em] text-brand-orange uppercase mb-4">
                     Core DNA
                 </p>
-
                 <h2
                     class="text-3xl md:text-4xl lg:text-5xl font-black text-gray-900 uppercase tracking-tight leading-tight mb-6">
                     Process-Driven Manufacturing
                 </h2>
-
                 <p class="text-[16px] md:text-[18px] text-gray-600 leading-relaxed">
                     Sivam iTech follows a process-driven manufacturing philosophy centered on consistency,
                     prevention, and continuous improvement. We operate with a well-planned production layout
                     designed around the 4M framework (Man, Machine, Material, Method).
                 </p>
             </div>
-
             <!-- Content Grid -->
             <div class="grid lg:grid-cols-2 gap-16 items-start">
-
                 <!-- Left: Feature Cards -->
                 <div class="grid sm:grid-cols-2 gap-8">
-
                     <!-- Card 1 -->
-                    <a href="tooling-npd.html"
-                        class="group border border-gray-200 rounded-2xl p-8 transition duration-300 bg-gray-50 hover:bg-white hover-lift">
-
+                    <a class="group border border-gray-200 rounded-2xl p-8 transition duration-300 bg-gray-50 hover:bg-white hover-lift"
+                        href="tooling-npd.html">
                         <div class="text-brand-orange text-4xl font-black mb-4">
                             01
                         </div>
-
                         <h3 class="text-lg font-bold uppercase mb-3 text-gray-900">
-                            Tooling & NPD
+                            Tooling &amp; NPD
                         </h3>
-
                         <p class="text-gray-600 leading-relaxed">
                             In-house tool design and development to control product quality
                             from the earliest stages.
                         </p>
                     </a>
-
                     <!-- Card 2 -->
-                    <a href="lean-manufacturing.html"
-                        class="group border border-gray-200 rounded-2xl p-8 transition duration-300 bg-gray-50 hover:bg-white hover-lift">
-
+                    <a class="group border border-gray-200 rounded-2xl p-8 transition duration-300 bg-gray-50 hover:bg-white hover-lift"
+                        href="lean-manufacturing.html">
                         <div class="text-brand-orange text-4xl font-black mb-4">
                             02
                         </div>
-
                         <h3 class="text-lg font-bold uppercase mb-3 text-gray-900">
                             Lean Manufacturing
                         </h3>
-
                         <p class="text-gray-600 leading-relaxed">
                             Adoption of lean practices to minimize waste and improve productivity.
                         </p>
                     </a>
-
                     <!-- Card 3 -->
-                    <a href="error-proofing.html"
-                        class="group border border-gray-200 rounded-2xl p-8 transition duration-300 bg-gray-50 hover:bg-white hover-lift">
-
+                    <a class="group border border-gray-200 rounded-2xl p-8 transition duration-300 bg-gray-50 hover:bg-white hover-lift"
+                        href="error-proofing.html">
                         <div class="text-brand-orange text-4xl font-black mb-4">
                             03
                         </div>
-
                         <h3 class="text-lg font-bold uppercase mb-3 text-gray-900">
                             ISO 9001 AND IATF 16949 COMPLIANT
                         </h3>
-
                         <p class="text-gray-600 leading-relaxed">
                             Certified excellence in quality management and automotive standards ensuring global process
                             reliability.
                         </p>
                     </a>
-
                     <!-- Card 4 -->
-                    <a href="continuous-improvement.html"
-                        class="group border border-gray-200 rounded-2xl p-8 transition duration-300 bg-gray-50 hover:bg-white hover-lift">
-
+                    <a class="group border border-gray-200 rounded-2xl p-8 transition duration-300 bg-gray-50 hover:bg-white hover-lift"
+                        href="continuous-improvement.html">
                         <div class="text-brand-orange text-4xl font-black mb-4">
                             04
                         </div>
-
                         <h3 class="text-lg font-bold uppercase mb-3 text-gray-900">
                             Continuous Improvement
                         </h3>
-
                         <p class="text-gray-600 leading-relaxed">
                             Zero-defect initiatives embedded across operations.
                         </p>
                     </a>
-
                 </div>
-
                 <!-- Right: Industrial Image -->
                 <div class="w-full">
                     <div class="rounded-3xl overflow-hidden shadow-2xl">
-                        <img decoding="async" loading="lazy" src="uploads/tech-tool_converted.avif"
-                            alt="Manufacturing Process" class="w-full h-full object-cover relative z-10" loading="lazy"
-                            width="600" height="400">
+                        <img alt="Manufacturing Process" class="w-full h-full object-cover relative z-10"
+                            decoding="async" height="400" loading="lazy" src="uploads/tech-tool.webp" width="600" />
                     </div>
                 </div>
-
             </div>
         </div>
     </section>
     <!-- Manufacturing Facilities -->
-    <section id="facilities" class="py-[60px] md:py-[80px] lg:py-[100px] px-6 section-premium-gray text-gray-900 overflow-hidden">
+    <section class="py-[60px] md:py-[80px] lg:py-[100px] px-6 section-premium-gray text-gray-900 overflow-hidden"
+        id="facilities">
         <div class="max-w-7xl mx-auto px-6">
             <div class="mb-16">
                 <h2
@@ -317,17 +393,16 @@
                 <h3 class="text-3xl md:text-4xl lg:text-5xl font-black text-gray-900 uppercase tracking-tight">The SIVAM
                     ITECH Factory</h3>
             </div>
-
             <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-                <a href="automated-press-shop.html"
-                    class="space-y-6 group bg-gray-50 p-6 rounded-2xl h-full flex flex-col border border-zinc-200 hover-lift">
+                <a class="space-y-6 group bg-gray-50 p-6 rounded-2xl h-full flex flex-col border border-zinc-200 hover-lift"
+                    href="automated-press-shop.html">
                     <div class="h-64 bg-gray-50 rounded-xl overflow-hidden relative shrink-0">
                         <div
                             class="absolute inset-0 bg-brand-orange/20 mix-blend-overlay opacity-0 group-hover:opacity-100 transition-opacity z-10">
                         </div>
-                        <img loading="lazy" decoding="async" src="uploads/automate.avif" alt="Press Shop"
+                        <img alt="Press Shop"
                             class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-110 transition-all duration-700 relative z-10"
-                            width="400" height="300">
+                            decoding="async" height="300" loading="lazy" src="uploads/automate.webp" width="400" />
                     </div>
                     <div class="flex-grow">
                         <h4 class="text-2xl font-bold text-gray-900 uppercase group- transition-colors mb-3">
@@ -339,15 +414,15 @@
                             component manufacturing.</p>
                     </div>
                 </a>
-                <a href="tech-tool-room.html"
-                    class="space-y-6 group bg-gray-50 p-6 rounded-2xl h-full flex flex-col border border-zinc-200 hover-lift">
+                <a class="space-y-6 group bg-gray-50 p-6 rounded-2xl h-full flex flex-col border border-zinc-200 hover-lift"
+                    href="tech-tool-room.html">
                     <div class="h-64 bg-gray-50 rounded-xl overflow-hidden relative shrink-0">
                         <div
                             class="absolute inset-0 bg-brand-orange/20 mix-blend-overlay opacity-0 group-hover:opacity-100 transition-opacity z-10">
                         </div>
-                        <img loading="lazy" decoding="async" src="uploads/rd-team_opt.webp" alt="Tool Room"
+                        <img alt="Tool Room"
                             class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-110 transition-all duration-700 relative z-10"
-                            width="400" height="300">
+                            decoding="async" height="300" loading="lazy" src="uploads/rd-team.webp" width="400" />
                     </div>
                     <div class="flex-grow">
                         <h4 class="text-2xl font-bold text-gray-900 uppercase group- transition-colors mb-3">
@@ -357,20 +432,20 @@
                             using high-tech VMC and wire EDM machinery.</p>
                     </div>
                 </a>
-                <a href="machine-assembly.html"
-                    class="space-y-6 group bg-gray-50 p-6 rounded-2xl h-full flex flex-col border border-zinc-200 hover-lift">
+                <a class="space-y-6 group bg-gray-50 p-6 rounded-2xl h-full flex flex-col border border-zinc-200 hover-lift"
+                    href="machine-assembly.html">
                     <div class="h-64 bg-gray-50 rounded-xl overflow-hidden relative shrink-0">
                         <div
                             class="absolute inset-0 bg-brand-orange/20 mix-blend-overlay opacity-0 group-hover:opacity-100 transition-opacity z-10">
                         </div>
-                        <img loading="lazy" decoding="async" src="uploads/machine-assembly_converted.avif"
-                            alt="Assembly"
+                        <img alt="Assembly"
                             class="w-full h-full object-cover grayscale group-hover:grayscale-0 group-hover:scale-110 transition-all duration-700 relative z-10"
-                            width="400" height="300">
+                            decoding="async" height="300" loading="lazy" src="uploads/machine-assembly.webp"
+                            width="400" />
                     </div>
                     <div class="flex-grow">
                         <h4 class="text-2xl font-bold text-gray-900 uppercase group- transition-colors mb-3">
-                            Sub-Assembly &
+                            Sub-Assembly &amp;
                             Welding</h4>
                         <p class="text-[15px] md:text-[17px] leading-relaxed text-gray-600">Efficient sub-assembly and
                             welding operations carried out by skilled technicians using advanced press machines and
@@ -380,9 +455,8 @@
             </div>
         </div>
     </section>
-
     <!-- Tier 1 Customers -->
-    <section id="tier1" class="py-[60px] md:py-[80px] lg:py-[100px] px-6 section-premium-gray">
+    <section class="py-[60px] md:py-[80px] lg:py-[100px] px-6 section-premium-gray" id="tier1">
         <div class="max-w-7xl mx-auto px-6">
             <div class="text-center mb-16">
                 <h2
@@ -391,43 +465,37 @@
                 <h3 class="text-3xl md:text-4xl lg:text-5xl font-black text-gray-900 uppercase tracking-tight">Tier 1
                     Customers</h3>
             </div>
-
             <div class="logo-grid tier1">
                 <!-- Rane -->
                 <div class="logo-card">
-                    <img decoding="async" src="uploads/rane_logo.png" alt="Rane Logo" loading="eager"
-                        fetchpriority="high" class="logo-premium">
+                    <img alt="Rane Logo" class="logo-premium" decoding="async" fetchpriority="high" loading="lazy"
+                        src="uploads/rane_logo.webp" />
                 </div>
-
                 <!-- First Engineering -->
                 <div class="logo-card">
-                    <img decoding="async" src="uploads/first_engineering_logo.png" alt="First Engineering Logo"
-                        loading="eager" fetchpriority="high" class="logo-boost-extra">
+                    <img alt="First Engineering Logo" class="logo-boost-extra" decoding="async" fetchpriority="high"
+                        loading="lazy" src="uploads/first_engineering_logo.webp" />
                 </div>
-
                 <!-- JCBL Marrel -->
                 <div class="logo-card">
-                    <img decoding="async" src="uploads/jcbl_marrel_logo.png" alt="JCBL Marrel Logo" loading="eager"
-                        fetchpriority="high" class="logo-premium">
+                    <img alt="JCBL Marrel Logo" class="logo-premium" decoding="async" fetchpriority="high"
+                        loading="lazy" src="uploads/jcbl_marrel_logo.webp" />
                 </div>
-
                 <!-- Brakes India -->
                 <div class="logo-card">
-                    <img decoding="async" src="uploads/brakes_india_logo.png" alt="Brakes India Logo" loading="eager"
-                        fetchpriority="high" class="logo-premium">
+                    <img alt="Brakes India Logo" class="logo-premium" decoding="async" fetchpriority="high"
+                        loading="lazy" src="uploads/brakes_india_logo.webp" />
                 </div>
-
                 <!-- UCAL Fuel Systems -->
                 <div class="logo-card">
-                    <img decoding="async" src="uploads/ucal_logo.png" alt="UCAL Logo" loading="eager"
-                        fetchpriority="high">
+                    <img alt="UCAL Logo" decoding="async" fetchpriority="high" loading="lazy"
+                        src="uploads/ucal_logo.webp" />
                 </div>
             </div>
         </div>
     </section>
-
     <!-- End Customers -->
-    <section id="end-customers" class="py-[60px] md:py-[80px] lg:py-[100px] px-6 section-premium-gray">
+    <section class="py-[60px] md:py-[80px] lg:py-[100px] px-6 section-premium-gray" id="end-customers">
         <div class="max-w-7xl mx-auto px-6">
             <div class="text-center mb-16">
                 <h2
@@ -436,45 +504,41 @@
                 <h3 class="text-3xl md:text-4xl lg:text-5xl font-black text-gray-900 uppercase tracking-tight">OEM
                     Customers</h3>
             </div>
-
             <div class="logo-grid end-customers">
                 <!-- Group 2: Leading Two-Wheelers & Specialty (Prioritized) -->
                 <div class="logo-card">
-                    <img decoding="async" src="uploads/tvs_logo.png" alt="TVS Logo" loading="eager"
-                        fetchpriority="high">
+                    <img alt="TVS Logo" decoding="async" fetchpriority="high" loading="lazy"
+                        src="uploads/tvs_logo.webp" />
                 </div>
                 <div class="logo-card">
-                    <img decoding="async" src="uploads/bajaj_logo.png" alt="Bajaj Logo" loading="eager"
-                        fetchpriority="high">
+                    <img alt="Bajaj Logo" decoding="async" fetchpriority="high" loading="lazy"
+                        src="uploads/bajaj_logo.webp" />
                 </div>
-
                 <!-- Group 1: Major Automotive OEMs (4-Wheelers) -->
                 <div class="logo-card">
-                    <img decoding="async" src="uploads/tata_motors_logo.png" alt="Tata Motors Logo" loading="eager"
-                        fetchpriority="high">
+                    <img alt="Tata Motors Logo" decoding="async" fetchpriority="high" loading="lazy"
+                        src="uploads/tata_motors_logo.webp" />
                 </div>
                 <div class="logo-card">
-                    <img decoding="async" src="uploads/maruti_suzuki_logo.png" alt="Maruti Suzuki Logo" loading="eager"
-                        fetchpriority="high">
+                    <img alt="Maruti Suzuki Logo" decoding="async" fetchpriority="high" loading="lazy"
+                        src="uploads/maruti_suzuki_logo.webp" />
                 </div>
                 <div class="logo-card">
-                    <img decoding="async" src="uploads/hyundai_logo.png" alt="Hyundai Logo" loading="eager"
-                        fetchpriority="high">
+                    <img alt="Hyundai Logo" decoding="async" fetchpriority="high" loading="lazy"
+                        src="uploads/hyundai_logo.webp" />
                 </div>
                 <div class="logo-card">
-                    <img decoding="async" src="uploads/honda-logo.png" alt="Honda Logo" loading="eager"
-                        fetchpriority="high">
-                </div>
-
-                <div class="logo-card">
-                    <img decoding="async" src="uploads/royal_enfield_logo.png" alt="Royal Enfield Logo" loading="eager"
-                        fetchpriority="high">
+                    <img alt="Honda Logo" decoding="async" fetchpriority="high" loading="lazy"
+                        src="uploads/honda-logo.webp" />
                 </div>
                 <div class="logo-card">
-                    <img decoding="async" src="uploads/suzuki_logo.png" alt="Suzuki Logo" loading="eager"
-                        fetchpriority="high">
+                    <img alt="Royal Enfield Logo" decoding="async" fetchpriority="high" loading="lazy"
+                        src="uploads/royal_enfield_logo.webp" />
                 </div>
-
+                <div class="logo-card">
+                    <img alt="Suzuki Logo" decoding="async" fetchpriority="high" loading="lazy"
+                        src="uploads/suzuki_logo.webp" />
+                </div>
                 <div class="logo-card">
                     <div class="bg-[#00529B] p-5 rounded-2xl flex flex-col items-center shadow-2xl">
                         <span class="text-white font-black text-6xl leading-none">P</span>
@@ -484,7 +548,6 @@
                         </span>
                     </div>
                 </div>
-
                 <!-- Group 3: Industrial & Specialized -->
                 <div class="logo-card">
                     <div class="bg-black px-10 py-5 rounded-xl shadow-xl">
@@ -500,9 +563,8 @@
             </div>
         </div>
     </section>
-
     <!-- Product Showcase -->
-    <section id="products" class="py-[40px] md:py-[60px] lg:py-[80px] px-6 section-premium-gray">
+    <section class="py-[40px] md:py-[60px] lg:py-[80px] px-6 section-premium-gray" id="products">
         <div class="max-w-7xl mx-auto px-6">
             <div class="text-center mb-10">
                 <h2
@@ -513,94 +575,92 @@
                     PRECISION COMPONENTS
                 </h3>
             </div>
-
             <div class="grid grid-cols-2 lg:grid-cols-4 gap-4">
                 <div class="group relative aspect-square bg-gray-100 overflow-hidden rounded-2xl cursor-pointer">
                     <div
                         class="absolute inset-0 bg-black/80 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center text-white text-center p-4 z-20">
                         <div>
-                            <i data-lucide="cog" class="w-8 h-8 mx-auto mb-2 text-brand-orange"></i>
+                            <i class="w-8 h-8 mx-auto mb-2 text-brand-orange" data-lucide="cog"></i>
                             <p class="text-[15px] md:text-[17px] leading-[1.8] font-bold uppercase tracking-wider">
                                 Transmission Gears</p>
                         </div>
                     </div>
-                    <img loading="lazy" decoding="async" src="uploads/collection-1.avif"
-                        alt="Quality assurance testing at Sivam Itech"
+                    <img alt="Quality assurance testing at Sivam Itech"
                         class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500 relative z-10"
-                        width="300" height="300">
+                        decoding="async" height="300" loading="lazy" sizes="(max-width: 640px) 100vw, 400px"
+                        src="uploads/collection-1.webp"
+                        srcset="uploads/collection-1-400.webp 400w, uploads/collection-1-800.webp 800w" width="300" />
                 </div>
                 <div class="group relative aspect-square bg-gray-100 overflow-hidden rounded-2xl cursor-pointer">
                     <div
                         class="absolute inset-0 bg-black/80 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center text-white text-center p-4 z-20">
                         <div>
-                            <i data-lucide="cylinder" class="w-8 h-8 mx-auto mb-2 text-brand-orange"></i>
+                            <i class="w-8 h-8 mx-auto mb-2 text-brand-orange" data-lucide="cylinder"></i>
                             <p class="text-[15px] md:text-[17px] leading-[1.8] font-bold uppercase tracking-wider">
                                 Engine Valves</p>
                         </div>
                     </div>
-                    <img loading="lazy" decoding="async" src="uploads/collection-2.avif"
-                        alt="Industrial automation and CNC machinery"
+                    <img alt="Industrial automation and CNC machinery"
                         class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500 relative z-10"
-                        width="300" height="300">
+                        decoding="async" height="300" loading="lazy" sizes="(max-width: 640px) 100vw, 400px"
+                        src="uploads/collection-2.webp"
+                        srcset="uploads/collection-2-400.webp 400w, uploads/collection-2-800.webp 800w" width="300" />
                 </div>
                 <div class="group relative aspect-square bg-gray-100 overflow-hidden rounded-2xl cursor-pointer">
                     <div
                         class="absolute inset-0 bg-black/80 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center text-white text-center p-4 z-20">
                         <div>
-                            <i data-lucide="component" class="w-8 h-8 mx-auto mb-2 text-brand-orange"></i>
+                            <i class="w-8 h-8 mx-auto mb-2 text-brand-orange" data-lucide="component"></i>
                             <p class="text-[15px] md:text-[17px] leading-[1.8] font-bold uppercase tracking-wider">
                                 Structural Chassis</p>
                         </div>
                     </div>
-                    <img loading="lazy" decoding="async" src="uploads/collection-3.avif"
-                        alt="Automotive parts manufacturing"
+                    <img alt="Automotive parts manufacturing"
                         class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500 relative z-10"
-                        width="300" height="300">
+                        decoding="async" height="300" loading="lazy" sizes="(max-width: 640px) 100vw, 400px"
+                        src="uploads/collection-3.webp"
+                        srcset="uploads/collection-3-400.webp 400w, uploads/collection-3-800.webp 800w" width="300" />
                 </div>
                 <div class="group relative aspect-square bg-gray-100 overflow-hidden rounded-2xl cursor-pointer">
                     <div
                         class="absolute inset-0 bg-black/80 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center text-white text-center p-4 z-20">
                         <div>
-                            <i data-lucide="wrench" class="w-8 h-8 mx-auto mb-2 text-brand-orange"></i>
+                            <i class="w-8 h-8 mx-auto mb-2 text-brand-orange" data-lucide="wrench"></i>
                             <p class="text-[15px] md:text-[17px] leading-[1.8] font-bold uppercase tracking-wider">
                                 Precision Tooling</p>
                         </div>
                     </div>
-                    <img loading="lazy" decoding="async" src="uploads/collection-4.avif"
-                        alt="Production line efficiency at manufacturing facility"
+                    <img alt="Production line efficiency at manufacturing facility"
                         class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500 relative z-10"
-                        width="300" height="300">
+                        decoding="async" height="300" loading="lazy" sizes="(max-width: 640px) 100vw, 400px"
+                        src="uploads/collection-4.webp"
+                        srcset="uploads/collection-4-400.webp 400w, uploads/collection-4-800.webp 800w" width="300" />
                 </div>
             </div>
         </div>
     </section>
-
-    <section id="nextgen" class="py-[60px] md:py-[80px] lg:py-[100px] px-6 section-premium-gray overflow-hidden relative">
-
+    <section class="py-[60px] md:py-[80px] lg:py-[100px] px-6 section-premium-gray overflow-hidden relative"
+        id="nextgen">
         <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-20 items-center relative z-10 px-6">
-
             <!-- Left: Premium Visual Side -->
             <div
                 class="relative group h-[500px] lg:h-[700px] rounded-[2.5rem] overflow-hidden shadow-[0_32px_64px_-16px_rgba(0,0,0,0.2)]">
                 <!-- Large Factory Image with Zoom Effect -->
-                <img loading="lazy" decoding="async" src="uploads/global-reach_converted.avif"
-                    alt="ITECH Global Factory"
+                <img alt="ITECH Global Factory"
                     class="w-full h-full object-cover transition-transform duration-[2000ms] ease-out group-hover:scale-110"
-                    width="800" height="600">
-
+                    decoding="async" height="600" loading="lazy" src="uploads/global-reach.webp" width="800" />
                 <!-- Subtle Dark Gradient Overlay -->
                 <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent"></div>
-
                 <!-- Text Overlay at Bottom-Left -->
                 <div class="absolute bottom-12 left-12 right-12 space-y-6">
                     <div
                         class="inline-flex items-center gap-2 px-5 py-2.5 bg-brand-orange text-white rounded-full text-xs font-black uppercase tracking-[0.2em] shadow-xl">
-                        <i data-lucide="globe" class="w-4 h-4"></i>
+                        <i class="w-4 h-4" data-lucide="globe"></i>
                         Global Reach
                     </div>
                     <div>
                         <h4 class="text-4xl md:text-5xl font-black text-white leading-[1.1] mb-2">
-                            Exporting to <br>
+                            Exporting to <br />
                             <span class="text-brand-orange">15+ Countries</span>
                         </h4>
                         <p
@@ -611,7 +671,6 @@
                     </div>
                 </div>
             </div>
-
             <!-- Right: Content & Feature Side -->
             <div class="space-y-12">
                 <div>
@@ -621,7 +680,7 @@
                     </h2>
                     <h3
                         class="text-3xl md:text-4xl lg:text-5xl font-black text-gray-900 uppercase tracking-tight leading-[1.1]">
-                        SIVAM ITECH NEXTGEN <br>
+                        SIVAM ITECH NEXTGEN <br />
                         <span class="text-brand-orange">EXPANSION</span>
                     </h3>
                     <p
@@ -630,7 +689,6 @@
                         modular automation, real-time data telemetry, and AI-enabled quality oversight.
                     </p>
                 </div>
-
                 <!-- Small Horizontal Stat Row -->
                 <div class="grid grid-cols-2 md:grid-cols-3 gap-x-8 gap-y-10 py-8 border-y border-gray-100">
                     <div
@@ -658,10 +716,8 @@
                             Automation</p>
                     </div>
                 </div>
-
                 <!-- Feature Cards Grid -->
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-
                     <!-- Card 1: Unit Alpha -->
                     <div
                         class="border border-gray-100 bg-white p-8 rounded-[2rem] shadow-[0_4px_20px_rgba(0,0,0,0.03)] hover:shadow-[0_24px_48px_rgba(0,0,0,0.08)] hover:-translate-y-2 transition-all duration-500 group flex flex-col h-full">
@@ -669,23 +725,22 @@
                             <!-- Industrial Press + IoT Icon -->
                             <div
                                 class="w-16 h-16 rounded-2xl flex items-center justify-center bg-gradient-to-br from-orange-50 to-orange-100 group-hover:from-orange-100 group-hover:to-orange-200 transition-all duration-500 shadow-sm border border-orange-100 group-hover:border-orange-300">
-                                <svg xmlns="http://www.w3.org/2000/svg"
-                                    class="w-8 h-8 text-orange-600 transition-colors duration-500" viewBox="0 0 24 24"
-                                    fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"
-                                    stroke-linejoin="round">
+                                <svg class="w-8 h-8 text-orange-600 transition-colors duration-500" fill="none"
+                                    stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+                                    stroke-width="1.6" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
                                     <!-- Press ram / cylinder body -->
-                                    <rect x="8" y="2" width="8" height="5" rx="1" />
+                                    <rect height="5" rx="1" width="8" x="8" y="2"></rect>
                                     <!-- Ram shaft -->
-                                    <line x1="12" y1="7" x2="12" y2="11" />
+                                    <line x1="12" x2="12" y1="7" y2="11"></line>
                                     <!-- Press platen -->
-                                    <rect x="6" y="11" width="12" height="3" rx="1" />
+                                    <rect height="3" rx="1" width="12" x="6" y="11"></rect>
                                     <!-- Workpiece -->
-                                    <rect x="5" y="17" width="14" height="3" rx="1" />
+                                    <rect height="3" rx="1" width="14" x="5" y="17"></rect>
                                     <!-- Base frame -->
-                                    <line x1="3" y1="20" x2="21" y2="20" />
+                                    <line x1="3" x2="21" y1="20" y2="20"></line>
                                     <!-- IoT signal arcs (right side) -->
-                                    <path d="M18 9 a2 2 0 0 1 0 4" opacity="0.6" />
-                                    <path d="M20 7 a4 4 0 0 1 0 8" opacity="0.35" />
+                                    <path d="M18 9 a2 2 0 0 1 0 4" opacity="0.6"></path>
+                                    <path d="M20 7 a4 4 0 0 1 0 8" opacity="0.35"></path>
                                 </svg>
                             </div>
                             <span
@@ -696,7 +751,6 @@
                             class="text-[15px] md:text-[17px] leading-[1.8] text-gray-600 leading-relaxed mb-8 flex-grow">
                             Heavy press operations integrated with IoT telemetry for real-time efficiency monitoring.
                         </p>
-
                         <div class="space-y-3 mb-8">
                             <div
                                 class="flex justify-between text-[11px] font-black uppercase tracking-[0.1em] text-gray-400">
@@ -709,18 +763,17 @@
                                 </div>
                             </div>
                         </div>
-
-                        <a href="automated-press-shop.html"
-                            class="flex items-center justify-center gap-3 w-full py-4 bg-gray-900 text-white rounded-2xl text-xs font-black uppercase tracking-widest hover:bg-brand-orange transition-all duration-300 shadow-lg shadow-gray-200 hover:shadow-brand-orange/30">
+                        <a class="flex items-center justify-center gap-3 w-full py-4 bg-gray-900 text-white rounded-2xl text-xs font-black uppercase tracking-widest hover:bg-brand-orange transition-all duration-300 shadow-lg shadow-gray-200 hover:shadow-brand-orange/30"
+                            href="automated-press-shop.html">
                             Explore Unit
-                            <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" viewBox="0 0 24 24" fill="none"
-                                stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-                                <line x1="5" y1="12" x2="19" y2="12" />
-                                <polyline points="12 5 19 12 12 19" />
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-linecap="round"
+                                stroke-linejoin="round" stroke-width="2.5" viewbox="0 0 24 24"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <line x1="5" x2="19" y1="12" y2="12"></line>
+                                <polyline points="12 5 19 12 12 19"></polyline>
                             </svg>
                         </a>
                     </div>
-
                     <!-- Card 2: Digital R&D -->
                     <div
                         class="border border-gray-100 bg-white p-8 rounded-[2rem] shadow-[0_4px_20px_rgba(0,0,0,0.03)] hover:shadow-[0_24px_48px_rgba(0,0,0,0.08)] hover:-translate-y-2 transition-all duration-500 group flex flex-col h-full">
@@ -728,38 +781,36 @@
                             <!-- Digital Twin / Circuit + Data Icon -->
                             <div
                                 class="w-16 h-16 rounded-2xl flex items-center justify-center bg-gradient-to-br from-blue-50 to-blue-100 group-hover:from-blue-100 group-hover:to-blue-200 transition-all duration-500 shadow-sm border border-blue-100 group-hover:border-blue-300">
-                                <svg xmlns="http://www.w3.org/2000/svg"
-                                    class="w-8 h-8 text-blue-600 transition-colors duration-500" viewBox="0 0 24 24"
-                                    fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"
-                                    stroke-linejoin="round">
+                                <svg class="w-8 h-8 text-blue-600 transition-colors duration-500" fill="none"
+                                    stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+                                    stroke-width="1.6" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
                                     <!-- Outer chip body -->
-                                    <rect x="7" y="7" width="10" height="10" rx="1.5" />
+                                    <rect height="10" rx="1.5" width="10" x="7" y="7"></rect>
                                     <!-- Inner core dot -->
-                                    <rect x="10" y="10" width="4" height="4" rx="0.5" fill="currentColor" stroke="none"
-                                        opacity="0.4" />
+                                    <rect fill="currentColor" height="4" opacity="0.4" rx="0.5" stroke="none" width="4"
+                                        x="10" y="10"></rect>
                                     <!-- Left pins -->
-                                    <line x1="4" y1="9" x2="7" y2="9" />
-                                    <line x1="4" y1="12" x2="7" y2="12" />
-                                    <line x1="4" y1="15" x2="7" y2="15" />
+                                    <line x1="4" x2="7" y1="9" y2="9"></line>
+                                    <line x1="4" x2="7" y1="12" y2="12"></line>
+                                    <line x1="4" x2="7" y1="15" y2="15"></line>
                                     <!-- Right pins -->
-                                    <line x1="17" y1="9" x2="20" y2="9" />
-                                    <line x1="17" y1="12" x2="20" y2="12" />
-                                    <line x1="17" y1="15" x2="20" y2="15" />
+                                    <line x1="17" x2="20" y1="9" y2="9"></line>
+                                    <line x1="17" x2="20" y1="12" y2="12"></line>
+                                    <line x1="17" x2="20" y1="15" y2="15"></line>
                                     <!-- Top pins -->
-                                    <line x1="10" y1="4" x2="10" y2="7" />
-                                    <line x1="14" y1="4" x2="14" y2="7" />
+                                    <line x1="10" x2="10" y1="4" y2="7"></line>
+                                    <line x1="14" x2="14" y1="4" y2="7"></line>
                                     <!-- Bottom pins -->
-                                    <line x1="10" y1="17" x2="10" y2="20" />
-                                    <line x1="14" y1="17" x2="14" y2="20" />
+                                    <line x1="10" x2="10" y1="17" y2="20"></line>
+                                    <line x1="14" x2="14" y1="17" y2="20"></line>
                                 </svg>
                             </div>
                             <span
                                 class="px-4 py-1.5 bg-blue-50 text-blue-600 border border-blue-200 rounded-full text-[10px] font-black uppercase tracking-widest">Live</span>
                         </div>
-                        <h4 class="text-2xl font-bold text-gray-900 mb-3">In-House R&D</h4>
+                        <h4 class="text-2xl font-bold text-gray-900 mb-3">In-House R&amp;D</h4>
                         <p class="text-[15px] md:text-[17px] leading-relaxed text-gray-600 mb-8 flex-grow">
                             Digital twinning and rapid prototyping for customized component engineering.</p>
-
                         <div class="space-y-3 mb-8">
                             <div
                                 class="flex justify-between text-[11px] font-black uppercase tracking-[0.1em] text-gray-400">
@@ -772,35 +823,33 @@
                                 </div>
                             </div>
                         </div>
-
-                        <a href="rd-engineering.html"
-                            class="flex items-center justify-center gap-3 w-full py-4 bg-gray-900 text-white rounded-2xl text-xs font-black uppercase tracking-widest hover:bg-blue-600 transition-all duration-300 shadow-lg shadow-gray-200 hover:shadow-blue-600/30">
+                        <a class="flex items-center justify-center gap-3 w-full py-4 bg-gray-900 text-white rounded-2xl text-xs font-black uppercase tracking-widest hover:bg-blue-600 transition-all duration-300 shadow-lg shadow-gray-200 hover:shadow-blue-600/30"
+                            href="rd-engineering.html">
                             View R&amp;D
-                            <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" viewBox="0 0 24 24" fill="none"
-                                stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-                                <line x1="5" y1="12" x2="19" y2="12" />
-                                <polyline points="12 5 19 12 12 19" />
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-linecap="round"
+                                stroke-linejoin="round" stroke-width="2.5" viewbox="0 0 24 24"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <line x1="5" x2="19" y1="12" y2="12"></line>
+                                <polyline points="12 5 19 12 12 19"></polyline>
                             </svg>
                         </a>
                     </div>
-
                     <!-- Card 3: AI Smart Unit (Coming Soon) - Spanning 2 columns on tablet/desktop -->
                     <div
                         class="rounded-[16px] shadow-[0_4px_24px_rgba(0,0,0,0.02)] hover:shadow-[0_12px_40px_rgba(0,0,0,0.06)] border border-gray-100 bg-white hover:-translate-y-1 transition-all duration-300 p-8 md:p-10 rounded-[2.5rem] shadow-[0_4px_20px_rgba(0,0,0,0.03)] hover:shadow-[0_24px_48px_rgba(0,0,0,0.08)] hover:-translate-y-2 duration-500 group md:col-span-2 relative overflow-hidden">
                         <!-- Decorative Brain Watermark -->
                         <div
                             class="absolute top-0 right-0 p-8 opacity-10 group-hover:opacity-20 group-hover:rotate-6 transition-all duration-700">
-                            <i data-lucide="brain" class="w-32 h-32"></i>
+                            <i class="w-32 h-32" data-lucide="brain"></i>
                         </div>
-
                         <div class="flex flex-col md:flex-row md:items-center gap-10">
                             <div class="flex-1 space-y-4">
                                 <div class="flex justify-between items-start mb-2">
                                     <!-- Brain Icon -->
                                     <div
                                         class="w-16 h-16 rounded-2xl flex items-center justify-center bg-gradient-to-br from-purple-50 to-purple-100 group-hover:from-purple-100 group-hover:to-purple-200 transition-all duration-500 shadow-sm border border-purple-100 group-hover:border-purple-300">
-                                        <i data-lucide="brain"
-                                            class="w-8 h-8 text-purple-600 transition-colors duration-500"></i>
+                                        <i class="w-8 h-8 text-purple-600 transition-colors duration-500"
+                                            data-lucide="brain"></i>
                                     </div>
                                     <span
                                         class="px-4 py-1.5 bg-purple-100 text-purple-600 rounded-full text-[10px] font-black uppercase tracking-widest">Coming
@@ -825,16 +874,16 @@
                                         </div>
                                     </div>
                                 </div>
-                                <button disabled="
-                                    class=" flex items-center justify-center gap-3 w-full py-4 bg-gray-50 text-gray-400
-                                    rounded-2xl text-[10px] font-black uppercase tracking-widest cursor-not-allowed
-                                    border border-dashed border-gray-200">
+                                <button bg-gray-50="" border="" border-dashed="" border-gray-200"=""
+                                    cursor-not-allowed="" disabled="
+                                    class=" flex="" font-black="" gap-3="" items-center="" justify-center="" py-4=""
+                                    rounded-2xl="" text-[10px]="" text-gray-400="" tracking-widest="" uppercase=""
+                                    w-full="">
                                     Strategic Partnerships Closed
                                 </button>
                             </div>
                         </div>
                     </div>
-
                 </div>
             </div>
         </div>
@@ -843,33 +892,29 @@
     <footer class="border-t border-gray-100">
         <div class="max-w-7xl mx-auto px-6">
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-12 lg:gap-8">
-
                 <!-- Column 1: Logo & About -->
                 <div class="lg:col-span-4 space-y-8">
-                    <a href="index.html" class="inline-block">
-                        <img loading="eager" fetchpriority="high" decoding="async" width="300" height="84"
-                            src="uploads/logo_opt.webp" alt="Sivam Itech Logo"
-                            class="h-28 md:h-24 lg:h-32 w-auto object-contain">
+                    <a class="inline-block" href="index.html">
+                        <img alt="Sivam Itech Logo" class="h-28 md:h-24 lg:h-32 w-auto object-contain" decoding="async"
+                            height="84" loading="lazy" src="uploads/logo.webp" width="300" />
                     </a>
                     <p class="text-zinc-600 text-[14px] leading-relaxed max-w-sm font-medium">
                         Redefining precision and synergy in the industrial sector. From concept to complex component
                         manufacturing with unmatched excellence and technical leadership.
                     </p>
                 </div>
-
                 <!-- Column 2: Company -->
                 <div class="lg:col-span-2">
                     <h5 class="footer-section-title">COMPANY</h5>
                     <ul class="space-y-4 text-[14px] font-semibold text-gray-500">
-                        <li><a href="index.html" class="footer-nav-link footer-nav-link-active">Home</a></li>
-                        <li><a href="about.html" class="footer-nav-link">About Us</a></li>
-                        <li><a href="infrastructure.html" class="footer-nav-link">Infrastructure</a></li>
-                        <li><a href="products.html" class="footer-nav-link">Products</a></li>
-                        <li><a href="careers.html" class="footer-nav-link">Careers</a></li>
-                        <li><a href="contact.html" class="footer-nav-link">Contact Us</a></li>
+                        <li><a class="footer-nav-link footer-nav-link-active" href="index.html">Home</a></li>
+                        <li><a class="footer-nav-link" href="about.html">About Us</a></li>
+                        <li><a class="footer-nav-link" href="infrastructure.html">Infrastructure</a></li>
+                        <li><a class="footer-nav-link" href="products.html">Products</a></li>
+                        <li><a class="footer-nav-link" href="careers.html">Careers</a></li>
+                        <li><a class="footer-nav-link" href="contact.html">Contact Us</a></li>
                     </ul>
                 </div>
-
                 <!-- Column 3: Connect -->
                 <div class="lg:col-span-3">
                     <h5 class="footer-section-title">CONNECT</h5>
@@ -877,53 +922,52 @@
                         <!-- Address -->
                         <div class="flex gap-4">
                             <div class="footer-icon-circle">
-                                <i data-lucide="map-pin" class="w-5 h-5"></i>
+                                <i class="w-5 h-5" data-lucide="map-pin"></i>
                             </div>
                             <p class="text-[13px] font-bold text-gray-600 leading-relaxed">
                                 No. 115 / 2A, Mahalakshmi Nagar Extension, Noombal, Chennai – 600 077, India.
                             </p>
                         </div>
-
                         <!-- Phone -->
                         <div class="flex gap-4">
                             <div class="footer-icon-circle">
-                                <i data-lucide="phone" class="w-5 h-5"></i>
+                                <i class="w-5 h-5" data-lucide="phone"></i>
                             </div>
                             <div class="flex flex-col text-[13px] font-bold text-gray-600 space-y-1">
-                                <a href="tel:+919884426111" class="hover:text-brand-orange transition-colors">+91 98844
+                                <a class="hover:text-brand-orange transition-colors" href="tel:+919884426111">+91 98844
                                     26111</a>
-                                <a href="tel:+918428283013" class="hover:text-brand-orange transition-colors">+91 84282 83013</a>
+                                <a class="hover:text-brand-orange transition-colors" href="tel:+918428283013">+91 84282
+                                    83013</a>
                             </div>
                         </div>
-
                         <!-- Email -->
                         <div class="flex gap-4">
                             <div class="footer-icon-circle">
-                                <i data-lucide="mail" class="w-5 h-5"></i>
+                                <i class="w-5 h-5" data-lucide="mail"></i>
                             </div>
                             <div class="flex flex-col text-[13px] font-bold text-gray-600 space-y-1">
-                                <a href="mailto:Vijayakumar.k@sivamitech.com"
-                                    class="hover:text-brand-orange transition-colors">Vijayakumar.k@sivamitech.com</a>
-                                <a href="mailto:Nagendran.p@sivamitech.com"
-                                    class="hover:text-brand-orange transition-colors">Nagendran.p@sivamitech.com</a>
+                                <a class="hover:text-brand-orange transition-colors"
+                                    href="mailto:Vijayakumar.k@sivamitech.com">Vijayakumar.k@sivamitech.com</a>
+                                <a class="hover:text-brand-orange transition-colors"
+                                    href="mailto:Nagendran.p@sivamitech.com">Nagendran.p@sivamitech.com</a>
                             </div>
                         </div>
                     </div>
                 </div>
-
                 <!-- Column 4: Follow & Newsletter -->
                 <div class="lg:col-span-3 space-y-10">
                     <div>
                         <h5 class="footer-section-title">FOLLOW US</h5>
                         <div class="space-y-3">
-                            <a href="https://www.linkedin.com/company/sivam-itech-metal-forming-industries/"
-                                target="_blank" class="footer-social-block">
+                            <a class="footer-social-block"
+                                href="https://www.linkedin.com/company/sivam-itech-metal-forming-industries/"
+                                target="_blank">
                                 <div class="footer-social-icon">
                                     <i class="fa-brands fa-linkedin-in text-[1.2rem] text-[#0A66C2]"></i>
                                 </div>
                                 <span class="text-[13px] font-bold text-gray-700">LinkedIn</span>
                             </a>
-                            <a href="https://wa.me/919884426111" target="_blank" class="footer-social-block">
+                            <a class="footer-social-block" href="https://wa.me/919884426111" target="_blank">
                                 <div class="footer-social-icon">
                                     <i class="fa-brands fa-whatsapp text-[1.2rem] text-[#25D366]"></i>
                                 </div>
@@ -931,14 +975,13 @@
                             </a>
                         </div>
                     </div>
-
                     <div>
                         <h5 class="footer-section-title">NEWSLETTER</h5>
                         <div class="footer-newsletter-box">
-                            <input type="email" placeholder="Corporate email" class="footer-newsletter-input">
+                            <input class="footer-newsletter-input" placeholder="Corporate email" type="email" />
                             <button
                                 class="w-10 h-10 bg-brand-orange text-white rounded-xl flex items-center justify-center hover:bg-orange-700 transition-all">
-                                <i data-lucide="send" class="w-4 h-4"></i>
+                                <i class="w-4 h-4" data-lucide="send"></i>
                             </button>
                         </div>
                     </div>
@@ -946,44 +989,35 @@
             </div>
         </div>
     </footer>
-
     <!-- Bottom Bar -->
     <div class="footer-bottom-dark px-6">
         <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-6">
             <div class="flex items-center gap-6">
-                <a href="about.html" class="footer-bottom-link">Our History</a>
+                <a class="footer-bottom-link" href="about.html">Our History</a>
                 <span class="opacity-10 text-gray-300">|</span>
-                <a href="infrastructure.html" class="footer-bottom-link">What We Do</a>
+                <a class="footer-bottom-link" href="infrastructure.html">What We Do</a>
                 <span class="opacity-10 text-gray-300">|</span>
-                <a href="contact.html" class="footer-bottom-link">Support Centre</a>
+                <a class="footer-bottom-link" href="contact.html">Support Centre</a>
             </div>
             <div class="text-right">
                 <p class="text-[11px] font-semibold text-gray-400 uppercase tracking-widest">
                     © 2024 Sivam Itech Metal Forming Industries. Precision Simplified.
                 </p>
                 <p class="text-[13px] text-gray-400 mt-1 font-medium italic">
-                    Designed and Developed by <a href="https://mrcodershub.in/" target="_blank"
-                        class="text-brand-orange hover:underline transition-all">MR Coders Hub</a>
+                    Designed and Developed by <a class="text-brand-orange hover:underline transition-all"
+                        href="https://mrcodershub.in/" target="_blank">MR Coders Hub</a>
                 </p>
             </div>
         </div>
     </div>
-    </div>
-    </div>
-    </div>
-    </div>
-    </div>
-
-
     <!-- Custom JS and Lucide Icons -->
-    <script src="https://unpkg.com/lucide@latest" defer></script>
+    <script defer="" src="https://unpkg.com/lucide@latest"></script>
     <script>
         document.addEventListener("DOMContentLoaded", function () {
             lucide.createIcons();
         });
     </script>
-    <script src="assets/js/main.min.js" defer></script>
-
+    <script defer="" src="assets/js/main.min.js"></script>
     <!-- Hero Slideshow -->
     <script>
         (function () {
@@ -997,9 +1031,4 @@
             }, 4000);
         })();
     </script>
-
-
 </body>
-
-</html>
-

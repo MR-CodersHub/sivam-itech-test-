@@ -1,28 +1,72 @@
-<head>
-    <meta charset="UTF-8">
-    <meta http-equiv="Cache-Control" content="public, max-age=31536000">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sub-Assembly & Welding | SIVAM ITECH</title>
-
-    <!-- Preconnect for performance -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="preconnect" href="https://unpkg.com">
-
-    <!-- Defer non-critical scripts -->
-    <script src="https://cdn.tailwindcss.com"></script>
-
-    <!-- Custom CSS -->
-    <link rel="stylesheet" href="assets/css/style.min.css">
-
-
-    <!-- Favicon -->
-    <link rel="icon" type="image/png" href="uploads/favicon.png">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-</head>
-
+<head><link as="image" fetchpriority="high" href="uploads/collection-1.webp" rel="preload"/>
+<meta charset="utf-8"/>
+<meta content="public, max-age=31536000" http-equiv="Cache-Control"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Sub-Assembly &amp; Welding | SIVAM ITECH</title>
+<!-- Preconnect for performance -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&amp;family=Playfair+Display:wght@400;700&amp;family=Roboto+Condensed:wght@700&amp;display=swap" rel="stylesheet"/>
+<link href="https://unpkg.com" rel="preconnect"/>
+<!-- Defer non-critical scripts -->
+<script src="https://cdn.tailwindcss.com"></script>
+<!-- Custom CSS -->
+<style>
+:root {
+    --brand-orange: #EB690A;
+    --brand-dark: #1A1A1A;
+    --whatsapp-green: #25D366;
+}
+html { background-color: #ffffff; }
+body {
+    font-family: 'Inter', sans-serif;
+    scroll-behavior: smooth;
+    background: transparent;
+}
+h1, h2, h3, .brand-font {
+    font-family: 'Roboto Condensed', sans-serif;
+    text-transform: uppercase;
+    letter-spacing: -0.02em;
+}
+* { box-sizing: border-box; }
+html, body {
+    overflow-x: hidden !important;
+    position: relative;
+    max-width: 100vw;
+    margin: 0; padding: 0; width: 100%;
+}
+.glass-nav {
+    background: transparent;
+    transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+    height: 140px; display: flex; align-items: center; border-bottom: 1px solid transparent;
+}
+.glass-nav.scrolled {
+    height: 100px; background: rgba(255, 255, 255, 0.98);
+    backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px);
+    border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+}
+.nav-container {
+    max-width: 1400px; margin: 0 auto; padding: 0 2rem; width: 100%;
+    display: flex; justify-content: space-between; align-items: center; position: relative;
+}
+.nav-pill-wrapper { display: flex; align-items: center; gap: 0.5rem; transition: all 0.5s ease; }
+.glass-nav.scrolled .nav-pill-wrapper { background: transparent; box-shadow: none; }
+.glass-nav img {
+    display: block; flex-shrink: 0; height: 112px; width: auto; object-fit: contain;
+    margin: 5px 0; transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.glass-nav.scrolled img { height: 80px; }
+::selection { background-color: var(--brand-orange); color: #1A1A1A; -webkit-text-fill-color: #1A1A1A; }
+::-moz-selection { background-color: var(--brand-orange); color: #1A1A1A; }
+.text-brand-orange { color: var(--brand-orange); }
+.bg-brand-orange { background-color: var(--brand-orange); }
+</style>
+<!-- Favicon -->
+<link href="uploads/favicon.png" rel="icon" type="image/png"/>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet"/>
+<link href="assets/css/style.min.css" media="print" onload="this.media='all'" rel="stylesheet"/><noscript><link href="assets/css/style.min.css" rel="stylesheet"/></noscript></head>
 <body class="bg-white text-gray-600 font-sans antialiased overflow-x-hidden selection:bg-brand-orange pb-10 md:pb-0">
-    <script>
+<script>
         tailwind.config = {
             theme: {
                 extend: {
@@ -35,7 +79,7 @@
             }
         }
     </script>
-    <style>
+<style>
         html {
             scroll-behavior: smooth;
         }
@@ -64,661 +108,528 @@
             background-size: 32px 32px;
         }
     </style>
-
-
-
-
-    
-
-    <!-- Navigation -->
-                                                    <nav class="sticky top-0 w-full z-50 glass-nav">
-        <div class="nav-container">
-            <!-- Logo Section -->
-            <a href="index.html" class="flex items-center group">
-                <img decoding="async" width="343" height="96" loading="eager" src="uploads/logo_opt.webp"
-                    alt="Sivam Itech Metal Forming Industries Official Logo"
-                    class="h-20 md:h-24 lg:h-28 w-auto object-contain transition-transform duration-500 group-hover:scale-105">
-            </a>
-
-            <!-- Navigation Links - Centered Menu -->
-            <div class="hidden lg:flex items-center justify-center flex-grow">
-                <div class="nav-pill-wrapper">
-                    <a href="index.html" class="nav-link ">Home</a>
-                    <a href="about.html" class="nav-link ">About Us</a>
-                    <a href="infrastructure.html" class="nav-link ">Infrastructure</a>
-                    <a href="products.html" class="nav-link ">Products</a>
-                    <a href="careers.html" class="nav-link ">Careers</a>
-                    <a href="contact.html" class="nav-link ">Contact Us</a>
-                </div>
-            </div>
-
-            <!-- CTA Section -->
-            <div class="flex items-center gap-6">
-                <a href="inquire.html" class="hidden md:flex btn-orange-premium">
+<!-- Navigation -->
+<nav class="sticky top-0 w-full z-50 glass-nav">
+<div class="nav-container">
+<!-- Logo Section -->
+<a class="flex items-center group" href="index.html">
+<img alt="Sivam Itech Metal Forming Industries Official Logo" class="h-20 md:h-24 lg:h-28 w-auto object-contain transition-transform duration-500 group-hover:scale-105" decoding="async" height="96" loading="eager" src="uploads/logo.webp" width="343"/>
+</a>
+<!-- Navigation Links - Centered Menu -->
+<div class="hidden lg:flex items-center justify-center flex-grow">
+<div class="nav-pill-wrapper">
+<a class="nav-link" href="index.html">Home</a>
+<a class="nav-link" href="about.html">About Us</a>
+<a class="nav-link" href="infrastructure.html">Infrastructure</a>
+<a class="nav-link" href="products.html">Products</a>
+<a class="nav-link" href="careers.html">Careers</a>
+<a class="nav-link" href="contact.html">Contact Us</a>
+</div>
+</div>
+<!-- CTA Section -->
+<div class="flex items-center gap-6">
+<a class="hidden md:flex btn-orange-premium" href="inquire.html">
                     Inquire Now
                 </a>
-
-                <!-- Mobile Menu Button -->
-                <button type="button" id="mobile-menu-btn"
-                    class="lg:hidden p-2 text-gray-700 hover:text-brand-orange transition-all duration-300"
-                    title="Toggle mobile menu">
-                    <i data-lucide="menu" class="w-7 h-7"></i>
-                </button>
-            </div>
-        </div>
-
-        <!-- Mobile Menu -->
-        <div id="mobile-menu">
-            <div class="px-8 py-6 flex flex-col h-full bg-white/95">
-                <a href="index.html" class="nav-link-mobile ">Home</a>
-                <a href="about.html" class="nav-link-mobile ">About Us</a>
-                <a href="infrastructure.html" class="nav-link-mobile ">Infrastructure</a>
-                <a href="products.html" class="nav-link-mobile ">Products</a>
-                <a href="careers.html" class="nav-link-mobile ">Careers</a>
-                <a href="contact.html" class="nav-link-mobile ">Contact Us</a>
-                <a href="inquire.html" class="btn-orange-premium px-8 py-4 text-center mt-8 rounded-xl shadow-xl">Inquire Now</a>
-            </div>
-        </div>
-    </nav>
-
-    <!-- Redesigned Hero Section - Sub-Assembly & Welding -->
-
-    <section class="relative bg-charcoal text-white py-[120px] overflow-hidden">
-
-        <!-- Background Image -->
-        <div class="absolute inset-0 bg-[url('uploads/collection-1.avif')] bg-cover bg-center opacity-20"></div>
-
-        <div class="relative max-w-7xl mx-auto px-6 grid lg:grid-cols-2 gap-20 items-center">
-
-            <!-- Left Content -->
-            <div class="space-y-8">
-
-                <span class="text-brand-orange uppercase tracking-[0.4em] text-xs font-bold">
-                    Integrated Sub-Assembly & Welding Division
+<!-- Mobile Menu Button -->
+<button class="lg:hidden p-2 text-gray-700 hover:text-brand-orange transition-all duration-300" id="mobile-menu-btn" title="Toggle mobile menu" type="button">
+<i class="w-7 h-7" data-lucide="menu"></i>
+</button>
+</div>
+</div>
+<!-- Mobile Menu -->
+<div id="mobile-menu">
+<div class="px-8 py-6 flex flex-col h-full bg-white/95">
+<a class="nav-link-mobile" href="index.html">Home</a>
+<a class="nav-link-mobile" href="about.html">About Us</a>
+<a class="nav-link-mobile" href="infrastructure.html">Infrastructure</a>
+<a class="nav-link-mobile" href="products.html">Products</a>
+<a class="nav-link-mobile" href="careers.html">Careers</a>
+<a class="nav-link-mobile" href="contact.html">Contact Us</a>
+<a class="btn-orange-premium px-8 py-4 text-center mt-8 rounded-xl shadow-xl" href="inquire.html">Inquire Now</a>
+</div>
+</div>
+</nav>
+<!-- Redesigned Hero Section - Sub-Assembly & Welding -->
+<section class="relative bg-charcoal text-white py-[120px] overflow-hidden">
+<!-- Background Image -->
+<div class="absolute inset-0 bg-cover bg-center opacity-20"><img alt="Optimized Background Banners" class="absolute inset-0 w-full h-full object-cover select-none pointer-events-none z-0" decoding="async" loading="lazy" src="uploads/collection-1.webp"/></div>
+<div class="relative max-w-7xl mx-auto px-6 grid lg:grid-cols-2 gap-20 items-center">
+<!-- Left Content -->
+<div class="space-y-8">
+<span class="text-brand-orange uppercase tracking-[0.4em] text-xs font-bold">
+                    Integrated Sub-Assembly &amp; Welding Division
                 </span>
-
-                <h1 class="text-4xl md:text-6xl font-black leading-tight uppercase">
-                    Sub-Assembly & Welding
+<h1 class="text-4xl md:text-6xl font-black leading-tight uppercase">
+                    Sub-Assembly &amp; Welding
                 </h1>
-
-                <p class="text-slate-300 text-lg max-w-xl leading-relaxed">
+<p class="text-slate-300 text-lg max-w-xl leading-relaxed">
                     End-to-end mechanical sub-assembly solutions integrating robotic welding,
                     poka-yoke verification, and controlled system integration for automotive
                     structural modules.
                 </p>
-
-                <div class="flex flex-wrap gap-6 pt-6">
-                    <a href="contact.html"
-                        class="bg-brand-orange px-10 py-4 rounded-full font-bold text-xs uppercase tracking-widest">
+<div class="flex flex-wrap gap-6 pt-6">
+<a class="bg-brand-orange px-10 py-4 rounded-full font-bold text-xs uppercase tracking-widest" href="contact.html">
                         Request Technical Discussion
                     </a>
-
-                    <a href="assets/SIVAM_ITECH_Profile.pdf" target="_blank"
-                        class="border border-white/30 px-10 py-4 rounded-full text-xs uppercase tracking-widest">
-                        Download Sub-Assembly & Welding Profile
+<a class="border border-white/30 px-10 py-4 rounded-full text-xs uppercase tracking-widest" href="assets/SIVAM_ITECH_Profile.pdf" target="_blank">
+                        Download Sub-Assembly &amp; Welding Profile
                     </a>
-                </div>
-
-            </div>
-
-            <!-- Right KPI Grid -->
-            <div class="grid grid-cols-2 gap-12 text-center">
-
-                <div>
-                    <p class="text-5xl font-black text-brand-orange">1.5M+</p>
-                    <p class="text-xs uppercase tracking-widest text-slate-400 mt-2">
+</div>
+</div>
+<!-- Right KPI Grid -->
+<div class="grid grid-cols-2 gap-12 text-center">
+<div>
+<p class="text-5xl font-black text-brand-orange">1.5M+</p>
+<p class="text-xs uppercase tracking-widest text-slate-400 mt-2">
                         Parts Annually
                     </p>
-                </div>
-
-                <div>
-                    <p class="text-5xl font-black text-brand-orange">100%</p>
-                    <p class="text-xs uppercase tracking-widest text-slate-400 mt-2">
+</div>
+<div>
+<p class="text-5xl font-black text-brand-orange">100%</p>
+<p class="text-xs uppercase tracking-widest text-slate-400 mt-2">
                         Poka-Yoke Verification
                     </p>
-                </div>
-
-                <div>
-                    <p class="text-5xl font-black text-brand-orange">Robotic</p>
-                    <p class="text-xs uppercase tracking-widest text-slate-400 mt-2">
-                        MIG & Spot Welding
+</div>
+<div>
+<p class="text-5xl font-black text-brand-orange">Robotic</p>
+<p class="text-xs uppercase tracking-widest text-slate-400 mt-2">
+                        MIG &amp; Spot Welding
                     </p>
-                </div>
-
-                <div>
-                    <p class="text-5xl font-black text-brand-orange">Inline</p>
-                    <p class="text-xs uppercase tracking-widest text-slate-400 mt-2">
+</div>
+<div>
+<p class="text-5xl font-black text-brand-orange">Inline</p>
+<p class="text-xs uppercase tracking-widest text-slate-400 mt-2">
                         Quality Inspection
                     </p>
-                </div>
-
-            </div>
-
-        </div>
-
-    </section>
-    <!-- Facility Overview -->
-    <section class="py-[60px] md:py-[80px] lg:py-[100px] bg-soft-bg px-6 reveal">
-        <div class="max-w-[1200px] mx-auto px-6">
-            <div class="grid grid-cols-1 lg:grid-cols-2 gap-20 items-start">
-                <div class="space-y-8">
-                    <div class="space-y-4">
-                        <h2
-                            class="text-[22px] md:text-[30px] lg:text-[36px] font-black text-gray-900 uppercase tracking-tight text-[11px] font-bold text-brand-orange tracking-[0.4em]">
+</div>
+</div>
+</div>
+</section>
+<!-- Facility Overview -->
+<section class="py-[60px] md:py-[80px] lg:py-[100px] bg-soft-bg px-6 reveal">
+<div class="max-w-[1200px] mx-auto px-6">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-20 items-start">
+<div class="space-y-8">
+<div class="space-y-4">
+<h2 class="text-[22px] md:text-[30px] lg:text-[36px] font-black text-gray-900 uppercase tracking-tight text-[11px] font-bold text-brand-orange tracking-[0.4em]">
                             System
                             Integration</h2>
-                        <h3
-                            class="text-[20px] md:text-[24px] font-bold text-gray-900 font-black text-charcoal uppercase leading-tight">
+<h3 class="text-[20px] md:text-[24px] font-bold text-gray-900 font-black text-charcoal uppercase leading-tight">
                             Precision Mechanical
-                            Sub-Assembly & Welding</h3>
-                    </div>
-                    <p class="text-[15px] md:text-[17px] leading-[1.8] text-slate-600 leading-relaxed">
-                        Our Sub-Assembly & Welding division provides comprehensive system integration solutions for
+                            Sub-Assembly &amp; Welding</h3>
+</div>
+<p class="text-[15px] md:text-[17px] leading-[1.8] text-slate-600 leading-relaxed">
+                        Our Sub-Assembly &amp; Welding division provides comprehensive system integration solutions for
                         high-volume automotive mechanical sub-assemblies. Leveraging robotic welding cells and automated
                         torque-management stations, we ensure every unit meets identical functional performance
                         standards.
                     </p>
-                    <p class="text-[15px] md:text-[17px] leading-[1.8] text-slate-500 leading-relaxed font-medium">
+<p class="text-[15px] md:text-[17px] leading-[1.8] text-slate-500 leading-relaxed font-medium">
                         We specialize in chassis modules, engine-room components, and multi-point structural assemblies.
                         Every assembly line is balanced using Poka-Yoke methodology and verified through 100%
                         end-of-line functional testing.
                     </p>
-                    <div class="pt-6 border-t border-slate-200 grid grid-cols-2 gap-8">
-                        <div>
-                            <p class="text-[15px] md:text-[17px] leading-[1.8] text-3xl font-black text-charcoal">1.5M
+<div class="pt-6 border-t border-slate-200 grid grid-cols-2 gap-8">
+<div>
+<p class="text-[15px] md:text-[17px] leading-[1.8] text-3xl font-black text-charcoal">1.5M
                             </p>
-                            <p class="text-[10px] uppercase font-bold text-slate-400 tracking-widest mt-1">Annual Part
+<p class="text-[10px] uppercase font-bold text-slate-400 tracking-widest mt-1">Annual Part
                                 Integration</p>
-                        </div>
-                        <div>
-                            <p class="text-[15px] md:text-[17px] leading-[1.8] text-3xl font-black text-charcoal">
+</div>
+<div>
+<p class="text-[15px] md:text-[17px] leading-[1.8] text-3xl font-black text-charcoal">
                                 Digital</p>
-                            <p class="text-[10px] uppercase font-bold text-slate-400 tracking-widest mt-1">Torque
+<p class="text-[10px] uppercase font-bold text-slate-400 tracking-widest mt-1">Torque
                                 Management</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="bg-white p-12 rounded-[2.5rem] shadow-xl border border-slate-100">
-                    <h4
-                        class="text-lg font-black text-charcoal mb-10 uppercase tracking-widest flex items-center gap-4">
-                        <span class="w-10 h-1 bg-brand-orange"></span> Assembly Standards
+</div>
+</div>
+</div>
+<div class="bg-white p-12 rounded-[2.5rem] shadow-xl border border-slate-100">
+<h4 class="text-lg font-black text-charcoal mb-10 uppercase tracking-widest flex items-center gap-4">
+<span class="w-10 h-1 bg-brand-orange"></span> Assembly Standards
                     </h4>
-                    <ul class="space-y-8">
-                        <li class="flex items-start gap-6 group">
-                            <div
-                                class="w-10 h-10 rounded-full bg-slate-50 flex items-center justify-center shrink-0 group-hover:bg-brand-orange/10 transition-colors">
-                                <i data-lucide="wrench" class="w-5 h-5 text-brand-orange"></i>
-                            </div>
-                            <p
-                                class="text-[15px] md:text-[17px] leading-[1.8] font-bold text-charcoal uppercase tracking-tighter group- transition-colors">
+<ul class="space-y-8">
+<li class="flex items-start gap-6 group">
+<div class="w-10 h-10 rounded-full bg-slate-50 flex items-center justify-center shrink-0 group-hover:bg-brand-orange/10 transition-colors">
+<i class="w-5 h-5 text-brand-orange" data-lucide="wrench"></i>
+</div>
+<p class="text-[15px] md:text-[17px] leading-[1.8] font-bold text-charcoal uppercase tracking-tighter group- transition-colors">
                                 Precision Robotic Welding Cells</p>
-                        </li>
-                        <li class="flex items-start gap-6 group">
-                            <div
-                                class="w-10 h-10 rounded-full bg-slate-50 flex items-center justify-center shrink-0 group-hover:bg-brand-orange/10 transition-colors">
-                                <i data-lucide="shield-check" class="w-5 h-5 text-brand-orange"></i>
-                            </div>
-                            <p
-                                class="text-[15px] md:text-[17px] leading-[1.8] font-bold text-charcoal uppercase tracking-tighter group- transition-colors">
+</li>
+<li class="flex items-start gap-6 group">
+<div class="w-10 h-10 rounded-full bg-slate-50 flex items-center justify-center shrink-0 group-hover:bg-brand-orange/10 transition-colors">
+<i class="w-5 h-5 text-brand-orange" data-lucide="shield-check"></i>
+</div>
+<p class="text-[15px] md:text-[17px] leading-[1.8] font-bold text-charcoal uppercase tracking-tighter group- transition-colors">
                                 Poka-Yoke Error Proofing Logic</p>
-                        </li>
-                        <li class="flex items-start gap-6 group">
-                            <div
-                                class="w-10 h-10 rounded-full bg-slate-50 flex items-center justify-center shrink-0 group-hover:bg-brand-orange/10 transition-colors">
-                                <i data-lucide="activity" class="w-5 h-5 text-brand-orange"></i>
-                            </div>
-                            <p
-                                class="text-[15px] md:text-[17px] leading-[1.8] font-bold text-charcoal uppercase tracking-tighter group- transition-colors">
+</li>
+<li class="flex items-start gap-6 group">
+<div class="w-10 h-10 rounded-full bg-slate-50 flex items-center justify-center shrink-0 group-hover:bg-brand-orange/10 transition-colors">
+<i class="w-5 h-5 text-brand-orange" data-lucide="activity"></i>
+</div>
+<p class="text-[15px] md:text-[17px] leading-[1.8] font-bold text-charcoal uppercase tracking-tighter group- transition-colors">
                                 Functional End-of-Line Validation</p>
-                        </li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Core Capabilities Grid -->
-    <section class="py-[60px] md:py-[80px] lg:py-[100px] bg-white px-6 reveal">
-        <div class="max-w-[1200px] mx-auto text-center mb-20 px-6">
-            <h2
-                class="text-[22px] md:text-[30px] lg:text-[36px] font-black text-gray-900 uppercase tracking-tight text-[11px] font-bold text-brand-orange tracking-[0.4em] mb-5">
+</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+<!-- Core Capabilities Grid -->
+<section class="py-[60px] md:py-[80px] lg:py-[100px] bg-white px-6 reveal">
+<div class="max-w-[1200px] mx-auto text-center mb-20 px-6">
+<h2 class="text-[22px] md:text-[30px] lg:text-[36px] font-black text-gray-900 uppercase tracking-tight text-[11px] font-bold text-brand-orange tracking-[0.4em] mb-5">
                 Technical Integration
             </h2>
-            <h3
-                class="text-[20px] md:text-[24px] font-bold text-gray-900 font-black text-charcoal uppercase leading-tight">
+<h3 class="text-[20px] md:text-[24px] font-bold text-gray-900 font-black text-charcoal uppercase leading-tight">
                 Engineering Capabilities</h3>
-        </div>
-        <div class="max-w-[1200px] mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 px-6">
-            <div
-                class="bg-white p-10 rounded-[2rem] border border-slate-100 shadow-sm hover:shadow-xl transition-all duration-500 group flex flex-col h-full hover-lift">
-                <div
-                    class="w-14 h-14 bg-slate-50 flex items-center justify-center rounded-2xl mb-8 text-brand-orange group-hover:bg-brand-orange group- transition-all">
-                    <i data-lucide="bot" class="w-6 h-6"></i>
-                </div>
-                <h4
-                    class="font-black text-charcoal uppercase mb-4 text-md tracking-tight group- transition-colors">
+</div>
+<div class="max-w-[1200px] mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 px-6">
+<div class="bg-white p-10 rounded-[2rem] border border-slate-100 shadow-sm hover:shadow-xl transition-all duration-500 group flex flex-col h-full hover-lift">
+<div class="w-14 h-14 bg-slate-50 flex items-center justify-center rounded-2xl mb-8 text-brand-orange group-hover:bg-brand-orange group- transition-all">
+<i class="w-6 h-6" data-lucide="bot"></i>
+</div>
+<h4 class="font-black text-charcoal uppercase mb-4 text-md tracking-tight group- transition-colors">
                     Robotic Welding Cells</h4>
-                <p class="text-[15px] md:text-[17px] leading-[1.8] text-slate-500 leading-relaxed font-medium">Automated
+<p class="text-[15px] md:text-[17px] leading-[1.8] text-slate-500 leading-relaxed font-medium">Automated
                     MIG and Spot welding stations
                     for high-integrity structural joins and consistent thermal metallurgical performance.</p>
-            </div>
-            <div
-                class="bg-white p-10 rounded-[2rem] border border-slate-100 shadow-sm hover:shadow-xl transition-all duration-500 group flex flex-col h-full hover-lift">
-                <div
-                    class="w-14 h-14 bg-slate-50 flex items-center justify-center rounded-2xl mb-8 text-brand-orange group-hover:bg-brand-orange group- transition-all">
-                    <i data-lucide="component" class="w-6 h-6"></i>
-                </div>
-                <h4
-                    class="font-black text-charcoal uppercase mb-4 text-md tracking-tight group- transition-colors">
-                    Sub-Assembly & Welding Modules</h4>
-                <p class="text-[15px] md:text-[17px] leading-[1.8] text-slate-500 leading-relaxed font-medium">
+</div>
+<div class="bg-white p-10 rounded-[2rem] border border-slate-100 shadow-sm hover:shadow-xl transition-all duration-500 group flex flex-col h-full hover-lift">
+<div class="w-14 h-14 bg-slate-50 flex items-center justify-center rounded-2xl mb-8 text-brand-orange group-hover:bg-brand-orange group- transition-all">
+<i class="w-6 h-6" data-lucide="component"></i>
+</div>
+<h4 class="font-black text-charcoal uppercase mb-4 text-md tracking-tight group- transition-colors">
+                    Sub-Assembly &amp; Welding Modules</h4>
+<p class="text-[15px] md:text-[17px] leading-[1.8] text-slate-500 leading-relaxed font-medium">
                     Integrated manufacturing of
                     multi-component automotive sub-systems including chassis brackets, pedal assemblies, and interior
                     trims.</p>
-            </div>
-            <div
-                class="bg-white p-10 rounded-[2rem] border border-slate-100 shadow-sm hover:shadow-xl transition-all duration-500 group flex flex-col h-full hover-lift">
-                <div
-                    class="w-14 h-14 bg-slate-50 flex items-center justify-center rounded-2xl mb-8 text-brand-orange group-hover:bg-brand-orange group- transition-all">
-                    <i data-lucide="fast-forward" class="w-6 h-6"></i>
-                </div>
-                <h4
-                    class="font-black text-charcoal uppercase mb-4 text-md tracking-tight group- transition-colors">
+</div>
+<div class="bg-white p-10 rounded-[2rem] border border-slate-100 shadow-sm hover:shadow-xl transition-all duration-500 group flex flex-col h-full hover-lift">
+<div class="w-14 h-14 bg-slate-50 flex items-center justify-center rounded-2xl mb-8 text-brand-orange group-hover:bg-brand-orange group- transition-all">
+<i class="w-6 h-6" data-lucide="fast-forward"></i>
+</div>
+<h4 class="font-black text-charcoal uppercase mb-4 text-md tracking-tight group- transition-colors">
                     Torque-Control Systems</h4>
-                <p class="text-[15px] md:text-[17px] leading-[1.8] text-slate-500 leading-relaxed font-medium">Digital
+<p class="text-[15px] md:text-[17px] leading-[1.8] text-slate-500 leading-relaxed font-medium">Digital
                     pulse tools and electronic
                     screwdrivers ensuring critical fasteners meet exact clamping specifications with full serialization.
                 </p>
-            </div>
-            <div
-                class="bg-white p-10 rounded-[2rem] border border-slate-100 shadow-sm hover:shadow-xl transition-all duration-500 group flex flex-col h-full hover-lift">
-                <div
-                    class="w-14 h-14 bg-slate-50 flex items-center justify-center rounded-2xl mb-8 text-brand-orange group-hover:bg-brand-orange group- transition-all">
-                    <i data-lucide="check-square" class="w-6 h-6"></i>
-                </div>
-                <h4
-                    class="font-black text-charcoal uppercase mb-4 text-md tracking-tight group- transition-colors">
+</div>
+<div class="bg-white p-10 rounded-[2rem] border border-slate-100 shadow-sm hover:shadow-xl transition-all duration-500 group flex flex-col h-full hover-lift">
+<div class="w-14 h-14 bg-slate-50 flex items-center justify-center rounded-2xl mb-8 text-brand-orange group-hover:bg-brand-orange group- transition-all">
+<i class="w-6 h-6" data-lucide="check-square"></i>
+</div>
+<h4 class="font-black text-charcoal uppercase mb-4 text-md tracking-tight group- transition-colors">
                     Poka-Yoke Methodology</h4>
-                <p class="text-[15px] md:text-[17px] leading-[1.8] text-slate-500 leading-relaxed font-medium">Advanced
+<p class="text-[15px] md:text-[17px] leading-[1.8] text-slate-500 leading-relaxed font-medium">Advanced
                     mechanical and sensor-based
                     barriers preventing assembly sequence errors and ensuring identical component genealogy.</p>
-            </div>
-            <div
-                class="bg-white p-10 rounded-[2rem] border border-slate-100 shadow-sm hover:shadow-xl transition-all duration-500 group flex flex-col h-full hover-lift">
-                <div
-                    class="w-14 h-14 bg-slate-50 flex items-center justify-center rounded-2xl mb-8 text-brand-orange group-hover:bg-brand-orange group- transition-all">
-                    <i data-lucide="shield-check" class="w-6 h-6"></i>
-                </div>
-                <h4
-                    class="font-black text-charcoal uppercase mb-4 text-md tracking-tight group- transition-colors">
+</div>
+<div class="bg-white p-10 rounded-[2rem] border border-slate-100 shadow-sm hover:shadow-xl transition-all duration-500 group flex flex-col h-full hover-lift">
+<div class="w-14 h-14 bg-slate-50 flex items-center justify-center rounded-2xl mb-8 text-brand-orange group-hover:bg-brand-orange group- transition-all">
+<i class="w-6 h-6" data-lucide="shield-check"></i>
+</div>
+<h4 class="font-black text-charcoal uppercase mb-4 text-md tracking-tight group- transition-colors">
                     Functional Validation</h4>
-                <p class="text-[15px] md:text-[17px] leading-[1.8] text-slate-500 leading-relaxed font-medium">100%
+<p class="text-[15px] md:text-[17px] leading-[1.8] text-slate-500 leading-relaxed font-medium">100%
                     functional validation of assembled
                     units using dedicated testing rigs before final secure logistical transfer.</p>
-            </div>
-            <div
-                class="bg-white p-10 rounded-[2rem] border border-slate-100 shadow-sm hover:shadow-xl transition-all duration-500 group flex flex-col h-full hover-lift">
-                <div
-                    class="w-14 h-14 bg-slate-50 flex items-center justify-center rounded-2xl mb-8 text-brand-orange group-hover:bg-brand-orange group- transition-all">
-                    <i data-lucide="tag" class="w-6 h-6"></i>
-                </div>
-                <h4
-                    class="font-black text-charcoal uppercase mb-4 text-md tracking-tight group- transition-colors">
+</div>
+<div class="bg-white p-10 rounded-[2rem] border border-slate-100 shadow-sm hover:shadow-xl transition-all duration-500 group flex flex-col h-full hover-lift">
+<div class="w-14 h-14 bg-slate-50 flex items-center justify-center rounded-2xl mb-8 text-brand-orange group-hover:bg-brand-orange group- transition-all">
+<i class="w-6 h-6" data-lucide="tag"></i>
+</div>
+<h4 class="font-black text-charcoal uppercase mb-4 text-md tracking-tight group- transition-colors">
                     RFID Traceability</h4>
-                <p class="text-[15px] md:text-[17px] leading-[1.8] text-slate-500 leading-relaxed font-medium">
+<p class="text-[15px] md:text-[17px] leading-[1.8] text-slate-500 leading-relaxed font-medium">
                     Integrated logistical tracking utilizing
                     RFID and Barcode markers to maintain complete production history and delivery lineage.</p>
-            </div>
-        </div>
-    </section>
-
-    <!-- Process Flow -->
-    <section class="py-[60px] md:py-[80px] lg:py-[100px] bg-soft-bg px-6 reveal">
-        <div class="max-w-[1200px] mx-auto text-center mb-20 px-6">
-            <h2
-                class="text-[22px] md:text-[30px] lg:text-[36px] font-black text-gray-900 uppercase tracking-tight text-[11px] font-bold text-brand-orange tracking-[0.4em] mb-5">
+</div>
+</div>
+</section>
+<!-- Process Flow -->
+<section class="py-[60px] md:py-[80px] lg:py-[100px] bg-soft-bg px-6 reveal">
+<div class="max-w-[1200px] mx-auto text-center mb-20 px-6">
+<h2 class="text-[22px] md:text-[30px] lg:text-[36px] font-black text-gray-900 uppercase tracking-tight text-[11px] font-bold text-brand-orange tracking-[0.4em] mb-5">
                 Assembly Workflow</h2>
-            <h3 class="text-[20px] md:text-[24px] font-bold text-gray-900 font-black text-charcoal uppercase">Integrated
+<h3 class="text-[20px] md:text-[24px] font-bold text-gray-900 font-black text-charcoal uppercase">Integrated
                 Integration Flow</h3>
-        </div>
-        <div class="max-w-[1000px] mx-auto relative px-6">
-            <div class="hidden lg:block absolute top-[40px] left-[10%] right-[10%] h-[1px] bg-slate-200 z-0"></div>
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-12 text-center relative z-10">
-                <div class="space-y-6 group">
-                    <div
-                        class="w-20 h-20 bg-white rounded-[1.5rem] border border-slate-100 flex items-center justify-center mx-auto shadow-sm group-hover:shadow-lg transition-all border-b-4 border-b-slate-300">
-                        <i data-lucide="pen-tool" class="w-8 h-8 text-charcoal/30"></i>
-                    </div>
-                    <p class="font-black text-charcoal uppercase text-[10px] tracking-widest">01. Design</p>
-                </div>
-                <div class="space-y-6 group">
-                    <div
-                        class="w-20 h-20 bg-white rounded-[1.5rem] border border-slate-100 flex items-center justify-center mx-auto shadow-sm group-hover:shadow-lg transition-all border-b-4 border-b-slate-300">
-                        <i data-lucide="wrench" class="w-8 h-8 text-charcoal/30"></i>
-                    </div>
-                    <p class="font-black text-charcoal uppercase text-[10px] tracking-widest">02. Tooling</p>
-                </div>
-                <div class="space-y-6 group scale-110">
-                    <div
-                        class="w-20 h-20 bg-brand-orange rounded-[1.5rem] flex items-center justify-center mx-auto shadow-xl shadow-brand-orange/30 transform transition-all">
-                        <i data-lucide="cog" class="w-10 h-10 text-white"></i>
-                    </div>
-                    <p class="font-black text-brand-orange uppercase text-[10px] tracking-widest">03. Assembly</p>
-                </div>
-                <div class="space-y-6 group">
-                    <div
-                        class="w-20 h-20 bg-white rounded-[1.5rem] border border-slate-100 flex items-center justify-center mx-auto shadow-sm group-hover:shadow-lg transition-all border-b-4 border-b-slate-300">
-                        <i data-lucide="shield-check" class="w-8 h-8 text-charcoal/30"></i>
-                    </div>
-                    <p class="font-black text-charcoal uppercase text-[10px] tracking-widest">04. Validation</p>
-                </div>
-                <div class="space-y-6 group">
-                    <div
-                        class="w-20 h-20 bg-white rounded-[1.5rem] border border-slate-100 flex items-center justify-center mx-auto shadow-sm group-hover:shadow-lg transition-all border-b-4 border-b-slate-300">
-                        <i data-lucide="shipping-container" class="w-8 h-8 text-charcoal/30"></i>
-                    </div>
-                    <p class="font-black text-charcoal uppercase text-[10px] tracking-widest">05. Dispatch</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Infrastructure Gallery -->
-    <section class="py-[60px] md:py-[80px] lg:py-[100px] bg-white px-6 reveal">
-        <div class="max-w-[1200px] mx-auto text-center mb-16 px-6">
-            <h2
-                class="text-[22px] md:text-[30px] lg:text-[36px] font-black text-gray-900 uppercase tracking-tight text-[11px] font-bold text-brand-orange tracking-[0.4em] mb-5">
+</div>
+<div class="max-w-[1000px] mx-auto relative px-6">
+<div class="hidden lg:block absolute top-[40px] left-[10%] right-[10%] h-[1px] bg-slate-200 z-0"></div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-12 text-center relative z-10">
+<div class="space-y-6 group">
+<div class="w-20 h-20 bg-white rounded-[1.5rem] border border-slate-100 flex items-center justify-center mx-auto shadow-sm group-hover:shadow-lg transition-all border-b-4 border-b-slate-300">
+<i class="w-8 h-8 text-charcoal/30" data-lucide="pen-tool"></i>
+</div>
+<p class="font-black text-charcoal uppercase text-[10px] tracking-widest">01. Design</p>
+</div>
+<div class="space-y-6 group">
+<div class="w-20 h-20 bg-white rounded-[1.5rem] border border-slate-100 flex items-center justify-center mx-auto shadow-sm group-hover:shadow-lg transition-all border-b-4 border-b-slate-300">
+<i class="w-8 h-8 text-charcoal/30" data-lucide="wrench"></i>
+</div>
+<p class="font-black text-charcoal uppercase text-[10px] tracking-widest">02. Tooling</p>
+</div>
+<div class="space-y-6 group scale-110">
+<div class="w-20 h-20 bg-brand-orange rounded-[1.5rem] flex items-center justify-center mx-auto shadow-xl shadow-brand-orange/30 transform transition-all">
+<i class="w-10 h-10 text-white" data-lucide="cog"></i>
+</div>
+<p class="font-black text-brand-orange uppercase text-[10px] tracking-widest">03. Assembly</p>
+</div>
+<div class="space-y-6 group">
+<div class="w-20 h-20 bg-white rounded-[1.5rem] border border-slate-100 flex items-center justify-center mx-auto shadow-sm group-hover:shadow-lg transition-all border-b-4 border-b-slate-300">
+<i class="w-8 h-8 text-charcoal/30" data-lucide="shield-check"></i>
+</div>
+<p class="font-black text-charcoal uppercase text-[10px] tracking-widest">04. Validation</p>
+</div>
+<div class="space-y-6 group">
+<div class="w-20 h-20 bg-white rounded-[1.5rem] border border-slate-100 flex items-center justify-center mx-auto shadow-sm group-hover:shadow-lg transition-all border-b-4 border-b-slate-300">
+<i class="w-8 h-8 text-charcoal/30" data-lucide="shipping-container"></i>
+</div>
+<p class="font-black text-charcoal uppercase text-[10px] tracking-widest">05. Dispatch</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Infrastructure Gallery -->
+<section class="py-[60px] md:py-[80px] lg:py-[100px] bg-white px-6 reveal">
+<div class="max-w-[1200px] mx-auto text-center mb-16 px-6">
+<h2 class="text-[22px] md:text-[30px] lg:text-[36px] font-black text-gray-900 uppercase tracking-tight text-[11px] font-bold text-brand-orange tracking-[0.4em] mb-5">
                 Facility Visuals</h2>
-            <h3
-                class="text-[20px] md:text-[24px] font-bold text-gray-900 font-black text-charcoal uppercase leading-tight">
+<h3 class="text-[20px] md:text-[24px] font-bold text-gray-900 font-black text-charcoal uppercase leading-tight">
                 Infrastructure Gallery</h3>
-        </div>
-        <div class="max-w-[1200px] mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 px-6">
-            <div class="rounded-[2rem] overflow-hidden shadow-lg aspect-[4/3] group relative bg-slate-100">
-                <img width="400" height="300" loading="lazy" decoding="async" src="uploads/collection-1.avif" alt="Assembly Line 1"
-                    class="bg-gray-50 p-4 border border-gray-100 w-full h-full object-cover group-hover:scale-110 transition-transform duration-700 relative z-10">
-                <div
-                    class="absolute inset-0 bg-charcoal/85 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center p-8">
-                    <p
-                        class="text-[15px] md:text-[17px] leading-[1.8] text-gray-600 font-bold text-xs uppercase tracking-[0.2em] border-b border-brand-orange pb-2 text-center">
+</div>
+<div class="max-w-[1200px] mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 px-6">
+<div class="rounded-[2rem] overflow-hidden shadow-lg aspect-[4/3] group relative bg-slate-100">
+<img alt="Assembly Line 1" class="bg-gray-50 p-4 border border-gray-100 w-full h-full object-cover group-hover:scale-110 transition-transform duration-700 relative z-10" decoding="async" height="300" loading="lazy" sizes="(max-width: 640px) 100vw, 400px" src="uploads/collection-1.webp" srcset="uploads/collection-1-400.webp 400w, uploads/collection-1-800.webp 800w" width="400"/>
+<div class="absolute inset-0 bg-charcoal/85 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center p-8">
+<p class="text-[15px] md:text-[17px] leading-[1.8] text-gray-600 font-bold text-xs uppercase tracking-[0.2em] border-b border-brand-orange pb-2 text-center">
                         Multi-Component Sub-Assembly</p>
-                </div>
-            </div>
-            <div class="rounded-[2rem] overflow-hidden shadow-lg aspect-[4/3] group relative bg-slate-100">
-                <img width="400" height="300" loading="lazy" decoding="async" src="uploads/collection-2.avif" alt="Assembly Line 2"
-                    class="bg-gray-50 p-4 border border-gray-100 w-full h-full object-cover group-hover:scale-110 transition-transform duration-700 relative z-10">
-                <div
-                    class="absolute inset-0 bg-charcoal/85 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center p-8">
-                    <p
-                        class="text-[15px] md:text-[17px] leading-[1.8] text-gray-600 font-bold text-xs uppercase tracking-[0.2em] border-b border-brand-orange pb-2 text-center">
+</div>
+</div>
+<div class="rounded-[2rem] overflow-hidden shadow-lg aspect-[4/3] group relative bg-slate-100">
+<img alt="Assembly Line 2" class="bg-gray-50 p-4 border border-gray-100 w-full h-full object-cover group-hover:scale-110 transition-transform duration-700 relative z-10" decoding="async" height="300" loading="lazy" sizes="(max-width: 640px) 100vw, 400px" src="uploads/collection-2.webp" srcset="uploads/collection-2-400.webp 400w, uploads/collection-2-800.webp 800w" width="400"/>
+<div class="absolute inset-0 bg-charcoal/85 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center p-8">
+<p class="text-[15px] md:text-[17px] leading-[1.8] text-gray-600 font-bold text-xs uppercase tracking-[0.2em] border-b border-brand-orange pb-2 text-center">
                         Robotic Spot Welding Cell</p>
-                </div>
-            </div>
-            <div class="rounded-[2rem] overflow-hidden shadow-lg aspect-[4/3] group relative bg-slate-100">
-                <img width="400" height="300" loading="lazy" decoding="async" src="uploads/collection-3.avif" alt="Assembly Line 3"
-                    class="bg-gray-50 p-4 border border-gray-100 w-full h-full object-cover group-hover:scale-110 transition-transform duration-700 relative z-10">
-                <div
-                    class="absolute inset-0 bg-charcoal/60 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center p-8">
-                    <p
-                        class="text-[15px] md:text-[17px] leading-[1.8] text-gray-600 font-bold text-xs uppercase tracking-[0.2em] border-b border-brand-orange pb-2 text-center">
+</div>
+</div>
+<div class="rounded-[2rem] overflow-hidden shadow-lg aspect-[4/3] group relative bg-slate-100">
+<img alt="Assembly Line 3" class="bg-gray-50 p-4 border border-gray-100 w-full h-full object-cover group-hover:scale-110 transition-transform duration-700 relative z-10" decoding="async" height="300" loading="lazy" sizes="(max-width: 640px) 100vw, 400px" src="uploads/collection-3.webp" srcset="uploads/collection-3-400.webp 400w, uploads/collection-3-800.webp 800w" width="400"/>
+<div class="absolute inset-0 bg-charcoal/60 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center p-8">
+<p class="text-[15px] md:text-[17px] leading-[1.8] text-gray-600 font-bold text-xs uppercase tracking-[0.2em] border-b border-brand-orange pb-2 text-center">
                         Functional Validation Lab</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Metrics Strip -->
-    <section class="py-[60px] md:py-[80px] lg:py-[100px] bg-soft-bg px-6 reveal border-y border-slate-100">
-        <div class="max-w-[1200px] mx-auto grid grid-cols-2 md:grid-cols-4 gap-12 divide-x divide-slate-200 px-6">
-            <div class="text-center md:text-left px-8 first:pl-0">
-                <p class="text-[15px] md:text-[17px] leading-[1.8] text-5xl font-black text-charcoal mb-3">1.5 <span
-                        class="text-brand-orange">M+</span></p>
-                <p class="text-[10px] uppercase font-bold text-slate-400 tracking-[0.2em]">Part Integration</p>
-            </div>
-            <div class="text-center md:text-left px-8">
-                <p class="text-[15px] md:text-[17px] leading-[1.8] text-5xl font-black text-charcoal mb-3">0 <span
-                        class="text-brand-orange">Error</span></p>
-                <p class="text-[10px] uppercase font-bold text-slate-400 tracking-[0.2em]">Poka-Yoke Targets</p>
-            </div>
-            <div class="text-center md:text-left px-8">
-                <p class="text-[15px] md:text-[17px] leading-[1.8] text-5xl font-black text-charcoal mb-3">100 <span
-                        class="text-brand-orange">%</span></p>
-                <p class="text-[10px] uppercase font-bold text-slate-400 tracking-[0.2em]">Functional Test</p>
-            </div>
-            <div class="text-center md:text-left px-8">
-                <p class="text-[15px] md:text-[17px] leading-[1.8] text-5xl font-black text-charcoal mb-3">99.8 <span
-                        class="text-brand-orange">%</span></p>
-                <p class="text-[10px] uppercase font-bold text-slate-400 tracking-[0.2em]">Build Consistency</p>
-            </div>
-        </div>
-    </section>
-
-    <!-- Explore Other Facilities -->
-    <section class="py-[60px] md:py-[80px] lg:py-[100px] bg-white px-6 reveal">
-        <div class="max-w-[1200px] mx-auto mb-16 px-6">
-            <h3
-                class="text-[20px] md:text-[24px] font-bold text-gray-900 font-black text-charcoal uppercase tracking-tighter">
+</div>
+</div>
+</div>
+</section>
+<!-- Metrics Strip -->
+<section class="py-[60px] md:py-[80px] lg:py-[100px] bg-soft-bg px-6 reveal border-y border-slate-100">
+<div class="max-w-[1200px] mx-auto grid grid-cols-2 md:grid-cols-4 gap-12 divide-x divide-slate-200 px-6">
+<div class="text-center md:text-left px-8 first:pl-0">
+<p class="text-[15px] md:text-[17px] leading-[1.8] text-5xl font-black text-charcoal mb-3">1.5 <span class="text-brand-orange">M+</span></p>
+<p class="text-[10px] uppercase font-bold text-slate-400 tracking-[0.2em]">Part Integration</p>
+</div>
+<div class="text-center md:text-left px-8">
+<p class="text-[15px] md:text-[17px] leading-[1.8] text-5xl font-black text-charcoal mb-3">0 <span class="text-brand-orange">Error</span></p>
+<p class="text-[10px] uppercase font-bold text-slate-400 tracking-[0.2em]">Poka-Yoke Targets</p>
+</div>
+<div class="text-center md:text-left px-8">
+<p class="text-[15px] md:text-[17px] leading-[1.8] text-5xl font-black text-charcoal mb-3">100 <span class="text-brand-orange">%</span></p>
+<p class="text-[10px] uppercase font-bold text-slate-400 tracking-[0.2em]">Functional Test</p>
+</div>
+<div class="text-center md:text-left px-8">
+<p class="text-[15px] md:text-[17px] leading-[1.8] text-5xl font-black text-charcoal mb-3">99.8 <span class="text-brand-orange">%</span></p>
+<p class="text-[10px] uppercase font-bold text-slate-400 tracking-[0.2em]">Build Consistency</p>
+</div>
+</div>
+</section>
+<!-- Explore Other Facilities -->
+<section class="py-[60px] md:py-[80px] lg:py-[100px] bg-white px-6 reveal">
+<div class="max-w-[1200px] mx-auto mb-16 px-6">
+<h3 class="text-[20px] md:text-[24px] font-bold text-gray-900 font-black text-charcoal uppercase tracking-tighter">
                 Explore Other Facilities</h3>
-        </div>
-        <div class="max-w-[1200px] mx-auto grid grid-cols-1 md:grid-cols-2 gap-10 px-6">
-            <a href="automated-press-shop.html"
-                class="group relative overflow-hidden rounded-[2.5rem] border border-slate-100 p-1 bg-white shadow-sm hover:shadow-2xl transition-all duration-500">
-                <div class="flex flex-col lg:flex-row gap-8 p-10 items-center">
-                    <div class="w-full lg:w-48 h-32 rounded-2xl overflow-hidden shrink-0">
-                        <img width="400" height="300" loading="lazy" decoding="async" src="uploads/automate.avif"
-                            class="bg-gray-50 p-4 border border-gray-100 w-full h-full object-cover group-hover:scale-110 transition-all duration-700 relative z-10"
-                            alt="Press Shop">
-                    </div>
-                    <div class="flex-grow space-y-4">
-                        <h4
-                            class="text-xl font-black text-charcoal uppercase group- transition-colors">
+</div>
+<div class="max-w-[1200px] mx-auto grid grid-cols-1 md:grid-cols-2 gap-10 px-6">
+<a class="group relative overflow-hidden rounded-[2.5rem] border border-slate-100 p-1 bg-white shadow-sm hover:shadow-2xl transition-all duration-500" href="automated-press-shop.html">
+<div class="flex flex-col lg:flex-row gap-8 p-10 items-center">
+<div class="w-full lg:w-48 h-32 rounded-2xl overflow-hidden shrink-0">
+<img alt="Press Shop" class="bg-gray-50 p-4 border border-gray-100 w-full h-full object-cover group-hover:scale-110 transition-all duration-700 relative z-10" decoding="async" height="300" loading="lazy" src="uploads/automate.webp" width="400"/>
+</div>
+<div class="flex-grow space-y-4">
+<h4 class="text-xl font-black text-charcoal uppercase group- transition-colors">
                             Automated Press Shop</h4>
-                        <p class="text-[15px] md:text-[17px] leading-[1.8] text-slate-500 font-medium leading-relaxed">
+<p class="text-[15px] md:text-[17px] leading-[1.8] text-slate-500 font-medium leading-relaxed">
                             High tonnage stamping and series
                             production up to 400T.</p>
-                        <div
-                            class="flex items-center gap-2 text-brand-orange font-bold text-[10px] uppercase tracking-widest pt-2">
-                            Explore Capability <i data-lucide="arrow-right"
-                                class="w-3 h-3 group-hover:translate-x-2 transition-transform"></i>
-                        </div>
-                    </div>
-                </div>
-            </a>
-            <a href="tech-tool-room.html"
-                class="group relative overflow-hidden rounded-[2.5rem] border border-slate-100 p-1 bg-white shadow-sm hover:shadow-2xl transition-all duration-500">
-                <div class="flex flex-col lg:flex-row gap-8 p-10 items-center">
-                    <div class="w-full lg:w-48 h-32 rounded-2xl overflow-hidden shrink-0">
-                        <img width="400" height="300" loading="lazy" decoding="async" src="uploads/collection-2.avif"
-                            class="bg-gray-50 p-4 border border-gray-100 w-full h-full object-cover group-hover:scale-110 transition-all duration-700 relative z-10"
-                            alt="Tool Room">
-                    </div>
-                    <div class="flex-grow space-y-4">
-                        <h4
-                            class="text-xl font-black text-charcoal uppercase group- transition-colors">
+<div class="flex items-center gap-2 text-brand-orange font-bold text-[10px] uppercase tracking-widest pt-2">
+                            Explore Capability <i class="w-3 h-3 group-hover:translate-x-2 transition-transform" data-lucide="arrow-right"></i>
+</div>
+</div>
+</div>
+</a>
+<a class="group relative overflow-hidden rounded-[2.5rem] border border-slate-100 p-1 bg-white shadow-sm hover:shadow-2xl transition-all duration-500" href="tech-tool-room.html">
+<div class="flex flex-col lg:flex-row gap-8 p-10 items-center">
+<div class="w-full lg:w-48 h-32 rounded-2xl overflow-hidden shrink-0">
+<img alt="Tool Room" class="bg-gray-50 p-4 border border-gray-100 w-full h-full object-cover group-hover:scale-110 transition-all duration-700 relative z-10" decoding="async" height="300" loading="lazy" sizes="(max-width: 640px) 100vw, 400px" src="uploads/collection-2.webp" srcset="uploads/collection-2-400.webp 400w, uploads/collection-2-800.webp 800w" width="400"/>
+</div>
+<div class="flex-grow space-y-4">
+<h4 class="text-xl font-black text-charcoal uppercase group- transition-colors">
                             Tech Tool Room</h4>
-                        <p class="text-[15px] md:text-[17px] leading-[1.8] text-slate-500 font-medium leading-relaxed">
+<p class="text-[15px] md:text-[17px] leading-[1.8] text-slate-500 font-medium leading-relaxed">
                             Precision die development with
                             0.005mm tolerance benchmarks.</p>
-                        <div
-                            class="flex items-center gap-2 text-brand-orange font-bold text-[10px] uppercase tracking-widest pt-2">
-                            Explore Capability <i data-lucide="arrow-right"
-                                class="w-3 h-3 group-hover:translate-x-2 transition-transform"></i>
-                        </div>
-                    </div>
-                </div>
-            </a>
-        </div>
-    </section>
-
-    <!-- Final CTA Section -->
-    <section class="py-[60px] md:py-[80px] lg:py-[100px] px-6 bg-white reveal">
-        <div
-            class="max-w-[1200px] mx-auto bg-charcoal p-12 lg:p-24 rounded-[3rem] text-center shadow-2xl relative overflow-hidden px-6">
-            
-            <div class="relative z-10 space-y-10 text-white">
-                <div class="space-y-4">
-                    <h2
-                        class="text-[22px] md:text-[30px] lg:text-[36px] font-black text-gray-900 uppercase tracking-tight md:text-6xl leading-[1.1] tracking-tighter">
+<div class="flex items-center gap-2 text-brand-orange font-bold text-[10px] uppercase tracking-widest pt-2">
+                            Explore Capability <i class="w-3 h-3 group-hover:translate-x-2 transition-transform" data-lucide="arrow-right"></i>
+</div>
+</div>
+</div>
+</a>
+</div>
+</section>
+<!-- Final CTA Section -->
+<section class="py-[60px] md:py-[80px] lg:py-[100px] px-6 bg-white reveal">
+<div class="max-w-[1200px] mx-auto bg-charcoal p-12 lg:p-24 rounded-[3rem] text-center shadow-2xl relative overflow-hidden px-6">
+<div class="relative z-10 space-y-10 text-white">
+<div class="space-y-4">
+<h2 class="text-[22px] md:text-[30px] lg:text-[36px] font-black text-gray-900 uppercase tracking-tight md:text-6xl leading-[1.1] tracking-tighter">
                         Scale Your
-                        Production with <br><span class="text-brand-orange">Sub-Assembly & Welding</span></h2>
-                    <p
-                        class="text-[15px] md:text-[17px] leading-[1.8] text-slate-400 max-w-2xl mx-auto font-medium leading-relaxed">
+                        Production with <br/><span class="text-brand-orange">Sub-Assembly &amp; Welding</span></h2>
+<p class="text-[15px] md:text-[17px] leading-[1.8] text-slate-400 max-w-2xl mx-auto font-medium leading-relaxed">
                         Deploy integrated sub-assembly solutions designed for high-volume automotive mechanical systems.
                         Reliability at global scale.
                     </p>
-                </div>
-                <div class="flex flex-col sm:flex-row justify-center gap-6 pt-4">
-                    <a href="contact.html"
-                        class="btn-orange px-12 py-6 font-bold uppercase tracking-widest text-xs rounded-full shadow-xl shadow-brand-orange/20 hover-lift active:scale-95 transition-all">Request
+</div>
+<div class="flex flex-col sm:flex-row justify-center gap-6 pt-4">
+<a class="btn-orange px-12 py-6 font-bold uppercase tracking-widest text-xs rounded-full shadow-xl shadow-brand-orange/20 hover-lift active:scale-95 transition-all" href="contact.html">Request
                         Technical Consultation</a>
-                    <a href="assets/SIVAM_ITECH_Profile.pdf" target="_blank"
-                        class="border border-white/10 hover:border-white/40 text-white px-12 py-6 font-bold uppercase tracking-widest text-xs rounded-full transition-all text-center backdrop-blur-sm bg-white/5 active:scale-95">Download
+<a class="border border-white/10 hover:border-white/40 text-white px-12 py-6 font-bold uppercase tracking-widest text-xs rounded-full transition-all text-center backdrop-blur-sm bg-white/5 active:scale-95" href="assets/SIVAM_ITECH_Profile.pdf" target="_blank">Download
                         Brochure</a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-                    <!-- Footer -->
-    <footer class="bg-white border-t border-gray-100">
-        <div class="max-w-7xl mx-auto px-6">
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-12 lg:gap-8">
-
-                <!-- Column 1: Logo & About -->
-                <div class="lg:col-span-4 space-y-8">
-                    <a href="index.html" class="inline-block">
-                        <img loading="eager" fetchpriority="high" decoding="async" width="300" height="84" src="uploads/logo_opt.webp" alt="Sivam Itech Logo"
-                            class="h-28 md:h-24 lg:h-32 w-auto object-contain">
-                    </a>
-                    <p class="text-zinc-600 text-[14px] leading-relaxed max-w-sm font-medium">
+</div>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-white border-t border-gray-100">
+<div class="max-w-7xl mx-auto px-6">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-12 lg:gap-8">
+<!-- Column 1: Logo & About -->
+<div class="lg:col-span-4 space-y-8">
+<a class="inline-block" href="index.html">
+<img alt="Sivam Itech Logo" class="h-28 md:h-24 lg:h-32 w-auto object-contain" decoding="async" height="84" loading="lazy" src="uploads/logo.webp" width="300"/>
+</a>
+<p class="text-zinc-600 text-[14px] leading-relaxed max-w-sm font-medium">
                         Redefining precision and synergy in the industrial sector. From concept to complex component
                         manufacturing with unmatched excellence and technical leadership.
                     </p>
-                </div>
-
-                <!-- Column 2: Company -->
-                <div class="lg:col-span-2">
-                    <h5 class="footer-section-title">COMPANY</h5>
-                    <ul class="space-y-4 text-[14px] font-semibold text-gray-500">
-                        <li><a href="about.html" class="hover:text-brand-orange transition-colors">About Us</a></li>
-                        <li><a href="infrastructure.html" class="hover:text-brand-orange transition-colors">Infrastructure</a></li>
-                        <li><a href="products.html" class="hover:text-brand-orange transition-colors">Products</a></li>
-                        <li><a href="careers.html" class="hover:text-brand-orange transition-colors">Careers</a></li>
-                        <li><a href="contact.html" class="hover:text-brand-orange transition-colors">Contact Us</a></li>
-                    </ul>
-                </div>
-
-                <!-- Column 3: Connect -->
-                <div class="lg:col-span-3">
-                    <h5 class="footer-section-title">CONNECT</h5>
-                    <div class="space-y-6">
-                        <!-- Address -->
-                        <div class="flex gap-4">
-                            <div class="footer-icon-circle">
-                                <i data-lucide="map-pin" class="w-5 h-5"></i>
-                            </div>
-                            <p class="text-[13px] font-bold text-gray-600 leading-relaxed">
+</div>
+<!-- Column 2: Company -->
+<div class="lg:col-span-2">
+<h5 class="footer-section-title">COMPANY</h5>
+<ul class="space-y-4 text-[14px] font-semibold text-gray-500">
+<li><a class="hover:text-brand-orange transition-colors" href="about.html">About Us</a></li>
+<li><a class="hover:text-brand-orange transition-colors" href="infrastructure.html">Infrastructure</a></li>
+<li><a class="hover:text-brand-orange transition-colors" href="products.html">Products</a></li>
+<li><a class="hover:text-brand-orange transition-colors" href="careers.html">Careers</a></li>
+<li><a class="hover:text-brand-orange transition-colors" href="contact.html">Contact Us</a></li>
+</ul>
+</div>
+<!-- Column 3: Connect -->
+<div class="lg:col-span-3">
+<h5 class="footer-section-title">CONNECT</h5>
+<div class="space-y-6">
+<!-- Address -->
+<div class="flex gap-4">
+<div class="footer-icon-circle">
+<i class="w-5 h-5" data-lucide="map-pin"></i>
+</div>
+<p class="text-[13px] font-bold text-gray-600 leading-relaxed">
                                 No. 115 / 2A, Mahalakshmi Nagar Extension, Noombal, Chennai – 600 077, India.
                             </p>
-                        </div>
-
-                        <!-- Phone -->
-                        <div class="flex gap-4">
-                            <div class="footer-icon-circle">
-                                <i data-lucide="phone" class="w-5 h-5"></i>
-                            </div>
-                            <div class="flex flex-col text-[13px] font-bold text-gray-600 space-y-1">
-                                <a href="tel:+919884426111" class="hover:text-brand-orange transition-colors">+91 98844 26111</a>
-                                <a href="tel:+918428283013" class="hover:text-brand-orange transition-colors">+91 84282 83013</a>
-                            </div>
-                        </div>
-
-                        <!-- Email -->
-                        <div class="flex gap-4">
-                            <div class="footer-icon-circle">
-                                <i data-lucide="mail" class="w-5 h-5"></i>
-                            </div>
-                            <div class="flex flex-col text-[13px] font-bold text-gray-600 space-y-1">
-                                <a href="mailto:Vijayakumar.k@sivamitech.com" class="hover:text-brand-orange transition-colors">Vijayakumar.k@sivamitech.com</a>
-                                <a href="mailto:Nagendran.p@sivamitech.com" class="hover:text-brand-orange transition-colors">Nagendran.p@sivamitech.com</a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Column 4: Follow & Newsletter -->
-                <div class="lg:col-span-3 space-y-10">
-                    <div>
-                        <h5 class="footer-section-title">FOLLOW US</h5>
-                        <div class="space-y-3">
-                            <a href="https://www.linkedin.com/company/sivam-itech-metal-forming-industries/" target="_blank" class="footer-social-block">
-                                <div class="footer-social-icon">
-                                    <i class="fa-brands fa-linkedin-in text-[1.2rem] text-[#0A66C2]"></i>
-                                </div>
-                                <span class="text-[13px] font-bold text-gray-700">LinkedIn</span>
-                            </a>
-                            <a href="https://wa.me/919884426111" target="_blank" class="footer-social-block">
-                                <div class="footer-social-icon">
-                                    <i class="fa-brands fa-whatsapp text-[1.2rem] text-[#25D366]"></i>
-                                </div>
-                                <span class="text-[13px] font-bold text-gray-700">WhatsApp</span>
-                            </a>
-                        </div>
-                    </div>
-
-                    <div>
-                        <h5 class="footer-section-title">NEWSLETTER</h5>
-                        <div class="footer-newsletter-box">
-                            <input type="email" placeholder="Corporate email" class="footer-newsletter-input">
-                            <button class="w-10 h-10 bg-brand-orange text-white rounded-xl flex items-center justify-center hover:bg-orange-700 transition-all">
-                                <i data-lucide="send" class="w-4 h-4"></i>
-                            </button>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </footer>
-
-    <!-- Bottom Bar -->
-    <div class="footer-bottom-dark px-6">
-        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-6">
-            <div class="flex items-center gap-6">
-                <a href="about.html" class="footer-bottom-link">Our History</a>
-                <span class="opacity-10 text-gray-300">|</span>
-                <a href="infrastructure.html" class="footer-bottom-link">What We Do</a>
-                <span class="opacity-10 text-gray-300">|</span>
-                <a href="contact.html" class="footer-bottom-link">Support Centre</a>
-            </div>
-            <div class="text-right">
-                <p class="text-[11px] font-semibold text-gray-400 uppercase tracking-widest">
+</div>
+<!-- Phone -->
+<div class="flex gap-4">
+<div class="footer-icon-circle">
+<i class="w-5 h-5" data-lucide="phone"></i>
+</div>
+<div class="flex flex-col text-[13px] font-bold text-gray-600 space-y-1">
+<a class="hover:text-brand-orange transition-colors" href="tel:+919884426111">+91 98844 26111</a>
+<a class="hover:text-brand-orange transition-colors" href="tel:+918428283013">+91 84282 83013</a>
+</div>
+</div>
+<!-- Email -->
+<div class="flex gap-4">
+<div class="footer-icon-circle">
+<i class="w-5 h-5" data-lucide="mail"></i>
+</div>
+<div class="flex flex-col text-[13px] font-bold text-gray-600 space-y-1">
+<a class="hover:text-brand-orange transition-colors" href="mailto:Vijayakumar.k@sivamitech.com">Vijayakumar.k@sivamitech.com</a>
+<a class="hover:text-brand-orange transition-colors" href="mailto:Nagendran.p@sivamitech.com">Nagendran.p@sivamitech.com</a>
+</div>
+</div>
+</div>
+</div>
+<!-- Column 4: Follow & Newsletter -->
+<div class="lg:col-span-3 space-y-10">
+<div>
+<h5 class="footer-section-title">FOLLOW US</h5>
+<div class="space-y-3">
+<a class="footer-social-block" href="https://www.linkedin.com/company/sivam-itech-metal-forming-industries/" target="_blank">
+<div class="footer-social-icon">
+<i class="fa-brands fa-linkedin-in text-[1.2rem] text-[#0A66C2]"></i>
+</div>
+<span class="text-[13px] font-bold text-gray-700">LinkedIn</span>
+</a>
+<a class="footer-social-block" href="https://wa.me/919884426111" target="_blank">
+<div class="footer-social-icon">
+<i class="fa-brands fa-whatsapp text-[1.2rem] text-[#25D366]"></i>
+</div>
+<span class="text-[13px] font-bold text-gray-700">WhatsApp</span>
+</a>
+</div>
+</div>
+<div>
+<h5 class="footer-section-title">NEWSLETTER</h5>
+<div class="footer-newsletter-box">
+<input class="footer-newsletter-input" placeholder="Corporate email" type="email"/>
+<button class="w-10 h-10 bg-brand-orange text-white rounded-xl flex items-center justify-center hover:bg-orange-700 transition-all">
+<i class="w-4 h-4" data-lucide="send"></i>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</footer>
+<!-- Bottom Bar -->
+<div class="footer-bottom-dark px-6">
+<div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-6">
+<div class="flex items-center gap-6">
+<a class="footer-bottom-link" href="about.html">Our History</a>
+<span class="opacity-10 text-gray-300">|</span>
+<a class="footer-bottom-link" href="infrastructure.html">What We Do</a>
+<span class="opacity-10 text-gray-300">|</span>
+<a class="footer-bottom-link" href="contact.html">Support Centre</a>
+</div>
+<div class="text-right">
+<p class="text-[11px] font-semibold text-gray-400 uppercase tracking-widest">
                     © 2024 Sivam Itech Metal Forming Industries. Precision Simplified.
                 </p>
-                <p class="text-[13px] text-gray-400 mt-1 font-medium italic">
-                    Designed and Developed by <a href="https://mrcodershub.in/" target="_blank" class="text-brand-orange hover:underline transition-all">MR Coders Hub</a>
-                </p>
-            </div>
-        </div>
-    </div>
-    </div>
-    </div>
-    </div>
-    </div>
-    
-
-
-    <!-- Custom JS and Lucide Icons -->
-    <script src="https://unpkg.com/lucide@latest" defer></script>
-  <script>
+<p class="text-[13px] text-gray-400 mt-1 font-medium italic">
+                    Designed and Developed by <a class="text-brand-orange hover:underline transition-all" href="https://mrcodershub.in/" target="_blank">MR Coders Hub</a>
+</p>
+</div>
+</div>
+</div>
+<!-- Custom JS and Lucide Icons -->
+<script defer="" src="https://unpkg.com/lucide@latest"></script>
+<script>
     document.addEventListener("DOMContentLoaded", function() {
       lucide.createIcons();
     });
   </script>
-    <script src="assets/js/main.min.js" defer></script>
+<script defer="" src="assets/js/main.min.js"></script>
 </body>
-
-</html>
-
-
-
-
